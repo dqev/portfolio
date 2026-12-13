@@ -41,11 +41,6 @@
   --code-btn: #1c1c20;
   --code-text: #f3f3f1;
 
-  --banner-glow: rgba(76, 75, 251, 0.22);
-  --banner-glow-mid: rgba(76, 75, 251, 0.08);
-  --banner-glow-hover: rgba(76, 75, 251, 0.3);
-  --banner-cta: #9493ff;
-
   color-scheme: dark;
 
   --radius-card: 14px;
@@ -130,67 +125,6 @@ input:focus-visible {
   padding-inline: var(--gutter);
 }
 
-.top-banner {
-  display: block;
-  padding: 11px 20px;
-  background-color: var(--bg);
-  background-image: radial-gradient(64% 120% at 50% 0%, var(--banner-glow) 0%, var(--banner-glow-mid) 50%, transparent 82%);
-  color: var(--text-alt);
-  text-decoration: none;
-  font-size: 13.5px;
-  line-height: 1.45;
-  text-align: center;
-  transition: color var(--dur-base) var(--ease-smooth), opacity var(--dur-base) var(--ease-smooth);
-}
-
-.top-banner strong {
-  color: var(--text);
-  font-weight: 600;
-}
-
-.banner-cta {
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
-  margin-left: 10px;
-  color: var(--banner-cta);
-  font-weight: 500;
-  white-space: nowrap;
-  vertical-align: baseline;
-}
-
-.banner-cta svg {
-  width: 14px;
-  height: 14px;
-  flex: none;
-  transition: transform var(--dur-base) var(--ease-smooth);
-}
-
-.top-banner:hover {
-  background-image: radial-gradient(64% 120% at 50% 0%, var(--banner-glow-hover) 0%, var(--banner-glow-mid) 52%, transparent 84%);
-}
-
-.top-banner:hover .banner-cta svg {
-  transform: translateX(2px);
-}
-
-@media (max-width: 639px) {
-  .top-banner {
-    padding: 10px 4px;
-    font-size: clamp(11px, 3.1vw, 12.5px);
-    white-space: nowrap;
-    background-image: radial-gradient(74% 108% at 50% 0%, var(--banner-glow) 0%, var(--banner-glow-mid) 48%, transparent 78%);
-  }
-
-  .top-banner:hover {
-    background-image: radial-gradient(74% 108% at 50% 0%, var(--banner-glow-hover) 0%, var(--banner-glow-mid) 50%, transparent 80%);
-  }
-
-  .banner-cta {
-    margin-left: 6px;
-  }
-}
-
 .btn {
   display: inline-flex;
   align-items: center;
@@ -224,6 +158,56 @@ input:focus-visible {
 
 .btn-secondary:hover {
   background: var(--surface-2);
+}
+
+.prompt-icon {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 14px;
+  height: 14px;
+  flex: none;
+}
+
+.prompt-icon svg {
+  position: absolute;
+  inset: 0;
+  width: 14px;
+  height: 14px;
+  pointer-events: none;
+  transition: opacity var(--dur-base) var(--ease-smooth), transform var(--dur-base) var(--ease-smooth);
+}
+
+.prompt-icon .idle {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.prompt-icon .done {
+  opacity: 0;
+  transform: scale(0.85);
+}
+
+.prompt-icon .done path {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  transition: stroke-dashoffset var(--dur-base) var(--ease-smooth) 0.05s;
+}
+
+.prompt-btn.copied .prompt-icon .idle {
+  opacity: 0;
+  transform: scale(0.85);
+}
+
+.prompt-btn.copied .prompt-icon .done {
+  opacity: 1;
+  transform: scale(1);
+  color: var(--primary-foreground);
+}
+
+.prompt-btn.copied .prompt-icon .done path {
+  stroke-dashoffset: 0;
 }
 
 .accent-glow-btn {
@@ -305,7 +289,7 @@ input:focus-visible {
 }
 
 .hero {
-  padding: clamp(36px, 6vw, 56px) 0 clamp(24px, 4vw, 36px);
+  padding: clamp(44px, 7vw, 68px) 0 clamp(24px, 4vw, 36px);
 }
 
 h1 {

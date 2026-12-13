@@ -7,12 +7,1234 @@
   <title>Curto Serif - Free Open-Source Serif Font</title>
   <meta name="theme-color" content="#000000">
   <meta name="color-scheme" content="dark">
-  <link rel="preload" href="hero-poster.webp" as="image" fetchpriority="high">
-  <style>@font-face{font-family: "Curto Serif";src: url("fonts/CurtoSerif-Variable.woff2") format("woff2-variations"),url("fonts/CurtoSerif-Variable.woff2") format("woff2");font-weight: 400 700;font-style: normal;font-display: swap}@font-face{font-family: "Curto Serif";src: url("fonts/CurtoSerif-Italic-Variable.woff2") format("woff2-variations"),url("fonts/CurtoSerif-Italic-Variable.woff2") format("woff2");font-weight: 400 700;font-style: italic;font-display: swap}:root{--font-sans: "Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;--font-serif: "Curto Serif",Georgia,"Times New Roman",serif;--font-mono: ui-monospace,"SF Mono",Menlo,Consolas,monospace;--bg: #000000;--card-inner: #0b0b0d;--surface-1: #161618;--surface-2: #202024;--surface-3: #2a2a2f;--text: #ffffff;--text-alt: #a0a0a0;--text-muted: #949499;--primary: #4C4BFB;--primary-hover: #3B3AE8;--primary-foreground: #F2FFE0;--accent-blue: #7877ff;--accent-soft: #F2FFE0;--shadow-raised: 0 1px 1px 0 rgba(0,0,0,0.25),0 3px 6px -2px rgba(0,0,0,0.2);--code-bg: #09090b;--code-btn: #1c1c20;--code-text: #f3f3f1;--banner-glow: rgba(76,75,251,0.22);--banner-glow-mid: rgba(76,75,251,0.08);--banner-glow-hover: rgba(76,75,251,0.3);--banner-cta: #9493ff;color-scheme: dark;--radius-card: 14px;--radius-inner: 10px;--radius-pill: 9999px;--max: 980px;--gutter: clamp(20px,4vw,40px);--ease-smooth: cubic-bezier(0.25,0.1,0.25,1);--dur-fast: 0.24s;--dur-base: 0.34s;--dur-enter: 0.4s}*,*::before,*::after{box-sizing: border-box;-webkit-tap-highlight-color: transparent}html,body{background: var(--bg);color: var(--text);margin: 0;min-height: 100%;overscroll-behavior-x: none;scrollbar-width: none;-ms-overflow-style: none}html::-webkit-scrollbar,body::-webkit-scrollbar{display: none;width: 0;height: 0}html{min-height: 100dvh;-webkit-text-size-adjust: 100%;scroll-behavior: smooth}html.has-smooth-scroll{scroll-behavior: auto}body{min-height: 100dvh;font-family: var(--font-sans);font-size: 15.5px;line-height: 1.55;-webkit-font-smoothing: antialiased;-moz-osx-font-smoothing: grayscale;font-variant-numeric: tabular-nums;text-rendering: optimizeLegibility;overflow-x: hidden;overflow-x: clip}::selection{background: var(--primary);color: var(--primary-foreground)}a{color: inherit}a:focus-visible,button:focus-visible,input:focus-visible{outline: 2px solid var(--text);outline-offset: 2px}.wrap{width: 100%;max-width: var(--max);margin-inline: auto;padding-inline: var(--gutter)}.top-banner{display: block;padding: 11px 20px;background-color: var(--bg);background-image: radial-gradient(64% 120% at 50% 0%,var(--banner-glow) 0%,var(--banner-glow-mid) 50%,transparent 82%);color: var(--text-alt);text-decoration: none;font-size: 13.5px;line-height: 1.45;text-align: center;transition: color var(--dur-base) var(--ease-smooth),opacity var(--dur-base) var(--ease-smooth)}.top-banner strong{color: var(--text);font-weight: 600}.banner-cta{display: inline-flex;align-items: center;gap: 5px;margin-left: 10px;color: var(--banner-cta);font-weight: 500;white-space: nowrap;vertical-align: baseline}.banner-cta svg{width: 14px;height: 14px;flex: none;transition: transform var(--dur-base) var(--ease-smooth)}.top-banner:hover{background-image: radial-gradient(64% 120% at 50% 0%,var(--banner-glow-hover) 0%,var(--banner-glow-mid) 52%,transparent 84%)}.top-banner:hover .banner-cta svg{transform: translateX(2px)}@media (max-width: 639px){.top-banner{padding: 10px 4px;font-size: clamp(11px,3.1vw,12.5px);white-space: nowrap;background-image: radial-gradient(74% 108% at 50% 0%,var(--banner-glow) 0%,var(--banner-glow-mid) 48%,transparent 78%)}.top-banner:hover{background-image: radial-gradient(74% 108% at 50% 0%,var(--banner-glow-hover) 0%,var(--banner-glow-mid) 50%,transparent 80%)}.banner-cta{margin-left: 6px}}.btn{display: inline-flex;align-items: center;justify-content: center;gap: 7px;height: 36px;padding: 0 16px;border: 0;border-radius: var(--radius-pill);font: 500 13.5px/1 var(--font-sans);text-decoration: none;cursor: pointer;white-space: nowrap;transition: background-color var(--dur-fast) var(--ease-smooth),opacity var(--dur-fast) var(--ease-smooth)}.btn:active{opacity: 0.85}.btn svg{width: 14px;height: 14px;flex: none}.btn-secondary{background: var(--surface-1);color: var(--text)}.btn-secondary:hover{background: var(--surface-2)}.accent-glow-btn{position: relative;overflow: hidden;height: 44px;padding: 0 22px;border-radius: 9999px;border: 0;color: var(--primary-foreground);font-family: var(--font-sans);font-size: 14px;font-weight: 500;display: inline-flex;align-items: center;justify-content: center;text-decoration: none;cursor: pointer;flex-shrink: 0;background: radial-gradient(88% 76% at 50% 54%,rgba(59,58,232,0.85) 0%,rgba(76,75,251,0.42) 54%,rgba(76,75,251,0) 82%),radial-gradient(64% 64% at 14% 8%,rgba(242,255,224,0.28) 0%,rgba(76,75,251,0) 72%),radial-gradient(66% 66% at 92% 10%,rgba(242,255,224,0.32) 0%,rgba(76,75,251,0) 74%),radial-gradient(70% 66% at 14% 94%,rgba(59,58,232,0.72) 0%,rgba(76,75,251,0) 74%),radial-gradient(70% 66% at 92% 92%,rgba(59,58,232,0.72) 0%,rgba(76,75,251,0) 74%),linear-gradient(180deg,#6261fc 0%,var(--primary) 52%,var(--primary-hover) 100%);box-shadow: inset 0 0 0 0.5px rgba(242,255,224,0.28),var(--shadow-raised);transition: filter var(--dur-fast) var(--ease-smooth),opacity var(--dur-fast) var(--ease-smooth)}.accent-glow-sm{height: 36px;padding: 0 16px;font-size: 13.5px}.accent-glow-dots{position: absolute;inset: 0;pointer-events: none;background-image: radial-gradient(rgba(242,255,224,0.24) 0.75px,transparent 0.75px);background-size: 10px 10px;-webkit-mask-image: radial-gradient(circle at 88% 20%,rgba(0,0,0,0.8) 0%,rgba(0,0,0,0.22) 32%,transparent 62%);mask-image: radial-gradient(circle at 88% 20%,rgba(0,0,0,0.8) 0%,rgba(0,0,0,0.22) 32%,transparent 62%)}.accent-glow-sheen{position: absolute;top: 0;left: 16%;right: 16%;height: 1px;pointer-events: none;background: linear-gradient(90deg,transparent,rgba(242,255,224,0.55),transparent)}.accent-glow-content{position: relative;z-index: 1;display: inline-flex;align-items: center;justify-content: center;gap: 7px;white-space: nowrap}.accent-glow-content svg{width: 14px;height: 14px;flex: none}.accent-glow-btn:hover:not(:disabled){filter: brightness(1.06)}.accent-glow-btn:active:not(:disabled){opacity: 0.9}.hero{padding: clamp(36px,6vw,56px) 0 clamp(24px,4vw,36px)}h1{margin: 0;max-width: 24ch;font-size: clamp(1.75rem,3.6vw,2.5rem);line-height: 1.1;font-weight: 600;letter-spacing: -0.025em;color: var(--text)}h1 .alt{color: var(--text-alt)}.hero-sub{margin: 12px 0 0;max-width: 56ch;font-size: 15.5px;line-height: 1.55;color: var(--text-alt)}.hero-actions{display: flex;flex-wrap: wrap;align-items: center;gap: 10px;margin-top: 20px}figure{margin: 0}.video-card{background: var(--surface-1);border-radius: var(--radius-card);padding: 4px}.video-frame{position: relative;border-radius: var(--radius-inner);overflow: hidden;background: #000000;aspect-ratio: 16 / 9}.video-frame video{display: block;width: 100%;height: 100%;object-fit: cover;pointer-events: none;background: #000000}.video-controls{position: absolute;bottom: 12px;right: 12px;z-index: 2;display: flex;align-items: center;gap: 6px;opacity: 0;pointer-events: none;transition: opacity var(--dur-base) var(--ease-smooth)}@media (hover: hover) and (pointer: fine){.video-frame:hover .video-controls{opacity: 1;pointer-events: auto}}.video-frame.controls-visible .video-controls,.video-frame:focus-within .video-controls{opacity: 1;pointer-events: auto}.video-btn{display: inline-flex;align-items: center;justify-content: center;width: 34px;height: 34px;padding: 0;border: 0;border-radius: var(--radius-pill);background: rgba(12,12,14,0.56);-webkit-backdrop-filter: blur(12px);backdrop-filter: blur(12px);color: #ffffff;cursor: pointer;box-shadow: none;transition: background-color var(--dur-fast) var(--ease-smooth),color var(--dur-fast) var(--ease-smooth),opacity var(--dur-fast) var(--ease-smooth)}.video-btn:hover{background: rgba(12,12,14,0.78);color: #ffffff}.video-btn:active{opacity: 0.82}.video-btn:focus-visible{outline: 2px solid #F2FFE0;outline-offset: 2px}.video-btn svg{width: 15px;height: 15px;flex: none}.video-btn .icon-alt{display: none}.video-btn[data-active="true"] .icon-default{display: none}.video-btn[data-active="true"] .icon-alt{display: block}@media (max-width: 479px){.video-controls{bottom: 10px;right: 10px}.video-btn{width: 32px;height: 32px}.video-btn svg{width: 14px;height: 14px}}.specimen-section{margin-top: clamp(48px,7vw,72px)}.specimen-card{background: var(--surface-1);border-radius: var(--radius-card);padding: 4px}.specimen-frame{border-radius: var(--radius-inner);background: var(--card-inner);padding: clamp(16px,3vw,24px);display: flex;flex-direction: column;gap: clamp(24px,4vw,36px)}.specimen-toolbar{display: flex;flex-wrap: wrap;align-items: center;justify-content: space-between;gap: 12px}.toolbar-controls{display: flex;flex-wrap: wrap;align-items: center;gap: 8px}.els-container{width: 220px;overflow: hidden;border-radius: var(--radius-pill)}.els-track{position: relative;height: 36px;background: var(--surface-1);border-radius: var(--radius-pill);cursor: url("grab-cursor.png") 8 8,grab;touch-action: none;user-select: none;outline: none}.els-track.els-active{cursor: url("grab-cursor.png") 8 8,grabbing}.els-track:focus-visible{outline: 2px solid var(--text);outline-offset: 2px}.els-fill{position: absolute;inset: 0;width: 0%;background: var(--primary);border-radius: var(--radius-pill);pointer-events: none;opacity: 0.14;transition: opacity var(--dur-fast) var(--ease-smooth)}.els-track.els-active .els-fill{opacity: 0.22}.els-label{position: absolute;top: 50%;left: 14px;transform: translateY(-50%);font-size: 13px;font-weight: 500;color: var(--text-alt);pointer-events: none}.els-value{position: absolute;top: 50%;right: 14px;transform: translateY(-50%);font-size: 12.5px;font-weight: 500;color: var(--text);pointer-events: none;font-variant-numeric: tabular-nums}.els-hash-marks{position: absolute;inset: 0;pointer-events: none;overflow: hidden;border-radius: var(--radius-pill)}.els-hash{position: absolute;top: 50%;width: 1px;height: 10px;background: var(--text);transform: translate(-50%,-50%);opacity: 0;transition: opacity var(--dur-fast) var(--ease-smooth)}.els-track.els-active .els-hash{opacity: 0.22}.style-toggle{display: inline-flex;align-items: center;gap: 2px;padding: 3px;background: var(--surface-1);border-radius: var(--radius-pill);height: 36px}.style-btn{height: 30px;padding: 0 12px;border: 0;border-radius: var(--radius-pill);background: transparent;color: var(--text-alt);font: 500 13px/1 var(--font-sans);cursor: pointer;transition: background-color var(--dur-fast) var(--ease-smooth),color var(--dur-fast) var(--ease-smooth),box-shadow var(--dur-fast) var(--ease-smooth)}.style-btn:hover{color: var(--text)}.style-btn[aria-pressed="true"]{background: var(--card-inner);color: var(--text);box-shadow: var(--shadow-raised)}.style-btn.is-italic-label{font-family: var(--font-serif);font-style: italic;font-size: 14px}.preset-row{display: flex;flex-wrap: wrap;align-items: center;gap: 6px}.preset-btn{height: 30px;padding: 0 11px;border: 0;border-radius: var(--radius-pill);background: var(--surface-1);color: var(--text-alt);font: 500 12.5px/1 var(--font-sans);cursor: pointer;transition: background-color var(--dur-fast) var(--ease-smooth),color var(--dur-fast) var(--ease-smooth)}.preset-btn:hover{background: var(--surface-2);color: var(--text)}.preset-btn.is-active{background: var(--primary);color: var(--primary-foreground)}.specimen-stage{min-height: clamp(160px,24vw,240px);display: flex;align-items: center;justify-content: center;text-align: center;padding: clamp(12px,3vw,28px) 8px}.hero-title{margin: 0;width: 100%;font-family: var(--font-serif);font-weight: var(--hero-weight,400);font-variation-settings: "wght" var(--hero-weight,400);font-synthesis: none;font-size: clamp(46px,9.5vw,118px);line-height: 0.96;letter-spacing: -0.015em;color: var(--text);white-space: pre-wrap;overflow-wrap: anywhere;caret-color: var(--primary);outline: none;-webkit-user-modify: read-write-plaintext-only}.hero-title.is-italic{font-style: italic}.hero-title em{font-style: italic}.hero-title .dot{color: var(--accent-blue)}.hero-title.is-empty::before{content: "Curto Serif.";color: var(--text-muted);opacity: 0.4}.weight-strip{display: grid;grid-template-columns: repeat(4,1fr);gap: 6px}@media (max-width: 639px){.weight-strip{grid-template-columns: repeat(2,1fr)}}.weight-chip{display: flex;align-items: baseline;justify-content: space-between;gap: 8px;padding: 10px 12px;border: 0;border-radius: 8px;background: var(--surface-1);color: var(--text);text-align: left;cursor: pointer;transition: background-color var(--dur-fast) var(--ease-smooth),opacity var(--dur-fast) var(--ease-smooth)}.weight-chip:hover{background: var(--surface-2)}.weight-chip:active{opacity: 0.85}.weight-chip[aria-pressed="true"]{background: var(--surface-2)}.weight-glyph{font-family: var(--font-serif);font-size: 22px;line-height: 1}.weight-meta{display: flex;flex-direction: column;align-items: flex-end;gap: 1px}.weight-name{font-size: 12.5px;font-weight: 500;color: var(--text)}.weight-num{font-size: 11.5px;color: var(--text-muted)}.anatomy-section{margin-top: clamp(48px,7vw,72px)}.glyph-tabs{display: inline-flex;align-items: center;gap: 2px;padding: 3px;background: var(--surface-1);border-radius: var(--radius-pill);height: 36px}.glyph-tab{min-width: 34px;height: 30px;padding: 0 11px;border: 0;border-radius: var(--radius-pill);background: transparent;color: var(--text-alt);font-family: var(--font-serif);font-size: 16px;line-height: 1;cursor: pointer;transition: background-color var(--dur-fast) var(--ease-smooth),color var(--dur-fast) var(--ease-smooth)}.glyph-tab:hover{color: var(--text)}.glyph-tab[aria-pressed="true"]{background: var(--primary);color: var(--primary-foreground)}.anatomy-canvas-wrap{position: relative;width: 100%;border-radius: 8px;overflow: hidden;background: var(--card-inner)}.anatomy-svg{display: block;width: 100%;height: auto;user-select: none}.anatomy-svg .guide-line{stroke: var(--surface-2);stroke-width: 1}.anatomy-svg .guide-line.is-dashed{stroke-dasharray: 3 3}.anatomy-svg .guide-label{fill: var(--text-muted);font-family: var(--font-mono);font-size: 11px;letter-spacing: 0.01em}.anatomy-svg .glyph-fill{fill: var(--accent-blue);fill-opacity: 0.08;transition: fill-opacity var(--dur-base) var(--ease-smooth)}.anatomy-svg.no-fill .glyph-fill{fill-opacity: 0}.anatomy-svg .glyph-stroke{fill: none;stroke: var(--text);stroke-width: 1.35}.anatomy-svg .bezier-arm{stroke: var(--accent-blue);stroke-opacity: 0.45;stroke-width: 0.9}.anatomy-svg .node-on{fill: var(--card-inner);stroke: var(--accent-blue);stroke-width: 1.35;cursor: crosshair}.anatomy-svg .node-implied{fill: var(--accent-blue);fill-opacity: 0.28;stroke: var(--accent-blue);stroke-width: 1.15;cursor: crosshair}.anatomy-svg .node-off{fill: var(--accent-blue);stroke: var(--card-inner);stroke-width: 1.1;cursor: crosshair}.anatomy-svg .node-hit{transition: stroke var(--dur-fast) var(--ease-smooth),stroke-width var(--dur-fast) var(--ease-smooth)}.anatomy-svg .node-hit:hover{stroke: var(--text);stroke-width: 1.8}.anatomy-svg .callout-line{stroke: var(--text-muted);stroke-width: 1;stroke-opacity: 0.65;fill: none}.anatomy-svg .callout-pin{fill: var(--accent-blue)}.anatomy-svg .callout-label{fill: var(--text);font-family: var(--font-sans);font-size: 12.5px;font-weight: 500}.anatomy-svg.hide-nodes .layer-nodes,.anatomy-svg.hide-metrics .layer-metrics,.anatomy-svg.hide-anatomy .layer-anatomy{display: none}.anatomy-footer{display: flex;flex-wrap: wrap;align-items: center;justify-content: space-between;gap: 10px;font-size: 12px;color: var(--text-muted)}.anatomy-legend{display: flex;flex-wrap: wrap;align-items: center;gap: 14px}.legend-item{display: inline-flex;align-items: center;gap: 6px}.legend-swatch{display: inline-block;flex: none}.legend-swatch--on{width: 8px;height: 8px;border: 1.5px solid var(--accent-blue);background: var(--card-inner)}.legend-swatch--implied{width: 7px;height: 7px;transform: rotate(45deg);border: 1.25px solid var(--accent-blue);background: rgba(120,119,255,0.25)}.legend-swatch--off{width: 7px;height: 7px;border-radius: 50%;background: var(--accent-blue)}.anatomy-stats{font-family: var(--font-mono);font-size: 11.5px;font-variant-numeric: tabular-nums}@media (max-width: 639px){:root{--gutter: 14px}.specimen-frame{padding: 12px;gap: 18px}.anatomy-svg .guide-label{font-size: 12px}.anatomy-svg .callout-label{font-size: 13.5px}}figcaption{margin-top: 10px;padding-left: 2px;font-size: 13.5px;color: var(--text-alt)}figcaption strong{color: var(--text);font-weight: 600}figcaption a{color: var(--text);text-decoration: underline;text-underline-offset: 3px;text-decoration-thickness: 1px}.start-section{margin-top: clamp(48px,7vw,72px)}.start-title{margin: 0 0 18px;font-size: 1.25rem;line-height: 1.2;font-weight: 600;letter-spacing: -0.02em;color: var(--text)}.grid{display: grid;grid-template-columns: 1fr;gap: 14px}@media (min-width: 640px){.grid{grid-template-columns: repeat(2,1fr)}}.start-card{display: flex;flex-direction: column;padding: 7px;border-radius: var(--radius-card);background: var(--surface-1)}.start-body{flex: 1;display: flex;flex-direction: column;justify-content: center;align-items: center;text-align: center;gap: 6px;padding: 16px 14px}.start-card h3{margin: 0;font-size: 14.5px;line-height: 1.3;font-weight: 600;color: var(--text)}.start-card p{margin: 0;font-size: 13.5px;line-height: 1.45;color: var(--text-alt);max-width: 40ch}.command{position: relative;margin-top: auto}.command-box{position: relative;border-radius: var(--radius-inner);background: var(--code-bg)}.command pre{margin: 0;padding: 12px 44px 12px 14px;white-space: pre-wrap;overflow-wrap: anywhere;color: var(--code-text);font-family: var(--font-mono);font-size: 12px;line-height: 1.62}.command .kw{color: #7877ff}.command .prop{color: #f3f3f1}.command .val{color: #b4b3ff}.command .muted{color: #9ca3af}.copy{position: absolute;top: 7px;right: 7px;display: inline-flex;align-items: center;justify-content: center;width: 28px;height: 28px;padding: 0;border: 0;border-radius: 7px;background: var(--code-btn);color: #b4b4b8;cursor: pointer;transition: background-color var(--dur-fast) var(--ease-smooth),color var(--dur-fast) var(--ease-smooth),opacity var(--dur-fast) var(--ease-smooth)}.copy:hover{color: #ffffff;background: #303036}.copy:active{opacity: 0.82}.copy:focus-visible{outline: 2px solid var(--primary);outline-offset: 2px}.copy svg{position: absolute;width: 14px;height: 14px;pointer-events: none;transition: opacity var(--dur-base) var(--ease-smooth)}.copy .idle{opacity: 1}.copy .done{opacity: 0}.copy .done path{stroke-dasharray: 1;stroke-dashoffset: 1;transition: stroke-dashoffset var(--dur-base) var(--ease-smooth) 0.05s}.copy.copied{color: #ffffff}.copy.copied .idle{opacity: 0}.copy.copied .done{opacity: 1}.copy.copied .done path{stroke-dashoffset: 0}footer{background: var(--bg);padding: clamp(56px,9vw,96px) 0 0;overflow: hidden;text-align: center}.footer-meta{display: flex;flex-direction: column;align-items: center;gap: 4px;margin-bottom: clamp(18px,3vw,28px)}.footer-tagline{margin: 0;font-size: 14px;font-weight: 500;color: var(--text-alt)}.footer-tagline a{color: var(--text);text-decoration: none}.footer-tagline a:hover{text-decoration: underline;text-underline-offset: 3px}.footer-mark{width: 100%;max-width: 820px;margin: 0 auto;overflow: hidden;pointer-events: none;user-select: none}.footer-mark-text{display: block;font-family: var(--font-serif);font-size: clamp(64px,15.5vw,172px);font-weight: 500;line-height: 0.85;letter-spacing: -0.02em;color: var(--text);margin-bottom: -0.14em;opacity: 0.45;-webkit-mask-image: linear-gradient(to bottom,#000 0%,rgba(0,0,0,0.42) 34%,transparent 62%);mask-image: linear-gradient(to bottom,#000 0%,rgba(0,0,0,0.42) 34%,transparent 62%)}.footer-mark-text em{font-style: italic}@media (max-width: 639px){.els-container{width: 100%}.toolbar-controls{width: 100%}}@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation: none !important;transition: none !important}html{scroll-behavior: auto}}</style>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&display=optional" rel="stylesheet" media="print" onload="this.media='all'">
-  <noscript><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&display=optional" rel="stylesheet"></noscript>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&display=swap"
+    onload="this.onload=null;this.rel='stylesheet'">
+  <noscript>
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+  </noscript>
+  <link rel="preload" href="hero-poster.webp" as="image" fetchpriority="high">
+  <link rel="preload" href="fonts/CurtoSerif-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <style>
+    @font-face {
+      font-family: "Curto Serif";
+      src: url("fonts/CurtoSerif-Variable.woff2") format("woff2-variations"), url("fonts/CurtoSerif-Variable.woff2") format("woff2");
+      font-weight: 400 700;
+      font-style: normal;
+      font-display: swap
+    }
+
+    @font-face {
+      font-family: "Curto Serif";
+      src: url("fonts/CurtoSerif-Italic-Variable.woff2") format("woff2-variations"), url("fonts/CurtoSerif-Italic-Variable.woff2") format("woff2");
+      font-weight: 400 700;
+      font-style: italic;
+      font-display: swap
+    }
+
+    :root {
+      --font-sans: "Figtree", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      --font-serif: "Curto Serif", Georgia, "Times New Roman", serif;
+      --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+      --bg: #000000;
+      --card-inner: #0b0b0d;
+      --surface-1: #161618;
+      --surface-2: #202024;
+      --surface-3: #2a2a2f;
+      --text: #ffffff;
+      --text-alt: #a0a0a0;
+      --text-muted: #949499;
+      --primary: #4C4BFB;
+      --primary-hover: #3B3AE8;
+      --primary-foreground: #F2FFE0;
+      --accent-blue: #7877ff;
+      --accent-soft: #F2FFE0;
+      --shadow-raised: 0 1px 1px 0 rgba(0, 0, 0, 0.25), 0 3px 6px -2px rgba(0, 0, 0, 0.2);
+      --code-bg: #09090b;
+      --code-btn: #1c1c20;
+      --code-text: #f3f3f1;
+      color-scheme: dark;
+      --radius-card: 14px;
+      --radius-inner: 10px;
+      --radius-pill: 9999px;
+      --max: 980px;
+      --gutter: clamp(20px, 4vw, 40px);
+      --ease-smooth: cubic-bezier(0.25, 0.1, 0.25, 1);
+      --dur-fast: 0.24s;
+      --dur-base: 0.34s;
+      --dur-enter: 0.4s
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent
+    }
+
+    html,
+    body {
+      background: var(--bg);
+      color: var(--text);
+      margin: 0;
+      min-height: 100%;
+      overscroll-behavior-x: none;
+      scrollbar-width: none;
+      -ms-overflow-style: none
+    }
+
+    html::-webkit-scrollbar,
+    body::-webkit-scrollbar {
+      display: none;
+      width: 0;
+      height: 0
+    }
+
+    html {
+      min-height: 100dvh;
+      -webkit-text-size-adjust: 100%;
+      scroll-behavior: smooth
+    }
+
+    html.has-smooth-scroll {
+      scroll-behavior: auto
+    }
+
+    body {
+      min-height: 100dvh;
+      font-family: var(--font-sans);
+      font-size: 15.5px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      font-variant-numeric: tabular-nums;
+      text-rendering: optimizeLegibility;
+      overflow-x: hidden;
+      overflow-x: clip
+    }
+
+    ::selection {
+      background: var(--primary);
+      color: var(--primary-foreground)
+    }
+
+    a {
+      color: inherit
+    }
+
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible {
+      outline: 2px solid var(--text);
+      outline-offset: 2px
+    }
+
+    .wrap {
+      width: 100%;
+      max-width: var(--max);
+      margin-inline: auto;
+      padding-inline: var(--gutter)
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      height: 36px;
+      padding: 0 16px;
+      border: 0;
+      border-radius: var(--radius-pill);
+      font: 500 13.5px/1 var(--font-sans);
+      text-decoration: none;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background-color var(--dur-fast) var(--ease-smooth), opacity var(--dur-fast) var(--ease-smooth)
+    }
+
+    .btn:active {
+      opacity: 0.85
+    }
+
+    .btn svg {
+      width: 14px;
+      height: 14px;
+      flex: none
+    }
+
+    .btn-secondary {
+      background: var(--surface-1);
+      color: var(--text)
+    }
+
+    .btn-secondary:hover {
+      background: var(--surface-2)
+    }
+
+    .prompt-icon {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 14px;
+      height: 14px;
+      flex: none
+    }
+
+    .prompt-icon svg {
+      position: absolute;
+      inset: 0;
+      width: 14px;
+      height: 14px;
+      pointer-events: none;
+      transition: opacity var(--dur-base) var(--ease-smooth), transform var(--dur-base) var(--ease-smooth)
+    }
+
+    .prompt-icon .idle {
+      opacity: 1;
+      transform: scale(1)
+    }
+
+    .prompt-icon .done {
+      opacity: 0;
+      transform: scale(0.85)
+    }
+
+    .prompt-icon .done path {
+      stroke-dasharray: 1;
+      stroke-dashoffset: 1;
+      transition: stroke-dashoffset var(--dur-base) var(--ease-smooth) 0.05s
+    }
+
+    .prompt-btn.copied .prompt-icon .idle {
+      opacity: 0;
+      transform: scale(0.85)
+    }
+
+    .prompt-btn.copied .prompt-icon .done {
+      opacity: 1;
+      transform: scale(1);
+      color: var(--primary-foreground)
+    }
+
+    .prompt-btn.copied .prompt-icon .done path {
+      stroke-dashoffset: 0
+    }
+
+    .accent-glow-btn {
+      position: relative;
+      overflow: hidden;
+      height: 44px;
+      padding: 0 22px;
+      border-radius: 9999px;
+      border: 0;
+      color: var(--primary-foreground);
+      font-family: var(--font-sans);
+      font-size: 14px;
+      font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      cursor: pointer;
+      flex-shrink: 0;
+      background: radial-gradient(88% 76% at 50% 54%, rgba(59, 58, 232, 0.85) 0%, rgba(76, 75, 251, 0.42) 54%, rgba(76, 75, 251, 0) 82%), radial-gradient(64% 64% at 14% 8%, rgba(242, 255, 224, 0.28) 0%, rgba(76, 75, 251, 0) 72%), radial-gradient(66% 66% at 92% 10%, rgba(242, 255, 224, 0.32) 0%, rgba(76, 75, 251, 0) 74%), radial-gradient(70% 66% at 14% 94%, rgba(59, 58, 232, 0.72) 0%, rgba(76, 75, 251, 0) 74%), radial-gradient(70% 66% at 92% 92%, rgba(59, 58, 232, 0.72) 0%, rgba(76, 75, 251, 0) 74%), linear-gradient(180deg, #6261fc 0%, var(--primary) 52%, var(--primary-hover) 100%);
+      box-shadow: inset 0 0 0 0.5px rgba(242, 255, 224, 0.28), var(--shadow-raised);
+      transition: filter var(--dur-fast) var(--ease-smooth), opacity var(--dur-fast) var(--ease-smooth)
+    }
+
+    .accent-glow-sm {
+      height: 36px;
+      padding: 0 16px;
+      font-size: 13.5px
+    }
+
+    .accent-glow-dots {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background-image: radial-gradient(rgba(242, 255, 224, 0.24) 0.75px, transparent 0.75px);
+      background-size: 10px 10px;
+      -webkit-mask-image: radial-gradient(circle at 88% 20%, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0.22) 32%, transparent 62%);
+      mask-image: radial-gradient(circle at 88% 20%, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0.22) 32%, transparent 62%)
+    }
+
+    .accent-glow-sheen {
+      position: absolute;
+      top: 0;
+      left: 16%;
+      right: 16%;
+      height: 1px;
+      pointer-events: none;
+      background: linear-gradient(90deg, transparent, rgba(242, 255, 224, 0.55), transparent)
+    }
+
+    .accent-glow-content {
+      position: relative;
+      z-index: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      white-space: nowrap
+    }
+
+    .accent-glow-content svg {
+      width: 14px;
+      height: 14px;
+      flex: none
+    }
+
+    .accent-glow-btn:hover:not(:disabled) {
+      filter: brightness(1.06)
+    }
+
+    .accent-glow-btn:active:not(:disabled) {
+      opacity: 0.9
+    }
+
+    .hero {
+      padding: clamp(44px, 7vw, 68px) 0 clamp(24px, 4vw, 36px)
+    }
+
+    h1 {
+      margin: 0;
+      max-width: 24ch;
+      font-size: clamp(1.75rem, 3.6vw, 2.5rem);
+      line-height: 1.1;
+      font-weight: 600;
+      letter-spacing: -0.025em;
+      color: var(--text)
+    }
+
+    h1 .alt {
+      color: var(--text-alt)
+    }
+
+    .hero-sub {
+      margin: 12px 0 0;
+      max-width: 56ch;
+      font-size: 15.5px;
+      line-height: 1.55;
+      color: var(--text-alt)
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-top: 20px
+    }
+
+    figure {
+      margin: 0
+    }
+
+    .video-card {
+      background: var(--surface-1);
+      border-radius: var(--radius-card);
+      padding: 4px
+    }
+
+    .video-frame {
+      position: relative;
+      border-radius: var(--radius-inner);
+      overflow: hidden;
+      background: #000000;
+      aspect-ratio: 16 / 9
+    }
+
+    .video-frame video {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      pointer-events: none;
+      background: #000000
+    }
+
+    .video-controls {
+      position: absolute;
+      bottom: 12px;
+      right: 12px;
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity var(--dur-base) var(--ease-smooth)
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .video-frame:hover .video-controls {
+        opacity: 1;
+        pointer-events: auto
+      }
+    }
+
+    .video-frame.controls-visible .video-controls,
+    .video-frame:focus-within .video-controls {
+      opacity: 1;
+      pointer-events: auto
+    }
+
+    .video-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      height: 34px;
+      padding: 0;
+      border: 0;
+      border-radius: var(--radius-pill);
+      background: rgba(12, 12, 14, 0.56);
+      -webkit-backdrop-filter: blur(12px);
+      backdrop-filter: blur(12px);
+      color: #ffffff;
+      cursor: pointer;
+      box-shadow: none;
+      transition: background-color var(--dur-fast) var(--ease-smooth), color var(--dur-fast) var(--ease-smooth), opacity var(--dur-fast) var(--ease-smooth)
+    }
+
+    .video-btn:hover {
+      background: rgba(12, 12, 14, 0.78);
+      color: #ffffff
+    }
+
+    .video-btn:active {
+      opacity: 0.82
+    }
+
+    .video-btn:focus-visible {
+      outline: 2px solid #F2FFE0;
+      outline-offset: 2px
+    }
+
+    .video-btn svg {
+      width: 15px;
+      height: 15px;
+      flex: none
+    }
+
+    .video-btn .icon-alt {
+      display: none
+    }
+
+    .video-btn[data-active="true"] .icon-default {
+      display: none
+    }
+
+    .video-btn[data-active="true"] .icon-alt {
+      display: block
+    }
+
+    @media (max-width: 479px) {
+      .video-controls {
+        bottom: 10px;
+        right: 10px
+      }
+
+      .video-btn {
+        width: 32px;
+        height: 32px
+      }
+
+      .video-btn svg {
+        width: 14px;
+        height: 14px
+      }
+    }
+
+    .specimen-section {
+      margin-top: clamp(48px, 7vw, 72px)
+    }
+
+    .specimen-card {
+      background: var(--surface-1);
+      border-radius: var(--radius-card);
+      padding: 4px
+    }
+
+    .specimen-frame {
+      border-radius: var(--radius-inner);
+      background: var(--card-inner);
+      padding: clamp(16px, 3vw, 24px);
+      display: flex;
+      flex-direction: column;
+      gap: clamp(24px, 4vw, 36px)
+    }
+
+    .specimen-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px
+    }
+
+    .toolbar-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px
+    }
+
+    .els-container {
+      width: 220px;
+      overflow: hidden;
+      border-radius: var(--radius-pill)
+    }
+
+    .els-track {
+      position: relative;
+      height: 36px;
+      background: var(--surface-1);
+      border-radius: var(--radius-pill);
+      cursor: url("grab-cursor.png") 8 8, grab;
+      touch-action: none;
+      user-select: none;
+      outline: none
+    }
+
+    .els-track.els-active {
+      cursor: url("grab-cursor.png") 8 8, grabbing
+    }
+
+    .els-track:focus-visible {
+      outline: 2px solid var(--text);
+      outline-offset: 2px
+    }
+
+    .els-fill {
+      position: absolute;
+      inset: 0;
+      width: 0%;
+      background: var(--primary);
+      border-radius: var(--radius-pill);
+      pointer-events: none;
+      opacity: 0.14;
+      transition: opacity var(--dur-fast) var(--ease-smooth)
+    }
+
+    .els-track.els-active .els-fill {
+      opacity: 0.22
+    }
+
+    .els-label {
+      position: absolute;
+      top: 50%;
+      left: 14px;
+      transform: translateY(-50%);
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text-alt);
+      pointer-events: none
+    }
+
+    .els-value {
+      position: absolute;
+      top: 50%;
+      right: 14px;
+      transform: translateY(-50%);
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--text);
+      pointer-events: none;
+      font-variant-numeric: tabular-nums
+    }
+
+    .els-hash-marks {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+      border-radius: var(--radius-pill)
+    }
+
+    .els-hash {
+      position: absolute;
+      top: 50%;
+      width: 1px;
+      height: 10px;
+      background: var(--text);
+      transform: translate(-50%, -50%);
+      opacity: 0;
+      transition: opacity var(--dur-fast) var(--ease-smooth)
+    }
+
+    .els-track.els-active .els-hash {
+      opacity: 0.22
+    }
+
+    .style-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 2px;
+      padding: 3px;
+      background: var(--surface-1);
+      border-radius: var(--radius-pill);
+      height: 36px
+    }
+
+    .style-btn {
+      height: 30px;
+      padding: 0 12px;
+      border: 0;
+      border-radius: var(--radius-pill);
+      background: transparent;
+      color: var(--text-alt);
+      font: 500 13px/1 var(--font-sans);
+      cursor: pointer;
+      transition: background-color var(--dur-fast) var(--ease-smooth), color var(--dur-fast) var(--ease-smooth), box-shadow var(--dur-fast) var(--ease-smooth)
+    }
+
+    .style-btn:hover {
+      color: var(--text)
+    }
+
+    .style-btn[aria-pressed="true"] {
+      background: var(--card-inner);
+      color: var(--text);
+      box-shadow: var(--shadow-raised)
+    }
+
+    .style-btn.is-italic-label {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 14px
+    }
+
+    .preset-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px
+    }
+
+    .preset-btn {
+      height: 30px;
+      padding: 0 11px;
+      border: 0;
+      border-radius: var(--radius-pill);
+      background: var(--surface-1);
+      color: var(--text-alt);
+      font: 500 12.5px/1 var(--font-sans);
+      cursor: pointer;
+      transition: background-color var(--dur-fast) var(--ease-smooth), color var(--dur-fast) var(--ease-smooth)
+    }
+
+    .preset-btn:hover {
+      background: var(--surface-2);
+      color: var(--text)
+    }
+
+    .preset-btn.is-active {
+      background: var(--primary);
+      color: var(--primary-foreground)
+    }
+
+    .specimen-stage {
+      min-height: clamp(160px, 24vw, 240px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: clamp(12px, 3vw, 28px) 8px
+    }
+
+    .hero-title {
+      margin: 0;
+      width: 100%;
+      font-family: var(--font-serif);
+      font-weight: var(--hero-weight, 400);
+      font-variation-settings: "wght" var(--hero-weight, 400);
+      font-synthesis: none;
+      font-size: clamp(46px, 9.5vw, 118px);
+      line-height: 0.96;
+      letter-spacing: -0.015em;
+      color: var(--text);
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      caret-color: var(--primary);
+      outline: none;
+      -webkit-user-modify: read-write-plaintext-only
+    }
+
+    .hero-title.is-italic {
+      font-style: italic
+    }
+
+    .hero-title em {
+      font-style: italic
+    }
+
+    .hero-title .dot {
+      color: var(--accent-blue)
+    }
+
+    .hero-title.is-empty::before {
+      content: "Curto Serif.";
+      color: var(--text-muted);
+      opacity: 0.4
+    }
+
+    .weight-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px
+    }
+
+    @media (max-width: 639px) {
+      .weight-strip {
+        grid-template-columns: repeat(2, 1fr)
+      }
+    }
+
+    .weight-chip {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 10px 12px;
+      border: 0;
+      border-radius: 8px;
+      background: var(--surface-1);
+      color: var(--text);
+      text-align: left;
+      cursor: pointer;
+      transition: background-color var(--dur-fast) var(--ease-smooth), opacity var(--dur-fast) var(--ease-smooth)
+    }
+
+    .weight-chip:hover {
+      background: var(--surface-2)
+    }
+
+    .weight-chip:active {
+      opacity: 0.85
+    }
+
+    .weight-chip[aria-pressed="true"] {
+      background: var(--surface-2)
+    }
+
+    .weight-glyph {
+      font-family: var(--font-serif);
+      font-size: 22px;
+      line-height: 1
+    }
+
+    .weight-meta {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 1px
+    }
+
+    .weight-name {
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--text)
+    }
+
+    .weight-num {
+      font-size: 11.5px;
+      color: var(--text-muted)
+    }
+
+    .anatomy-section {
+      margin-top: clamp(48px, 7vw, 72px)
+    }
+
+    .glyph-tabs {
+      display: inline-flex;
+      align-items: center;
+      gap: 2px;
+      padding: 3px;
+      background: var(--surface-1);
+      border-radius: var(--radius-pill);
+      height: 36px
+    }
+
+    .glyph-tab {
+      min-width: 34px;
+      height: 30px;
+      padding: 0 11px;
+      border: 0;
+      border-radius: var(--radius-pill);
+      background: transparent;
+      color: var(--text-alt);
+      font-family: var(--font-serif);
+      font-size: 16px;
+      line-height: 1;
+      cursor: pointer;
+      transition: background-color var(--dur-fast) var(--ease-smooth), color var(--dur-fast) var(--ease-smooth)
+    }
+
+    .glyph-tab:hover {
+      color: var(--text)
+    }
+
+    .glyph-tab[aria-pressed="true"] {
+      background: var(--primary);
+      color: var(--primary-foreground)
+    }
+
+    .anatomy-canvas-wrap {
+      position: relative;
+      width: 100%;
+      border-radius: 8px;
+      overflow: hidden;
+      background: var(--card-inner)
+    }
+
+    .anatomy-svg {
+      display: block;
+      width: 100%;
+      height: auto;
+      user-select: none
+    }
+
+    .anatomy-svg .guide-line {
+      stroke: var(--surface-2);
+      stroke-width: 1
+    }
+
+    .anatomy-svg .guide-line.is-dashed {
+      stroke-dasharray: 3 3
+    }
+
+    .anatomy-svg .guide-label {
+      fill: var(--text-muted);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.01em
+    }
+
+    .anatomy-svg .glyph-fill {
+      fill: var(--accent-blue);
+      fill-opacity: 0.08;
+      transition: fill-opacity var(--dur-base) var(--ease-smooth)
+    }
+
+    .anatomy-svg.no-fill .glyph-fill {
+      fill-opacity: 0
+    }
+
+    .anatomy-svg .glyph-stroke {
+      fill: none;
+      stroke: var(--text);
+      stroke-width: 1.35
+    }
+
+    .anatomy-svg .bezier-arm {
+      stroke: var(--accent-blue);
+      stroke-opacity: 0.45;
+      stroke-width: 0.9
+    }
+
+    .anatomy-svg .node-on {
+      fill: var(--card-inner);
+      stroke: var(--accent-blue);
+      stroke-width: 1.35;
+      cursor: crosshair
+    }
+
+    .anatomy-svg .node-implied {
+      fill: var(--accent-blue);
+      fill-opacity: 0.28;
+      stroke: var(--accent-blue);
+      stroke-width: 1.15;
+      cursor: crosshair
+    }
+
+    .anatomy-svg .node-off {
+      fill: var(--accent-blue);
+      stroke: var(--card-inner);
+      stroke-width: 1.1;
+      cursor: crosshair
+    }
+
+    .anatomy-svg .node-hit {
+      transition: stroke var(--dur-fast) var(--ease-smooth), stroke-width var(--dur-fast) var(--ease-smooth)
+    }
+
+    .anatomy-svg .node-hit:hover {
+      stroke: var(--text);
+      stroke-width: 1.8
+    }
+
+    .anatomy-svg .callout-line {
+      stroke: var(--text-muted);
+      stroke-width: 1;
+      stroke-opacity: 0.65;
+      fill: none
+    }
+
+    .anatomy-svg .callout-pin {
+      fill: var(--accent-blue)
+    }
+
+    .anatomy-svg .callout-label {
+      fill: var(--text);
+      font-family: var(--font-sans);
+      font-size: 12.5px;
+      font-weight: 500
+    }
+
+    .anatomy-svg.hide-nodes .layer-nodes,
+    .anatomy-svg.hide-metrics .layer-metrics,
+    .anatomy-svg.hide-anatomy .layer-anatomy {
+      display: none
+    }
+
+    .anatomy-footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 12px;
+      color: var(--text-muted)
+    }
+
+    .anatomy-legend {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px
+    }
+
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px
+    }
+
+    .legend-swatch {
+      display: inline-block;
+      flex: none
+    }
+
+    .legend-swatch--on {
+      width: 8px;
+      height: 8px;
+      border: 1.5px solid var(--accent-blue);
+      background: var(--card-inner)
+    }
+
+    .legend-swatch--implied {
+      width: 7px;
+      height: 7px;
+      transform: rotate(45deg);
+      border: 1.25px solid var(--accent-blue);
+      background: rgba(120, 119, 255, 0.25)
+    }
+
+    .legend-swatch--off {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent-blue)
+    }
+
+    .anatomy-stats {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-variant-numeric: tabular-nums
+    }
+
+    @media (max-width: 639px) {
+      :root {
+        --gutter: 14px
+      }
+
+      .specimen-frame {
+        padding: 12px;
+        gap: 18px
+      }
+
+      .anatomy-svg .guide-label {
+        font-size: 12px
+      }
+
+      .anatomy-svg .callout-label {
+        font-size: 13.5px
+      }
+    }
+
+    figcaption {
+      margin-top: 10px;
+      padding-left: 2px;
+      font-size: 13.5px;
+      color: var(--text-alt)
+    }
+
+    figcaption strong {
+      color: var(--text);
+      font-weight: 600
+    }
+
+    figcaption a {
+      color: var(--text);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      text-decoration-thickness: 1px
+    }
+
+    .start-section {
+      margin-top: clamp(48px, 7vw, 72px)
+    }
+
+    .start-title {
+      margin: 0 0 18px;
+      font-size: 1.25rem;
+      line-height: 1.2;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      color: var(--text)
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px
+    }
+
+    @media (min-width: 640px) {
+      .grid {
+        grid-template-columns: repeat(2, 1fr)
+      }
+    }
+
+    .start-card {
+      display: flex;
+      flex-direction: column;
+      padding: 7px;
+      border-radius: var(--radius-card);
+      background: var(--surface-1)
+    }
+
+    .start-body {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      gap: 6px;
+      padding: 16px 14px
+    }
+
+    .start-card h3 {
+      margin: 0;
+      font-size: 14.5px;
+      line-height: 1.3;
+      font-weight: 600;
+      color: var(--text)
+    }
+
+    .start-card p {
+      margin: 0;
+      font-size: 13.5px;
+      line-height: 1.45;
+      color: var(--text-alt);
+      max-width: 40ch
+    }
+
+    .command {
+      position: relative;
+      margin-top: auto
+    }
+
+    .command-box {
+      position: relative;
+      border-radius: var(--radius-inner);
+      background: var(--code-bg)
+    }
+
+    .command pre {
+      margin: 0;
+      padding: 12px 44px 12px 14px;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      color: var(--code-text);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      line-height: 1.62
+    }
+
+    .command .kw {
+      color: #7877ff
+    }
+
+    .command .prop {
+      color: #f3f3f1
+    }
+
+    .command .val {
+      color: #b4b3ff
+    }
+
+    .command .muted {
+      color: #9ca3af
+    }
+
+    .copy {
+      position: absolute;
+      top: 7px;
+      right: 7px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      padding: 0;
+      border: 0;
+      border-radius: 7px;
+      background: var(--code-btn);
+      color: #b4b4b8;
+      cursor: pointer;
+      transition: background-color var(--dur-fast) var(--ease-smooth), color var(--dur-fast) var(--ease-smooth), opacity var(--dur-fast) var(--ease-smooth)
+    }
+
+    .copy:hover {
+      color: #ffffff;
+      background: #303036
+    }
+
+    .copy:active {
+      opacity: 0.82
+    }
+
+    .copy:focus-visible {
+      outline: 2px solid var(--primary);
+      outline-offset: 2px
+    }
+
+    .copy svg {
+      position: absolute;
+      width: 14px;
+      height: 14px;
+      pointer-events: none;
+      transition: opacity var(--dur-base) var(--ease-smooth)
+    }
+
+    .copy .idle {
+      opacity: 1
+    }
+
+    .copy .done {
+      opacity: 0
+    }
+
+    .copy .done path {
+      stroke-dasharray: 1;
+      stroke-dashoffset: 1;
+      transition: stroke-dashoffset var(--dur-base) var(--ease-smooth) 0.05s
+    }
+
+    .copy.copied {
+      color: #ffffff
+    }
+
+    .copy.copied .idle {
+      opacity: 0
+    }
+
+    .copy.copied .done {
+      opacity: 1
+    }
+
+    .copy.copied .done path {
+      stroke-dashoffset: 0
+    }
+
+    footer {
+      background: var(--bg);
+      padding: clamp(56px, 9vw, 96px) 0 0;
+      overflow: hidden;
+      text-align: center
+    }
+
+    .footer-meta {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+      margin-bottom: clamp(18px, 3vw, 28px)
+    }
+
+    .footer-tagline {
+      margin: 0;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--text-alt)
+    }
+
+    .footer-tagline a {
+      color: var(--text);
+      text-decoration: none
+    }
+
+    .footer-tagline a:hover {
+      text-decoration: underline;
+      text-underline-offset: 3px
+    }
+
+    .footer-mark {
+      width: 100%;
+      max-width: 820px;
+      margin: 0 auto;
+      overflow: hidden;
+      pointer-events: none;
+      user-select: none
+    }
+
+    .footer-mark-text {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: clamp(64px, 15.5vw, 172px);
+      font-weight: 500;
+      line-height: 0.85;
+      letter-spacing: -0.02em;
+      color: var(--text);
+      margin-bottom: -0.14em;
+      opacity: 0.45;
+      -webkit-mask-image: linear-gradient(to bottom, #000 0%, rgba(0, 0, 0, 0.42) 34%, transparent 62%);
+      mask-image: linear-gradient(to bottom, #000 0%, rgba(0, 0, 0, 0.42) 34%, transparent 62%)
+    }
+
+    .footer-mark-text em {
+      font-style: italic
+    }
+
+    @media (max-width: 639px) {
+      .els-container {
+        width: 100%
+      }
+
+      .toolbar-controls {
+        width: 100%
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      *,
+      *::before,
+      *::after {
+        animation: none !important;
+        transition: none !important
+      }
+
+      html {
+        scroll-behavior: auto
+      }
+    }
+  </style>
 
   <meta name="description"
     content="Curto Serif is a free, open-source display serif for editorial design. Variable weights 400-700, true italics, 376 glyphs, 86 languages, under SIL OFL. By Dev Chauhan.">
@@ -97,20 +1319,11 @@
 </head>
 
 <body>
-  <header class="wrap">
-    <a class="top-banner" href="CurtoSerif-1.001.zip" download>
-      <span><strong>Curto Serif v1.001</strong> - variable &amp; italic</span><span
-        class="banner-cta">Download <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M5 12h14m-7-7 7 7-7 7" />
-        </svg></span>
-    </a>
-  </header>
-
   <main id="top" class="wrap">
     <section class="hero">
       <h1>Editorial display serif <span class="alt">built for bold titles.</span></h1>
-      <p class="hero-sub">Free, open-source variable serif for editorial headlines and brand identities. Weights 400-700,
+      <p class="hero-sub">Free, open-source variable serif for editorial headlines and brand identities. Weights
+        400-700,
         true italics, 376 glyphs, and 86 languages.</p>
       <div class="hero-actions">
         <a class="accent-glow-btn accent-glow-sm" href="CurtoSerif-1.001.zip" download>
@@ -123,7 +1336,7 @@
               <polyline points="7 10 12 15 17 10" />
               <line x1="12" y1="15" x2="12" y2="3" />
             </svg>
-            Download v1.001
+            Download
           </span>
         </a>
         <a class="btn btn-secondary" href="https://github.com/dqev/curto" target="_blank" rel="noopener noreferrer">
@@ -131,16 +1344,31 @@
             <path
               d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z" />
           </svg>
-          Source on GitHub
+          GitHub
         </a>
+        <button class="btn btn-secondary prompt-btn" id="copyPromptBtn" type="button" aria-label="Copy AI agent prompt">
+          <span class="prompt-icon" aria-hidden="true">
+            <svg class="idle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round">
+              <rect x="9" y="9" width="12" height="12" rx="2" />
+              <path d="M5 15V5a2 2 0 0 1 2-2h10" />
+            </svg>
+            <svg class="done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path pathLength="1" d="M5 12.5l4.5 4.5L19 7.5" />
+            </svg>
+          </span>
+          <span id="copyPromptLabel">Copy Prompt</span>
+        </button>
       </div>
     </section>
 
     <figure>
       <div class="video-card">
         <div class="video-frame">
-          <video id="showcaseVideo" src="Curto.mp4" poster="hero-poster.webp" width="1920" height="1080" autoplay muted loop playsinline
-            preload="metadata" disablepictureinpicture aria-label="Curto Serif typeface showcase"></video>
+          <video id="showcaseVideo" src="Curto.mp4" poster="hero-poster.webp" width="1920" height="1080" autoplay muted
+            loop playsinline preload="metadata" disablepictureinpicture
+            aria-label="Curto Serif typeface showcase"></video>
           <div class="video-controls" role="group" aria-label="Video controls">
             <button class="video-btn" id="videoPlayBtn" type="button" data-active="false" aria-label="Pause video"
               title="Pause video">
@@ -188,68 +1416,69 @@
       <h2 id="specimen-heading" class="start-title">Try it live</h2>
       <figure>
         <div class="specimen-card">
-        <div class="specimen-frame">
-          <div class="specimen-toolbar">
-            <div class="toolbar-controls">
-              <div class="els-container" id="elsContainer">
-                <div class="els-track" id="elsTrack" tabindex="0" role="slider" aria-label="Font weight"
-                  aria-valuemin="400" aria-valuemax="700" aria-valuenow="400" aria-valuetext="400">
-                  <div class="els-fill" id="elsFill"></div>
-                  <span class="els-label">Weight</span>
-                  <span class="els-value" id="elsValue">400</span>
-                  <div class="els-hash-marks" id="elsHashMarks"></div>
+          <div class="specimen-frame">
+            <div class="specimen-toolbar">
+              <div class="toolbar-controls">
+                <div class="els-container" id="elsContainer">
+                  <div class="els-track" id="elsTrack" tabindex="0" role="slider" aria-label="Font weight"
+                    aria-valuemin="400" aria-valuemax="700" aria-valuenow="400" aria-valuetext="400">
+                    <div class="els-fill" id="elsFill"></div>
+                    <span class="els-label">Weight</span>
+                    <span class="els-value" id="elsValue">400</span>
+                    <div class="els-hash-marks" id="elsHashMarks"></div>
+                  </div>
+                </div>
+                <div class="style-toggle" role="group" aria-label="Font style">
+                  <button class="style-btn" type="button" data-style="normal" aria-pressed="true">Roman</button>
+                  <button class="style-btn is-italic-label" type="button" data-style="italic"
+                    aria-pressed="false">Italic</button>
                 </div>
               </div>
-              <div class="style-toggle" role="group" aria-label="Font style">
-                <button class="style-btn" type="button" data-style="normal" aria-pressed="true">Roman</button>
-                <button class="style-btn is-italic-label" type="button" data-style="italic"
-                  aria-pressed="false">Italic</button>
+              <div class="preset-row" aria-label="Sample text presets">
+                <button class="preset-btn is-active" type="button" data-preset="default">Specimen</button>
+                <button class="preset-btn" type="button" data-preset="editorial">Editorial</button>
+                <button class="preset-btn" type="button" data-preset="alphabet">Glyphs</button>
               </div>
             </div>
-            <div class="preset-row" aria-label="Sample text presets">
-              <button class="preset-btn is-active" type="button" data-preset="default">Specimen</button>
-              <button class="preset-btn" type="button" data-preset="editorial">Editorial</button>
-              <button class="preset-btn" type="button" data-preset="alphabet">Glyphs</button>
+
+            <div class="specimen-stage">
+              <div class="hero-title" id="specimenTitle" contenteditable="true" spellcheck="false" role="textbox"
+                aria-multiline="true" aria-label="Editable Curto Serif specimen">Curto <em>Serif</em><span
+                  class="dot">.</span></div>
+            </div>
+
+            <div class="weight-strip" aria-label="Weight presets">
+              <button class="weight-chip" type="button" data-weight="400" aria-pressed="true">
+                <span class="weight-glyph" style="font-weight: 400;">Aa</span>
+                <span class="weight-meta">
+                  <span class="weight-name">Regular</span>
+                  <span class="weight-num">400</span>
+                </span>
+              </button>
+              <button class="weight-chip" type="button" data-weight="500" aria-pressed="false">
+                <span class="weight-glyph" style="font-weight: 500;">Aa</span>
+                <span class="weight-meta">
+                  <span class="weight-name">Medium</span>
+                  <span class="weight-num">500</span>
+                </span>
+              </button>
+              <button class="weight-chip" type="button" data-weight="600" aria-pressed="false">
+                <span class="weight-glyph" style="font-weight: 600;">Aa</span>
+                <span class="weight-meta">
+                  <span class="weight-name">SemiBold</span>
+                  <span class="weight-num">600</span>
+                </span>
+              </button>
+              <button class="weight-chip" type="button" data-weight="700" aria-pressed="false">
+                <span class="weight-glyph" style="font-weight: 700;">Aa</span>
+                <span class="weight-meta">
+                  <span class="weight-name">Bold</span>
+                  <span class="weight-num">700</span>
+                </span>
+              </button>
             </div>
           </div>
-
-          <div class="specimen-stage">
-            <div class="hero-title" id="specimenTitle" contenteditable="true" spellcheck="false"
-              role="textbox" aria-multiline="true" aria-label="Editable Curto Serif specimen">Curto <em>Serif</em><span class="dot">.</span></div>
-          </div>
-
-          <div class="weight-strip" aria-label="Weight presets">
-            <button class="weight-chip" type="button" data-weight="400" aria-pressed="true">
-              <span class="weight-glyph" style="font-weight: 400;">Aa</span>
-              <span class="weight-meta">
-                <span class="weight-name">Regular</span>
-                <span class="weight-num">400</span>
-              </span>
-            </button>
-            <button class="weight-chip" type="button" data-weight="500" aria-pressed="false">
-              <span class="weight-glyph" style="font-weight: 500;">Aa</span>
-              <span class="weight-meta">
-                <span class="weight-name">Medium</span>
-                <span class="weight-num">500</span>
-              </span>
-            </button>
-            <button class="weight-chip" type="button" data-weight="600" aria-pressed="false">
-              <span class="weight-glyph" style="font-weight: 600;">Aa</span>
-              <span class="weight-meta">
-                <span class="weight-name">SemiBold</span>
-                <span class="weight-num">600</span>
-              </span>
-            </button>
-            <button class="weight-chip" type="button" data-weight="700" aria-pressed="false">
-              <span class="weight-glyph" style="font-weight: 700;">Aa</span>
-              <span class="weight-meta">
-                <span class="weight-name">Bold</span>
-                <span class="weight-num">700</span>
-              </span>
-            </button>
-          </div>
         </div>
-      </div>
       </figure>
     </section>
 
@@ -267,8 +1496,10 @@
               </div>
               <div class="preset-row" role="group" aria-label="Outline view layers">
                 <button class="preset-btn is-active" type="button" data-layer="nodes" aria-pressed="true">Nodes</button>
-                <button class="preset-btn is-active" type="button" data-layer="metrics" aria-pressed="true">Metrics</button>
-                <button class="preset-btn is-active" type="button" data-layer="anatomy" aria-pressed="true">Anatomy</button>
+                <button class="preset-btn is-active" type="button" data-layer="metrics"
+                  aria-pressed="true">Metrics</button>
+                <button class="preset-btn is-active" type="button" data-layer="anatomy"
+                  aria-pressed="true">Anatomy</button>
                 <button class="preset-btn is-active" type="button" data-layer="fill" aria-pressed="true">Fill</button>
               </div>
             </div>
@@ -280,9 +1511,12 @@
 
             <div class="anatomy-footer">
               <div class="anatomy-legend">
-                <span class="legend-item"><span class="legend-swatch legend-swatch--on" aria-hidden="true"></span>On-curve</span>
-                <span class="legend-item"><span class="legend-swatch legend-swatch--implied" aria-hidden="true"></span>Implied</span>
-                <span class="legend-item"><span class="legend-swatch legend-swatch--off" aria-hidden="true"></span>Off-curve handle</span>
+                <span class="legend-item"><span class="legend-swatch legend-swatch--on"
+                    aria-hidden="true"></span>On-curve</span>
+                <span class="legend-item"><span class="legend-swatch legend-swatch--implied"
+                    aria-hidden="true"></span>Implied</span>
+                <span class="legend-item"><span class="legend-swatch legend-swatch--off"
+                    aria-hidden="true"></span>Off-curve handle</span>
               </div>
               <div class="anatomy-stats" id="anatomyStats">UPM 1000</div>
             </div>
@@ -750,7 +1984,7 @@
       track.addEventListener('focus', function () { if (!dragging) track.classList.add('els-active'); });
       track.addEventListener('blur', function () { if (!dragging) track.classList.remove('els-active'); });
 
-      var CURTO_GLYPHS = {"g":{"adv":402,"lsb":14,"d":"M178 -183Q102 -183 58.0 -157.0Q14 -131 14 -94Q14 -79 19.0 -67.0Q24 -55 40.5 -38.5Q57 -22 91 3Q103 12 103.0 20.5Q103 29 91 33Q55 46 48.0 66.0Q41 86 65 103L137 156Q150 165 136 170Q95 187 71.0 223.0Q47 259 47 299Q47 338 67.0 370.0Q87 402 121.0 420.5Q155 439 197 439Q209 439 221.0 437.0Q233 435 243 432Q257 427 260 439Q269 471 293.5 489.5Q318 508 342 508Q365 508 379.5 496.5Q394 485 394 468Q394 454 384.0 445.5Q374 437 359 437Q346 437 340.0 441.5Q334 446 329.0 450.0Q324 454 313 454Q289 454 283 432Q280 424 283.5 417.5Q287 411 294 405Q318 386 331.5 358.0Q345 330 345 296Q345 255 325.5 222.5Q306 190 272.5 171.5Q239 153 197 153Q179 153 166.0 146.5Q153 140 140 128L123 112Q110 99 115.5 86.5Q121 74 143 74H229Q301 74 343.0 44.0Q385 14 385 -39Q385 -80 357.0 -113.0Q329 -146 282.5 -164.5Q236 -183 178 -183ZM196 174Q232 174 253.0 207.5Q274 241 274 298Q274 353 252.5 386.5Q231 420 196 420Q161 420 139.5 386.5Q118 353 118 298Q118 241 139.0 207.5Q160 174 196 174ZM190 -164Q244 -164 282.5 -134.0Q321 -104 321 -58Q321 -20 294.5 1.0Q268 22 220 22H197Q166 22 150.5 17.0Q135 12 121 -1Q90 -29 82.0 -46.0Q74 -63 74 -81Q74 -118 104.5 -141.0Q135 -164 190 -164Z","on":[[178,-183,1],[58,-157,0],[14,-94,1],[19,-67,0],[40,-38,0],[91,3,1],[103,20,0],[91,33,1],[48,66,0],[65,103,1],[137,156,1],[136,170,1],[71,223,0],[47,299,1],[67,370,0],[121,420,0],[197,439,1],[221,437,0],[243,432,1],[260,439,1],[294,490,0],[342,508,1],[380,496,0],[394,468,1],[384,446,0],[359,437,1],[340,442,0],[329,450,0],[313,454,1],[283,432,1],[284,418,0],[294,405,1],[332,358,0],[345,296,1],[326,222,0],[272,172,0],[197,153,1],[166,146,0],[140,128,1],[123,112,1],[116,86,0],[143,74,1],[229,74,1],[343,44,0],[385,-39,1],[357,-113,0],[282,-164,0],[196,174,1],[253,208,0],[274,298,1],[252,386,0],[196,420,1],[140,386,0],[118,298,1],[139,208,0],[190,-164,1],[282,-134,0],[321,-58,1],[294,1,0],[220,22,1],[197,22,1],[150,17,0],[121,-1,1],[82,-46,0],[74,-81,1],[104,-141,0]],"off":[[102,-183],[14,-131],[14,-79],[24,-55],[57,-22],[103,12],[103,29],[55,46],[41,86],[150,165],[95,187],[47,259],[47,338],[87,402],[155,439],[209,439],[233,435],[257,427],[269,471],[318,508],[365,508],[394,485],[394,454],[374,437],[346,437],[334,446],[324,454],[289,454],[280,424],[287,411],[318,386],[345,330],[345,255],[306,190],[239,153],[179,153],[153,140],[110,99],[121,74],[301,74],[385,14],[385,-80],[329,-146],[236,-183],[232,174],[274,241],[274,353],[231,420],[161,420],[118,353],[118,241],[160,174],[244,-164],[321,-104],[321,-20],[268,22],[166,22],[135,12],[90,-29],[74,-63],[74,-118],[135,-164]],"arms":[[178,-183,102,-183],[102,-183,58,-157],[58,-157,14,-131],[14,-131,14,-94],[14,-94,14,-79],[14,-79,19,-67],[19,-67,24,-55],[24,-55,40,-38],[40,-38,57,-22],[57,-22,91,3],[91,3,103,12],[103,12,103,20],[103,20,103,29],[103,29,91,33],[91,33,55,46],[55,46,48,66],[48,66,41,86],[41,86,65,103],[137,156,150,165],[150,165,136,170],[136,170,95,187],[95,187,71,223],[71,223,47,259],[47,259,47,299],[47,299,47,338],[47,338,67,370],[67,370,87,402],[87,402,121,420],[121,420,155,439],[155,439,197,439],[197,439,209,439],[209,439,221,437],[221,437,233,435],[233,435,243,432],[243,432,257,427],[257,427,260,439],[260,439,269,471],[269,471,294,490],[294,490,318,508],[318,508,342,508],[342,508,365,508],[365,508,380,496],[380,496,394,485],[394,485,394,468],[394,468,394,454],[394,454,384,446],[384,446,374,437],[374,437,359,437],[359,437,346,437],[346,437,340,442],[340,442,334,446],[334,446,329,450],[329,450,324,454],[324,454,313,454],[313,454,289,454],[289,454,283,432],[283,432,280,424],[280,424,284,418],[284,418,287,411],[287,411,294,405],[294,405,318,386],[318,386,332,358],[332,358,345,330],[345,330,345,296],[345,296,345,255],[345,255,326,222],[326,222,306,190],[306,190,272,172],[272,172,239,153],[239,153,197,153],[197,153,179,153],[179,153,166,146],[166,146,153,140],[153,140,140,128],[123,112,110,99],[110,99,116,86],[116,86,121,74],[121,74,143,74],[229,74,301,74],[301,74,343,44],[343,44,385,14],[385,14,385,-39],[385,-39,385,-80],[385,-80,357,-113],[357,-113,329,-146],[329,-146,282,-164],[282,-164,236,-183],[236,-183,178,-183],[196,174,232,174],[232,174,253,208],[253,208,274,241],[274,241,274,298],[274,298,274,353],[274,353,252,386],[252,386,231,420],[231,420,196,420],[196,420,161,420],[161,420,140,386],[140,386,118,353],[118,353,118,298],[118,298,118,241],[118,241,139,208],[139,208,160,174],[160,174,196,174],[190,-164,244,-164],[244,-164,282,-134],[282,-134,321,-104],[321,-104,321,-58],[321,-58,321,-20],[321,-20,294,1],[294,1,268,22],[268,22,220,22],[197,22,166,22],[166,22,150,17],[150,17,135,12],[135,12,121,-1],[121,-1,90,-29],[90,-29,82,-46],[82,-46,74,-63],[74,-63,74,-81],[74,-81,74,-118],[74,-118,104,-141],[104,-141,135,-164],[135,-164,190,-164]]},"a":{"adv":399,"lsb":24,"d":"M120 -8Q78 -8 51.0 15.0Q24 38 24 75Q24 111 51.0 143.5Q78 176 125.0 202.5Q172 229 232 246Q245 249 245 260V337Q245 378 230.0 395.5Q215 413 189 413Q164 413 143.5 393.5Q123 374 114 330Q109 302 92.5 290.0Q76 278 59 278Q31 278 31 302Q31 327 47.5 351.0Q64 375 91.0 395.0Q118 415 150.0 427.0Q182 439 214 439Q313 439 313 341V81Q313 45 334 45Q347 45 358.0 60.0Q369 75 369 110Q369 124 382 124Q394 124 394 110Q394 48 368.5 20.0Q343 -8 311 -8Q287 -8 273.0 9.0Q259 26 254 48Q253 57 245.5 57.0Q238 57 231 49Q207 21 182.0 6.5Q157 -8 120 -8ZM147 31Q173 31 195.0 46.5Q217 62 231.0 89.0Q245 116 245 149V211Q245 226 224 220Q163 201 129.5 168.5Q96 136 96 90Q96 31 147 31Z","on":[[120,-8,1],[51,15,0],[24,75,1],[51,144,0],[125,202,0],[232,246,1],[245,260,1],[245,337,1],[230,396,0],[189,413,1],[144,394,0],[114,330,1],[92,290,0],[59,278,1],[31,302,1],[48,351,0],[91,395,0],[150,427,0],[214,439,1],[313,341,1],[313,81,1],[334,45,1],[358,60,0],[369,110,1],[382,124,1],[394,110,1],[368,20,0],[311,-8,1],[273,9,0],[254,48,1],[246,57,0],[231,49,1],[182,6,0],[147,31,1],[195,46,0],[231,89,0],[245,149,1],[245,211,1],[224,220,1],[130,168,0],[96,90,1]],"off":[[78,-8],[24,38],[24,111],[78,176],[172,229],[245,249],[245,378],[215,413],[164,413],[123,374],[109,302],[76,278],[31,278],[31,327],[64,375],[118,415],[182,439],[313,439],[313,45],[347,45],[369,75],[369,124],[394,124],[394,48],[343,-8],[287,-8],[259,26],[253,57],[238,57],[207,21],[157,-8],[173,31],[217,62],[245,116],[245,226],[163,201],[96,136],[96,31]],"arms":[[120,-8,78,-8],[78,-8,51,15],[51,15,24,38],[24,38,24,75],[24,75,24,111],[24,111,51,144],[51,144,78,176],[78,176,125,202],[125,202,172,229],[172,229,232,246],[232,246,245,249],[245,249,245,260],[245,337,245,378],[245,378,230,396],[230,396,215,413],[215,413,189,413],[189,413,164,413],[164,413,144,394],[144,394,123,374],[123,374,114,330],[114,330,109,302],[109,302,92,290],[92,290,76,278],[76,278,59,278],[59,278,31,278],[31,278,31,302],[31,302,31,327],[31,327,48,351],[48,351,64,375],[64,375,91,395],[91,395,118,415],[118,415,150,427],[150,427,182,439],[182,439,214,439],[214,439,313,439],[313,439,313,341],[313,81,313,45],[313,45,334,45],[334,45,347,45],[347,45,358,60],[358,60,369,75],[369,75,369,110],[369,110,369,124],[369,124,382,124],[382,124,394,124],[394,124,394,110],[394,110,394,48],[394,48,368,20],[368,20,343,-8],[343,-8,311,-8],[311,-8,287,-8],[287,-8,273,9],[273,9,259,26],[259,26,254,48],[254,48,253,57],[253,57,246,57],[246,57,238,57],[238,57,231,49],[231,49,207,21],[207,21,182,6],[182,6,157,-8],[157,-8,120,-8],[147,31,173,31],[173,31,195,46],[195,46,217,62],[217,62,231,89],[231,89,245,116],[245,116,245,149],[245,211,245,226],[245,226,224,220],[224,220,163,201],[163,201,130,168],[130,168,96,136],[96,136,96,90],[96,90,96,31],[96,31,147,31]]},"R":{"adv":513,"lsb":19,"d":"M450 -8Q363 -8 339 89L316 184Q305 230 291.5 253.5Q278 277 254.5 285.5Q231 294 190 294Q160 294 160 272V60Q160 42 168.0 35.5Q176 29 204 25L241 20Q252 18 252 10Q252 0 237 0H34Q19 0 19 9Q19 17 32 20L55 23Q76 26 82.5 32.0Q89 38 89 56V556Q89 574 82.5 580.0Q76 586 55 589L32 592Q19 595 19 603Q19 612 34 612H237Q296 612 342.0 592.5Q388 573 414.0 538.5Q440 504 440 459Q440 406 402.0 363.0Q364 320 306 302Q299 300 298.5 296.0Q298 292 305 290Q337 277 355.5 254.0Q374 231 384 193L406 106Q417 63 432.0 44.0Q447 25 470 25Q478 25 484.5 26.5Q491 28 501 35Q509 40 516.0 37.5Q523 35 523 28Q523 13 501.0 2.5Q479 -8 450 -8ZM227 315Q295 315 330.0 354.0Q365 393 365 457Q365 520 324.5 555.5Q284 591 213 591Q160 591 160 557V362Q160 315 227 315Z","on":[[450,-8,1],[339,89,1],[316,184,1],[292,254,0],[254,286,0],[190,294,1],[160,272,1],[160,60,1],[168,36,0],[204,25,1],[241,20,1],[252,10,1],[237,0,1],[34,0,1],[19,9,1],[32,20,1],[55,23,1],[82,32,0],[89,56,1],[89,556,1],[82,580,0],[55,589,1],[32,592,1],[19,603,1],[34,612,1],[237,612,1],[342,592,0],[414,538,0],[440,459,1],[402,363,0],[306,302,1],[298,296,0],[305,290,1],[356,254,0],[384,193,1],[406,106,1],[432,44,0],[470,25,1],[484,26,0],[501,35,1],[516,38,0],[523,28,1],[501,2,0],[227,315,1],[330,354,0],[365,457,1],[324,556,0],[213,591,1],[160,557,1],[160,362,1]],"off":[[363,-8],[305,230],[278,277],[231,294],[160,294],[160,42],[176,29],[252,18],[252,0],[19,0],[19,17],[76,26],[89,38],[89,574],[76,586],[19,595],[19,612],[296,612],[388,573],[440,504],[440,406],[364,320],[299,300],[298,292],[337,277],[374,231],[417,63],[447,25],[478,25],[491,28],[509,40],[523,35],[523,13],[479,-8],[295,315],[365,393],[365,520],[284,591],[160,591],[160,315]],"arms":[[450,-8,363,-8],[363,-8,339,89],[316,184,305,230],[305,230,292,254],[292,254,278,277],[278,277,254,286],[254,286,231,294],[231,294,190,294],[190,294,160,294],[160,294,160,272],[160,60,160,42],[160,42,168,36],[168,36,176,29],[176,29,204,25],[241,20,252,18],[252,18,252,10],[252,10,252,0],[252,0,237,0],[34,0,19,0],[19,0,19,9],[19,9,19,17],[19,17,32,20],[55,23,76,26],[76,26,82,32],[82,32,89,38],[89,38,89,56],[89,556,89,574],[89,574,82,580],[82,580,76,586],[76,586,55,589],[32,592,19,595],[19,595,19,603],[19,603,19,612],[19,612,34,612],[237,612,296,612],[296,612,342,592],[342,592,388,573],[388,573,414,538],[414,538,440,504],[440,504,440,459],[440,459,440,406],[440,406,402,363],[402,363,364,320],[364,320,306,302],[306,302,299,300],[299,300,298,296],[298,296,298,292],[298,292,305,290],[305,290,337,277],[337,277,356,254],[356,254,374,231],[374,231,384,193],[406,106,417,63],[417,63,432,44],[432,44,447,25],[447,25,470,25],[470,25,478,25],[478,25,484,26],[484,26,491,28],[491,28,501,35],[501,35,509,40],[509,40,516,38],[516,38,523,35],[523,35,523,28],[523,28,523,13],[523,13,501,2],[501,2,479,-8],[479,-8,450,-8],[227,315,295,315],[295,315,330,354],[330,354,365,393],[365,393,365,457],[365,457,365,520],[365,520,324,556],[324,556,284,591],[284,591,213,591],[213,591,160,591],[160,591,160,557],[160,362,160,315],[160,315,227,315]]},"&":{"adv":579,"lsb":32,"d":"M206 -8Q151 -8 112.0 13.0Q73 34 52.5 68.5Q32 103 32 143Q32 207 72.5 259.0Q113 311 179 346Q190 352 183 362Q154 403 139.0 434.0Q124 465 124 498Q124 550 167.5 586.5Q211 623 282 623Q324 623 353.0 607.0Q382 591 397.0 566.5Q412 542 412 518Q412 475 380.0 439.0Q348 403 277 371Q265 365 272 355L399 182Q410 168 418 183Q429 203 439.5 223.5Q450 244 456 257Q467 281 463.0 292.5Q459 304 439 307L404 311Q391 312 391 321Q391 330 405 330H580Q594 330 594 320Q594 311 581 310L562 309Q540 307 520.5 295.0Q501 283 485 251Q476 232 463.0 206.5Q450 181 436 157Q427 143 437 129L495 50Q505 37 512.5 30.5Q520 24 532 23L576 20Q588 19 588 9Q588 0 574 0H472Q453 0 443 14L397 75Q388 86 378 76Q337 30 293.5 11.0Q250 -8 206 -8ZM262 389Q308 413 330.5 447.0Q353 481 353 514Q353 535 346.5 554.5Q340 574 324.0 587.0Q308 600 277 600Q236 600 211.5 574.0Q187 548 187 516Q187 488 199.0 462.5Q211 437 243 394Q249 383 262 389ZM219 32Q254 32 289.0 46.5Q324 61 358 97Q369 111 359 126L212 323Q203 334 192 326Q144 298 121.0 255.5Q98 213 98 160Q98 107 127.5 69.5Q157 32 219 32Z","on":[[206,-8,1],[112,13,0],[52,68,0],[32,143,1],[72,259,0],[179,346,1],[183,362,1],[139,434,0],[124,498,1],[168,586,0],[282,623,1],[353,607,0],[397,566,0],[412,518,1],[380,439,0],[277,371,1],[272,355,1],[399,182,1],[418,183,1],[440,224,0],[456,257,1],[463,292,0],[439,307,1],[404,311,1],[391,321,1],[405,330,1],[580,330,1],[594,320,1],[581,310,1],[562,309,1],[520,295,0],[485,251,1],[463,206,0],[436,157,1],[437,129,1],[495,50,1],[512,30,0],[532,23,1],[576,20,1],[588,9,1],[574,0,1],[472,0,1],[443,14,1],[397,75,1],[378,76,1],[294,11,0],[262,389,1],[330,447,0],[353,514,1],[346,554,0],[324,587,0],[277,600,1],[212,574,0],[187,516,1],[199,462,0],[243,394,1],[219,32,1],[289,46,0],[358,97,1],[359,126,1],[212,323,1],[192,326,1],[121,256,0],[98,160,1],[128,70,0]],"off":[[151,-8],[73,34],[32,103],[32,207],[113,311],[190,352],[154,403],[124,465],[124,550],[211,623],[324,623],[382,591],[412,542],[412,475],[348,403],[265,365],[410,168],[429,203],[450,244],[467,281],[459,304],[391,312],[391,330],[594,330],[594,311],[540,307],[501,283],[476,232],[450,181],[427,143],[505,37],[520,24],[588,19],[588,0],[453,0],[388,86],[337,30],[250,-8],[308,413],[353,481],[353,535],[340,574],[308,600],[236,600],[187,548],[187,488],[211,437],[249,383],[254,32],[324,61],[369,111],[203,334],[144,298],[98,213],[98,107],[157,32]],"arms":[[206,-8,151,-8],[151,-8,112,13],[112,13,73,34],[73,34,52,68],[52,68,32,103],[32,103,32,143],[32,143,32,207],[32,207,72,259],[72,259,113,311],[113,311,179,346],[179,346,190,352],[190,352,183,362],[183,362,154,403],[154,403,139,434],[139,434,124,465],[124,465,124,498],[124,498,124,550],[124,550,168,586],[168,586,211,623],[211,623,282,623],[282,623,324,623],[324,623,353,607],[353,607,382,591],[382,591,397,566],[397,566,412,542],[412,542,412,518],[412,518,412,475],[412,475,380,439],[380,439,348,403],[348,403,277,371],[277,371,265,365],[265,365,272,355],[399,182,410,168],[410,168,418,183],[418,183,429,203],[429,203,440,224],[440,224,450,244],[450,244,456,257],[456,257,467,281],[467,281,463,292],[463,292,459,304],[459,304,439,307],[404,311,391,312],[391,312,391,321],[391,321,391,330],[391,330,405,330],[580,330,594,330],[594,330,594,320],[594,320,594,311],[594,311,581,310],[562,309,540,307],[540,307,520,295],[520,295,501,283],[501,283,485,251],[485,251,476,232],[476,232,463,206],[463,206,450,181],[450,181,436,157],[436,157,427,143],[427,143,437,129],[495,50,505,37],[505,37,512,30],[512,30,520,24],[520,24,532,23],[576,20,588,19],[588,19,588,9],[588,9,588,0],[588,0,574,0],[472,0,453,0],[453,0,443,14],[397,75,388,86],[388,86,378,76],[378,76,337,30],[337,30,294,11],[294,11,250,-8],[250,-8,206,-8],[262,389,308,413],[308,413,330,447],[330,447,353,481],[353,481,353,514],[353,514,353,535],[353,535,346,554],[346,554,340,574],[340,574,324,587],[324,587,308,600],[308,600,277,600],[277,600,236,600],[236,600,212,574],[212,574,187,548],[187,548,187,516],[187,516,187,488],[187,488,199,462],[199,462,211,437],[211,437,243,394],[243,394,249,383],[249,383,262,389],[219,32,254,32],[254,32,289,46],[289,46,324,61],[324,61,358,97],[358,97,369,111],[369,111,359,126],[212,323,203,334],[203,334,192,326],[192,326,144,298],[144,298,121,256],[121,256,98,213],[98,213,98,160],[98,160,98,107],[98,107,128,70],[128,70,157,32],[157,32,219,32]]}};
+      var CURTO_GLYPHS = { "g": { "adv": 402, "lsb": 14, "d": "M178 -183Q102 -183 58.0 -157.0Q14 -131 14 -94Q14 -79 19.0 -67.0Q24 -55 40.5 -38.5Q57 -22 91 3Q103 12 103.0 20.5Q103 29 91 33Q55 46 48.0 66.0Q41 86 65 103L137 156Q150 165 136 170Q95 187 71.0 223.0Q47 259 47 299Q47 338 67.0 370.0Q87 402 121.0 420.5Q155 439 197 439Q209 439 221.0 437.0Q233 435 243 432Q257 427 260 439Q269 471 293.5 489.5Q318 508 342 508Q365 508 379.5 496.5Q394 485 394 468Q394 454 384.0 445.5Q374 437 359 437Q346 437 340.0 441.5Q334 446 329.0 450.0Q324 454 313 454Q289 454 283 432Q280 424 283.5 417.5Q287 411 294 405Q318 386 331.5 358.0Q345 330 345 296Q345 255 325.5 222.5Q306 190 272.5 171.5Q239 153 197 153Q179 153 166.0 146.5Q153 140 140 128L123 112Q110 99 115.5 86.5Q121 74 143 74H229Q301 74 343.0 44.0Q385 14 385 -39Q385 -80 357.0 -113.0Q329 -146 282.5 -164.5Q236 -183 178 -183ZM196 174Q232 174 253.0 207.5Q274 241 274 298Q274 353 252.5 386.5Q231 420 196 420Q161 420 139.5 386.5Q118 353 118 298Q118 241 139.0 207.5Q160 174 196 174ZM190 -164Q244 -164 282.5 -134.0Q321 -104 321 -58Q321 -20 294.5 1.0Q268 22 220 22H197Q166 22 150.5 17.0Q135 12 121 -1Q90 -29 82.0 -46.0Q74 -63 74 -81Q74 -118 104.5 -141.0Q135 -164 190 -164Z", "on": [[178, -183, 1], [58, -157, 0], [14, -94, 1], [19, -67, 0], [40, -38, 0], [91, 3, 1], [103, 20, 0], [91, 33, 1], [48, 66, 0], [65, 103, 1], [137, 156, 1], [136, 170, 1], [71, 223, 0], [47, 299, 1], [67, 370, 0], [121, 420, 0], [197, 439, 1], [221, 437, 0], [243, 432, 1], [260, 439, 1], [294, 490, 0], [342, 508, 1], [380, 496, 0], [394, 468, 1], [384, 446, 0], [359, 437, 1], [340, 442, 0], [329, 450, 0], [313, 454, 1], [283, 432, 1], [284, 418, 0], [294, 405, 1], [332, 358, 0], [345, 296, 1], [326, 222, 0], [272, 172, 0], [197, 153, 1], [166, 146, 0], [140, 128, 1], [123, 112, 1], [116, 86, 0], [143, 74, 1], [229, 74, 1], [343, 44, 0], [385, -39, 1], [357, -113, 0], [282, -164, 0], [196, 174, 1], [253, 208, 0], [274, 298, 1], [252, 386, 0], [196, 420, 1], [140, 386, 0], [118, 298, 1], [139, 208, 0], [190, -164, 1], [282, -134, 0], [321, -58, 1], [294, 1, 0], [220, 22, 1], [197, 22, 1], [150, 17, 0], [121, -1, 1], [82, -46, 0], [74, -81, 1], [104, -141, 0]], "off": [[102, -183], [14, -131], [14, -79], [24, -55], [57, -22], [103, 12], [103, 29], [55, 46], [41, 86], [150, 165], [95, 187], [47, 259], [47, 338], [87, 402], [155, 439], [209, 439], [233, 435], [257, 427], [269, 471], [318, 508], [365, 508], [394, 485], [394, 454], [374, 437], [346, 437], [334, 446], [324, 454], [289, 454], [280, 424], [287, 411], [318, 386], [345, 330], [345, 255], [306, 190], [239, 153], [179, 153], [153, 140], [110, 99], [121, 74], [301, 74], [385, 14], [385, -80], [329, -146], [236, -183], [232, 174], [274, 241], [274, 353], [231, 420], [161, 420], [118, 353], [118, 241], [160, 174], [244, -164], [321, -104], [321, -20], [268, 22], [166, 22], [135, 12], [90, -29], [74, -63], [74, -118], [135, -164]], "arms": [[178, -183, 102, -183], [102, -183, 58, -157], [58, -157, 14, -131], [14, -131, 14, -94], [14, -94, 14, -79], [14, -79, 19, -67], [19, -67, 24, -55], [24, -55, 40, -38], [40, -38, 57, -22], [57, -22, 91, 3], [91, 3, 103, 12], [103, 12, 103, 20], [103, 20, 103, 29], [103, 29, 91, 33], [91, 33, 55, 46], [55, 46, 48, 66], [48, 66, 41, 86], [41, 86, 65, 103], [137, 156, 150, 165], [150, 165, 136, 170], [136, 170, 95, 187], [95, 187, 71, 223], [71, 223, 47, 259], [47, 259, 47, 299], [47, 299, 47, 338], [47, 338, 67, 370], [67, 370, 87, 402], [87, 402, 121, 420], [121, 420, 155, 439], [155, 439, 197, 439], [197, 439, 209, 439], [209, 439, 221, 437], [221, 437, 233, 435], [233, 435, 243, 432], [243, 432, 257, 427], [257, 427, 260, 439], [260, 439, 269, 471], [269, 471, 294, 490], [294, 490, 318, 508], [318, 508, 342, 508], [342, 508, 365, 508], [365, 508, 380, 496], [380, 496, 394, 485], [394, 485, 394, 468], [394, 468, 394, 454], [394, 454, 384, 446], [384, 446, 374, 437], [374, 437, 359, 437], [359, 437, 346, 437], [346, 437, 340, 442], [340, 442, 334, 446], [334, 446, 329, 450], [329, 450, 324, 454], [324, 454, 313, 454], [313, 454, 289, 454], [289, 454, 283, 432], [283, 432, 280, 424], [280, 424, 284, 418], [284, 418, 287, 411], [287, 411, 294, 405], [294, 405, 318, 386], [318, 386, 332, 358], [332, 358, 345, 330], [345, 330, 345, 296], [345, 296, 345, 255], [345, 255, 326, 222], [326, 222, 306, 190], [306, 190, 272, 172], [272, 172, 239, 153], [239, 153, 197, 153], [197, 153, 179, 153], [179, 153, 166, 146], [166, 146, 153, 140], [153, 140, 140, 128], [123, 112, 110, 99], [110, 99, 116, 86], [116, 86, 121, 74], [121, 74, 143, 74], [229, 74, 301, 74], [301, 74, 343, 44], [343, 44, 385, 14], [385, 14, 385, -39], [385, -39, 385, -80], [385, -80, 357, -113], [357, -113, 329, -146], [329, -146, 282, -164], [282, -164, 236, -183], [236, -183, 178, -183], [196, 174, 232, 174], [232, 174, 253, 208], [253, 208, 274, 241], [274, 241, 274, 298], [274, 298, 274, 353], [274, 353, 252, 386], [252, 386, 231, 420], [231, 420, 196, 420], [196, 420, 161, 420], [161, 420, 140, 386], [140, 386, 118, 353], [118, 353, 118, 298], [118, 298, 118, 241], [118, 241, 139, 208], [139, 208, 160, 174], [160, 174, 196, 174], [190, -164, 244, -164], [244, -164, 282, -134], [282, -134, 321, -104], [321, -104, 321, -58], [321, -58, 321, -20], [321, -20, 294, 1], [294, 1, 268, 22], [268, 22, 220, 22], [197, 22, 166, 22], [166, 22, 150, 17], [150, 17, 135, 12], [135, 12, 121, -1], [121, -1, 90, -29], [90, -29, 82, -46], [82, -46, 74, -63], [74, -63, 74, -81], [74, -81, 74, -118], [74, -118, 104, -141], [104, -141, 135, -164], [135, -164, 190, -164]] }, "a": { "adv": 399, "lsb": 24, "d": "M120 -8Q78 -8 51.0 15.0Q24 38 24 75Q24 111 51.0 143.5Q78 176 125.0 202.5Q172 229 232 246Q245 249 245 260V337Q245 378 230.0 395.5Q215 413 189 413Q164 413 143.5 393.5Q123 374 114 330Q109 302 92.5 290.0Q76 278 59 278Q31 278 31 302Q31 327 47.5 351.0Q64 375 91.0 395.0Q118 415 150.0 427.0Q182 439 214 439Q313 439 313 341V81Q313 45 334 45Q347 45 358.0 60.0Q369 75 369 110Q369 124 382 124Q394 124 394 110Q394 48 368.5 20.0Q343 -8 311 -8Q287 -8 273.0 9.0Q259 26 254 48Q253 57 245.5 57.0Q238 57 231 49Q207 21 182.0 6.5Q157 -8 120 -8ZM147 31Q173 31 195.0 46.5Q217 62 231.0 89.0Q245 116 245 149V211Q245 226 224 220Q163 201 129.5 168.5Q96 136 96 90Q96 31 147 31Z", "on": [[120, -8, 1], [51, 15, 0], [24, 75, 1], [51, 144, 0], [125, 202, 0], [232, 246, 1], [245, 260, 1], [245, 337, 1], [230, 396, 0], [189, 413, 1], [144, 394, 0], [114, 330, 1], [92, 290, 0], [59, 278, 1], [31, 302, 1], [48, 351, 0], [91, 395, 0], [150, 427, 0], [214, 439, 1], [313, 341, 1], [313, 81, 1], [334, 45, 1], [358, 60, 0], [369, 110, 1], [382, 124, 1], [394, 110, 1], [368, 20, 0], [311, -8, 1], [273, 9, 0], [254, 48, 1], [246, 57, 0], [231, 49, 1], [182, 6, 0], [147, 31, 1], [195, 46, 0], [231, 89, 0], [245, 149, 1], [245, 211, 1], [224, 220, 1], [130, 168, 0], [96, 90, 1]], "off": [[78, -8], [24, 38], [24, 111], [78, 176], [172, 229], [245, 249], [245, 378], [215, 413], [164, 413], [123, 374], [109, 302], [76, 278], [31, 278], [31, 327], [64, 375], [118, 415], [182, 439], [313, 439], [313, 45], [347, 45], [369, 75], [369, 124], [394, 124], [394, 48], [343, -8], [287, -8], [259, 26], [253, 57], [238, 57], [207, 21], [157, -8], [173, 31], [217, 62], [245, 116], [245, 226], [163, 201], [96, 136], [96, 31]], "arms": [[120, -8, 78, -8], [78, -8, 51, 15], [51, 15, 24, 38], [24, 38, 24, 75], [24, 75, 24, 111], [24, 111, 51, 144], [51, 144, 78, 176], [78, 176, 125, 202], [125, 202, 172, 229], [172, 229, 232, 246], [232, 246, 245, 249], [245, 249, 245, 260], [245, 337, 245, 378], [245, 378, 230, 396], [230, 396, 215, 413], [215, 413, 189, 413], [189, 413, 164, 413], [164, 413, 144, 394], [144, 394, 123, 374], [123, 374, 114, 330], [114, 330, 109, 302], [109, 302, 92, 290], [92, 290, 76, 278], [76, 278, 59, 278], [59, 278, 31, 278], [31, 278, 31, 302], [31, 302, 31, 327], [31, 327, 48, 351], [48, 351, 64, 375], [64, 375, 91, 395], [91, 395, 118, 415], [118, 415, 150, 427], [150, 427, 182, 439], [182, 439, 214, 439], [214, 439, 313, 439], [313, 439, 313, 341], [313, 81, 313, 45], [313, 45, 334, 45], [334, 45, 347, 45], [347, 45, 358, 60], [358, 60, 369, 75], [369, 75, 369, 110], [369, 110, 369, 124], [369, 124, 382, 124], [382, 124, 394, 124], [394, 124, 394, 110], [394, 110, 394, 48], [394, 48, 368, 20], [368, 20, 343, -8], [343, -8, 311, -8], [311, -8, 287, -8], [287, -8, 273, 9], [273, 9, 259, 26], [259, 26, 254, 48], [254, 48, 253, 57], [253, 57, 246, 57], [246, 57, 238, 57], [238, 57, 231, 49], [231, 49, 207, 21], [207, 21, 182, 6], [182, 6, 157, -8], [157, -8, 120, -8], [147, 31, 173, 31], [173, 31, 195, 46], [195, 46, 217, 62], [217, 62, 231, 89], [231, 89, 245, 116], [245, 116, 245, 149], [245, 211, 245, 226], [245, 226, 224, 220], [224, 220, 163, 201], [163, 201, 130, 168], [130, 168, 96, 136], [96, 136, 96, 90], [96, 90, 96, 31], [96, 31, 147, 31]] }, "R": { "adv": 513, "lsb": 19, "d": "M450 -8Q363 -8 339 89L316 184Q305 230 291.5 253.5Q278 277 254.5 285.5Q231 294 190 294Q160 294 160 272V60Q160 42 168.0 35.5Q176 29 204 25L241 20Q252 18 252 10Q252 0 237 0H34Q19 0 19 9Q19 17 32 20L55 23Q76 26 82.5 32.0Q89 38 89 56V556Q89 574 82.5 580.0Q76 586 55 589L32 592Q19 595 19 603Q19 612 34 612H237Q296 612 342.0 592.5Q388 573 414.0 538.5Q440 504 440 459Q440 406 402.0 363.0Q364 320 306 302Q299 300 298.5 296.0Q298 292 305 290Q337 277 355.5 254.0Q374 231 384 193L406 106Q417 63 432.0 44.0Q447 25 470 25Q478 25 484.5 26.5Q491 28 501 35Q509 40 516.0 37.5Q523 35 523 28Q523 13 501.0 2.5Q479 -8 450 -8ZM227 315Q295 315 330.0 354.0Q365 393 365 457Q365 520 324.5 555.5Q284 591 213 591Q160 591 160 557V362Q160 315 227 315Z", "on": [[450, -8, 1], [339, 89, 1], [316, 184, 1], [292, 254, 0], [254, 286, 0], [190, 294, 1], [160, 272, 1], [160, 60, 1], [168, 36, 0], [204, 25, 1], [241, 20, 1], [252, 10, 1], [237, 0, 1], [34, 0, 1], [19, 9, 1], [32, 20, 1], [55, 23, 1], [82, 32, 0], [89, 56, 1], [89, 556, 1], [82, 580, 0], [55, 589, 1], [32, 592, 1], [19, 603, 1], [34, 612, 1], [237, 612, 1], [342, 592, 0], [414, 538, 0], [440, 459, 1], [402, 363, 0], [306, 302, 1], [298, 296, 0], [305, 290, 1], [356, 254, 0], [384, 193, 1], [406, 106, 1], [432, 44, 0], [470, 25, 1], [484, 26, 0], [501, 35, 1], [516, 38, 0], [523, 28, 1], [501, 2, 0], [227, 315, 1], [330, 354, 0], [365, 457, 1], [324, 556, 0], [213, 591, 1], [160, 557, 1], [160, 362, 1]], "off": [[363, -8], [305, 230], [278, 277], [231, 294], [160, 294], [160, 42], [176, 29], [252, 18], [252, 0], [19, 0], [19, 17], [76, 26], [89, 38], [89, 574], [76, 586], [19, 595], [19, 612], [296, 612], [388, 573], [440, 504], [440, 406], [364, 320], [299, 300], [298, 292], [337, 277], [374, 231], [417, 63], [447, 25], [478, 25], [491, 28], [509, 40], [523, 35], [523, 13], [479, -8], [295, 315], [365, 393], [365, 520], [284, 591], [160, 591], [160, 315]], "arms": [[450, -8, 363, -8], [363, -8, 339, 89], [316, 184, 305, 230], [305, 230, 292, 254], [292, 254, 278, 277], [278, 277, 254, 286], [254, 286, 231, 294], [231, 294, 190, 294], [190, 294, 160, 294], [160, 294, 160, 272], [160, 60, 160, 42], [160, 42, 168, 36], [168, 36, 176, 29], [176, 29, 204, 25], [241, 20, 252, 18], [252, 18, 252, 10], [252, 10, 252, 0], [252, 0, 237, 0], [34, 0, 19, 0], [19, 0, 19, 9], [19, 9, 19, 17], [19, 17, 32, 20], [55, 23, 76, 26], [76, 26, 82, 32], [82, 32, 89, 38], [89, 38, 89, 56], [89, 556, 89, 574], [89, 574, 82, 580], [82, 580, 76, 586], [76, 586, 55, 589], [32, 592, 19, 595], [19, 595, 19, 603], [19, 603, 19, 612], [19, 612, 34, 612], [237, 612, 296, 612], [296, 612, 342, 592], [342, 592, 388, 573], [388, 573, 414, 538], [414, 538, 440, 504], [440, 504, 440, 459], [440, 459, 440, 406], [440, 406, 402, 363], [402, 363, 364, 320], [364, 320, 306, 302], [306, 302, 299, 300], [299, 300, 298, 296], [298, 296, 298, 292], [298, 292, 305, 290], [305, 290, 337, 277], [337, 277, 356, 254], [356, 254, 374, 231], [374, 231, 384, 193], [406, 106, 417, 63], [417, 63, 432, 44], [432, 44, 447, 25], [447, 25, 470, 25], [470, 25, 478, 25], [478, 25, 484, 26], [484, 26, 491, 28], [491, 28, 501, 35], [501, 35, 509, 40], [509, 40, 516, 38], [516, 38, 523, 35], [523, 35, 523, 28], [523, 28, 523, 13], [523, 13, 501, 2], [501, 2, 479, -8], [479, -8, 450, -8], [227, 315, 295, 315], [295, 315, 330, 354], [330, 354, 365, 393], [365, 393, 365, 457], [365, 457, 365, 520], [365, 520, 324, 556], [324, 556, 284, 591], [284, 591, 213, 591], [213, 591, 160, 591], [160, 591, 160, 557], [160, 362, 160, 315], [160, 315, 227, 315]] }, "&": { "adv": 579, "lsb": 32, "d": "M206 -8Q151 -8 112.0 13.0Q73 34 52.5 68.5Q32 103 32 143Q32 207 72.5 259.0Q113 311 179 346Q190 352 183 362Q154 403 139.0 434.0Q124 465 124 498Q124 550 167.5 586.5Q211 623 282 623Q324 623 353.0 607.0Q382 591 397.0 566.5Q412 542 412 518Q412 475 380.0 439.0Q348 403 277 371Q265 365 272 355L399 182Q410 168 418 183Q429 203 439.5 223.5Q450 244 456 257Q467 281 463.0 292.5Q459 304 439 307L404 311Q391 312 391 321Q391 330 405 330H580Q594 330 594 320Q594 311 581 310L562 309Q540 307 520.5 295.0Q501 283 485 251Q476 232 463.0 206.5Q450 181 436 157Q427 143 437 129L495 50Q505 37 512.5 30.5Q520 24 532 23L576 20Q588 19 588 9Q588 0 574 0H472Q453 0 443 14L397 75Q388 86 378 76Q337 30 293.5 11.0Q250 -8 206 -8ZM262 389Q308 413 330.5 447.0Q353 481 353 514Q353 535 346.5 554.5Q340 574 324.0 587.0Q308 600 277 600Q236 600 211.5 574.0Q187 548 187 516Q187 488 199.0 462.5Q211 437 243 394Q249 383 262 389ZM219 32Q254 32 289.0 46.5Q324 61 358 97Q369 111 359 126L212 323Q203 334 192 326Q144 298 121.0 255.5Q98 213 98 160Q98 107 127.5 69.5Q157 32 219 32Z", "on": [[206, -8, 1], [112, 13, 0], [52, 68, 0], [32, 143, 1], [72, 259, 0], [179, 346, 1], [183, 362, 1], [139, 434, 0], [124, 498, 1], [168, 586, 0], [282, 623, 1], [353, 607, 0], [397, 566, 0], [412, 518, 1], [380, 439, 0], [277, 371, 1], [272, 355, 1], [399, 182, 1], [418, 183, 1], [440, 224, 0], [456, 257, 1], [463, 292, 0], [439, 307, 1], [404, 311, 1], [391, 321, 1], [405, 330, 1], [580, 330, 1], [594, 320, 1], [581, 310, 1], [562, 309, 1], [520, 295, 0], [485, 251, 1], [463, 206, 0], [436, 157, 1], [437, 129, 1], [495, 50, 1], [512, 30, 0], [532, 23, 1], [576, 20, 1], [588, 9, 1], [574, 0, 1], [472, 0, 1], [443, 14, 1], [397, 75, 1], [378, 76, 1], [294, 11, 0], [262, 389, 1], [330, 447, 0], [353, 514, 1], [346, 554, 0], [324, 587, 0], [277, 600, 1], [212, 574, 0], [187, 516, 1], [199, 462, 0], [243, 394, 1], [219, 32, 1], [289, 46, 0], [358, 97, 1], [359, 126, 1], [212, 323, 1], [192, 326, 1], [121, 256, 0], [98, 160, 1], [128, 70, 0]], "off": [[151, -8], [73, 34], [32, 103], [32, 207], [113, 311], [190, 352], [154, 403], [124, 465], [124, 550], [211, 623], [324, 623], [382, 591], [412, 542], [412, 475], [348, 403], [265, 365], [410, 168], [429, 203], [450, 244], [467, 281], [459, 304], [391, 312], [391, 330], [594, 330], [594, 311], [540, 307], [501, 283], [476, 232], [450, 181], [427, 143], [505, 37], [520, 24], [588, 19], [588, 0], [453, 0], [388, 86], [337, 30], [250, -8], [308, 413], [353, 481], [353, 535], [340, 574], [308, 600], [236, 600], [187, 548], [187, 488], [211, 437], [249, 383], [254, 32], [324, 61], [369, 111], [203, 334], [144, 298], [98, 213], [98, 107], [157, 32]], "arms": [[206, -8, 151, -8], [151, -8, 112, 13], [112, 13, 73, 34], [73, 34, 52, 68], [52, 68, 32, 103], [32, 103, 32, 143], [32, 143, 32, 207], [32, 207, 72, 259], [72, 259, 113, 311], [113, 311, 179, 346], [179, 346, 190, 352], [190, 352, 183, 362], [183, 362, 154, 403], [154, 403, 139, 434], [139, 434, 124, 465], [124, 465, 124, 498], [124, 498, 124, 550], [124, 550, 168, 586], [168, 586, 211, 623], [211, 623, 282, 623], [282, 623, 324, 623], [324, 623, 353, 607], [353, 607, 382, 591], [382, 591, 397, 566], [397, 566, 412, 542], [412, 542, 412, 518], [412, 518, 412, 475], [412, 475, 380, 439], [380, 439, 348, 403], [348, 403, 277, 371], [277, 371, 265, 365], [265, 365, 272, 355], [399, 182, 410, 168], [410, 168, 418, 183], [418, 183, 429, 203], [429, 203, 440, 224], [440, 224, 450, 244], [450, 244, 456, 257], [456, 257, 467, 281], [467, 281, 463, 292], [463, 292, 459, 304], [459, 304, 439, 307], [404, 311, 391, 312], [391, 312, 391, 321], [391, 321, 391, 330], [391, 330, 405, 330], [580, 330, 594, 330], [594, 330, 594, 320], [594, 320, 594, 311], [594, 311, 581, 310], [562, 309, 540, 307], [540, 307, 520, 295], [520, 295, 501, 283], [501, 283, 485, 251], [485, 251, 476, 232], [476, 232, 463, 206], [463, 206, 450, 181], [450, 181, 436, 157], [436, 157, 427, 143], [427, 143, 437, 129], [495, 50, 505, 37], [505, 37, 512, 30], [512, 30, 520, 24], [520, 24, 532, 23], [576, 20, 588, 19], [588, 19, 588, 9], [588, 9, 588, 0], [588, 0, 574, 0], [472, 0, 453, 0], [453, 0, 443, 14], [397, 75, 388, 86], [388, 86, 378, 76], [378, 76, 337, 30], [337, 30, 294, 11], [294, 11, 250, -8], [250, -8, 206, -8], [262, 389, 308, 413], [308, 413, 330, 447], [330, 447, 353, 481], [353, 481, 353, 514], [353, 514, 353, 535], [353, 535, 346, 554], [346, 554, 340, 574], [340, 574, 324, 587], [324, 587, 308, 600], [308, 600, 277, 600], [277, 600, 236, 600], [236, 600, 212, 574], [212, 574, 187, 548], [187, 548, 187, 516], [187, 516, 187, 488], [187, 488, 199, 462], [199, 462, 211, 437], [211, 437, 243, 394], [243, 394, 249, 383], [249, 383, 262, 389], [219, 32, 254, 32], [254, 32, 289, 46], [289, 46, 324, 61], [324, 61, 358, 97], [358, 97, 369, 111], [369, 111, 359, 126], [212, 323, 203, 334], [203, 334, 192, 326], [192, 326, 144, 298], [144, 298, 121, 256], [121, 256, 98, 213], [98, 213, 98, 160], [98, 160, 98, 107], [98, 107, 128, 70], [128, 70, 157, 32], [157, 32, 219, 32]] } };
       var ANATOMY_PINS = {
         'g': [
           { label: 'Bowl', x: 47, y: 299, side: 'left', ly: 315 },
@@ -939,6 +2173,80 @@
         ta.remove();
         return Promise.resolve(ok);
       };
+
+      var AGENT_PROMPT = [
+        'TASK: Install and configure the free open-source variable display font "Curto Serif" (SIL OFL 1.1, weights 400-700, Roman + true Italic) in this project.',
+        '',
+        'DIRECT DOWNLOAD URLS:',
+        '- Variable Roman WOFF2: https://devc.in/curto/fonts/CurtoSerif-Variable.woff2',
+        '- Variable Italic WOFF2: https://devc.in/curto/fonts/CurtoSerif-Italic-Variable.woff2',
+        '- Full Release Archive (ZIP): https://devc.in/curto/CurtoSerif-1.001.zip',
+        '- License (SIL OFL 1.1): https://devc.in/curto/OFL.txt',
+        '',
+        'STEP 1 - DOWNLOAD AND SELF-HOST FONTS:',
+        'Save both variable WOFF2 files into your project\'s public/static fonts directory (for example public/fonts/ or assets/fonts/):',
+        '  curl -fsSL -o public/fonts/CurtoSerif-Variable.woff2 https://devc.in/curto/fonts/CurtoSerif-Variable.woff2',
+        '  curl -fsSL -o public/fonts/CurtoSerif-Italic-Variable.woff2 https://devc.in/curto/fonts/CurtoSerif-Italic-Variable.woff2',
+        '',
+        'STEP 2 - REGISTER @font-face IN GLOBAL CSS:',
+        'Adjust url(...) to match your served static path:',
+        '@font-face {',
+        '  font-family: "Curto Serif";',
+        '  src: url("/fonts/CurtoSerif-Variable.woff2") format("woff2");',
+        '  font-weight: 400 700;',
+        '  font-style: normal;',
+        '  font-display: swap;',
+        '}',
+        '@font-face {',
+        '  font-family: "Curto Serif";',
+        '  src: url("/fonts/CurtoSerif-Italic-Variable.woff2") format("woff2");',
+        '  font-weight: 400 700;',
+        '  font-style: italic;',
+        '  font-display: swap;',
+        '}',
+        '',
+        'STEP 3 - TYPOGRAPHY USAGE RULES:',
+        '- Apply "Curto Serif", Georgia, serif ONLY to display titles, hero headlines (h1, h2), editorial quotes, and brand wordmarks.',
+        '- Keep body paragraphs, navigation, buttons, forms, and UI labels in the project\'s sans-serif font.',
+        '- Recommended headline CSS:',
+        '  font-family: "Curto Serif", Georgia, serif;',
+        '  font-weight: 500;',
+        '  line-height: 0.96;',
+        '  letter-spacing: -0.02em;',
+        '  font-synthesis: none;',
+        '- Use <em> or font-style: italic for editorial emphasis (renders true italic from CurtoSerif-Italic-Variable.woff2).',
+        '- Valid weights are 400 (Regular) through 700 (Bold). Do not use weights outside 400-700.',
+        '- Optional preload in <head> when used above the fold:',
+        '  <link rel="preload" href="/fonts/CurtoSerif-Variable.woff2" as="font" type="font/woff2" crossorigin>',
+        '',
+        'VERIFY BEFORE FINISHING:',
+        '1. Confirm both .woff2 files exist locally and are over 40 KB each.',
+        '2. Confirm @font-face paths resolve with HTTP 200 and zero console/network 404 errors.',
+        '3. Confirm display headings render "Curto Serif" with font-synthesis: none and italic elements use the italic variable font.'
+      ].join('\n');
+
+      var copyPromptBtn = document.getElementById('copyPromptBtn');
+      var copyPromptLabel = document.getElementById('copyPromptLabel');
+      if (copyPromptBtn && copyPromptLabel) {
+        var promptTimer;
+        copyPromptBtn.addEventListener('click', function () {
+          copyText(AGENT_PROMPT).then(function (ok) {
+            if (!ok) {
+              copyPromptLabel.textContent = 'Copy failed';
+              return;
+            }
+            clearTimeout(promptTimer);
+            copyPromptBtn.classList.add('copied');
+            copyPromptLabel.textContent = 'Copied prompt';
+            copyPromptBtn.setAttribute('aria-label', 'Copied AI agent prompt');
+            promptTimer = setTimeout(function () {
+              copyPromptBtn.classList.remove('copied');
+              copyPromptLabel.textContent = 'Copy Prompt';
+              copyPromptBtn.setAttribute('aria-label', 'Copy AI agent prompt');
+            }, 1800);
+          });
+        });
+      }
 
       document.querySelectorAll('.copy').forEach(function (button) {
         var timer;
