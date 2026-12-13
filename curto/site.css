@@ -28,7 +28,7 @@
   --surface-3: #2a2a2f;
   --text: #ffffff;
   --text-alt: #a0a0a0;
-  --text-muted: #767676;
+  --text-muted: #949499;
 
   --primary: #4C4BFB;
   --primary-hover: #3B3AE8;
@@ -44,7 +44,7 @@
   --banner-glow: rgba(76, 75, 251, 0.22);
   --banner-glow-mid: rgba(76, 75, 251, 0.08);
   --banner-glow-hover: rgba(76, 75, 251, 0.3);
-  --banner-cta: #7877ff;
+  --banner-cta: #9493ff;
 
   color-scheme: dark;
 
@@ -105,33 +105,6 @@ body {
   text-rendering: optimizeLegibility;
   overflow-x: hidden;
   overflow-x: clip;
-}
-
-@keyframes softFadeIn {
-  from {
-    opacity: 0;
-    transform: translateY(6px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-.top-banner {
-  animation: softFadeIn var(--dur-enter) var(--ease-smooth) both;
-}
-
-.hero {
-  animation: softFadeIn var(--dur-enter) var(--ease-smooth) 0.05s both;
-}
-
-main > figure,
-.specimen-section,
-.anatomy-section,
-.start-section,
-footer {
-  animation: softFadeIn var(--dur-enter) var(--ease-smooth) 0.1s both;
 }
 
 ::selection {
@@ -346,6 +319,14 @@ h1 {
 }
 
 h1 .alt {
+  color: var(--text-alt);
+}
+
+.hero-sub {
+  margin: 12px 0 0;
+  max-width: 56ch;
+  font-size: 15.5px;
+  line-height: 1.55;
   color: var(--text-alt);
 }
 
