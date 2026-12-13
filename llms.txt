@@ -7,9 +7,9 @@
 - [Reicon](https://reicon.dev/): Open-source icon library.
 - [Rustorizer](https://rustorizer.devc.in)
 - [shaape.co](https://shaape.co): Abstract shape library helping designers and developers.
+- [publicavatar.xyz](https://publicavatar.xyz)
 
 ## Contact & Profiles
 - GitHub: https://github.com/dqev
 - X (Twitter): https://x.com/devchauhann3
-- WhatsApp: https://wa.me/918449933999
 - Telegram: https://t.me/devchauhann3
