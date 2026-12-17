@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Dev Chauhan</title>
+    <meta name="description"
+        content="Hey, I’m Dev Chauhan. Designer and developer from India, creator of Reicon, Curto Serif, and Shaape.">
+    <meta name="author" content="Dev Chauhan">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#000000">
+    <meta name="color-scheme" content="dark">
+
+    <link rel="preload" href="../NewSpiritLight.woff2" as="font" type="font/woff2" crossorigin>
+
+    <link rel="icon" type="image/png" sizes="32x32" href="../public/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../public/favicon-16x16.png">
+    <link rel="icon" href="../public/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="../public/apple-touch-icon.png">
+    <link rel="manifest" href="../site.webmanifest">
+
+    <link rel="canonical" href="https://devc.in/about/">
+    <link rel="alternate" type="text/markdown" title="LLM context" href="../llms.txt">
+    <link rel="me" href="https://portfolios.here/dev-chauhan">
+
+    <meta property="og:title" content="About — Dev Chauhan">
+    <meta property="og:description"
+        content="Hey, I’m Dev Chauhan. Designer and developer from India, creator of Reicon, Curto Serif, and Shaape.">
+    <meta property="og:type" content="profile">
+    <meta property="og:url" content="https://devc.in/about/">
+    <meta property="profile:username" content="dqev">
+    <meta property="og:image" content="https://devc.in/about/about-og.jpeg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="About — Dev Chauhan">
+    <meta name="twitter:description"
+        content="Hey, I’m Dev Chauhan. Designer and developer from India, creator of Reicon, Curto Serif, and Shaape.">
+    <meta name="twitter:image" content="https://devc.in/about/about-og.jpeg">
+    <meta name="twitter:creator" content="@devchauhann3">
+
+    <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    "name": "About — Dev Chauhan",
+    "url": "https://devc.in/about/",
+    "mainEntity": {
+      "@type": "Person",
+      "name": "Dev Chauhan",
+      "url": "https://devc.in/",
+      "jobTitle": "Designer & Developer",
+      "image": "https://devc.in/public/og.jpeg",
+      "sameAs": [
+        "https://github.com/dqev",
+        "https://x.com/devchauhann3",
+        "https://t.me/devchauhann3",
+        "https://portfolios.here/dev-chauhan",
+        "https://reicon.dev/",
+        "https://rustorizer.devc.in",
+        "https://shaape.co",
+        "https://devc.in/curto/"
+      ]
+    }
+  }
+  </script>
+
+    <style>
+        @font-face {
+            font-family: "New Spirit";
+            src: url("../NewSpiritLight.woff2") format("woff2");
+            font-weight: 300;
+            font-style: normal;
+            font-display: swap;
+        }
+
+        :root {
+            --bg: #000000;
+            --surface-1: #121212;
+            --surface-2: #181818;
+            --text: #ffffff;
+            --text-alt: #e4e4e4;
+            --text-muted: #9a9a9a;
+            --tooltip-bg: #222222;
+            --tooltip-text: #ffffff;
+            --font-serif: "New Spirit", Georgia, "Times New Roman", serif;
+            --text-display: 2rem;
+            --text-lead: 1.0625rem;
+            --text-body: 1rem;
+            --text-ui: 0.875rem;
+            --text-caption: 0.75rem;
+            color-scheme: dark;
+        }
+
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        html {
+            min-height: 100dvh;
+            overflow-x: clip;
+            scroll-behavior: smooth;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            text-rendering: optimizeLegibility;
+        }
+
+        body {
+            min-height: 100dvh;
+            margin: 0;
+            background: var(--bg);
+            color: var(--text);
+            font-family: var(--font-serif);
+            font-weight: 300;
+            font-size: var(--text-body);
+            line-height: 1.65;
+            overscroll-behavior: none;
+            overflow-x: clip;
+        }
+
+        html,
+        body {
+            background: var(--bg);
+            scrollbar-width: none;
+            -ms-overflow-style: none;
+        }
+
+        html::-webkit-scrollbar,
+        body::-webkit-scrollbar {
+            display: none;
+            width: 0;
+            height: 0;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        :focus-visible {
+            outline: 2px solid var(--text);
+            outline-offset: 2px;
+        }
+
+        main {
+            width: 100%;
+            padding: clamp(76px, 12vh, 116px) 0 clamp(64px, 10vh, 112px);
+        }
+
+        .page-header {
+            position: fixed;
+            top: clamp(16px, 3vw, 28px);
+            left: clamp(16px, 3.5vw, 32px);
+            z-index: 10;
+        }
+
+        .center-copy {
+            width: 100%;
+            max-width: 340px;
+            margin-inline: auto;
+            padding-inline: 24px;
+            text-align: center;
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            padding: 0;
+            border-radius: 9999px;
+            background: var(--surface-2);
+            color: var(--text-muted);
+        }
+
+        .back-link svg {
+            display: block;
+            width: 18px;
+            height: 18px;
+            flex-shrink: 0;
+        }
+
+        .back-link:focus-visible {
+            background: var(--tooltip-bg);
+            color: var(--text);
+        }
+
+        h1 {
+            margin: 0;
+            font-weight: 300;
+            font-size: var(--text-display);
+            line-height: 1.1;
+            letter-spacing: -0.02em;
+            text-wrap: balance;
+            color: var(--text);
+        }
+
+        .desc {
+            margin: 14px auto 0;
+            max-width: 28ch;
+            font-size: var(--text-ui);
+            line-height: 1.45;
+            text-wrap: balance;
+            color: var(--text-muted);
+        }
+
+        .story {
+            width: 100%;
+            max-width: min(52ch + 48px, 100%);
+            margin: clamp(44px, 7vh, 72px) auto 0;
+            padding-inline: 24px;
+            display: flex;
+            flex-direction: column;
+            gap: 1.45rem;
+            text-align: start;
+        }
+
+        .story p {
+            margin: 0;
+            font-size: var(--text-body);
+            line-height: 1.68;
+            text-wrap: pretty;
+            color: var(--text-alt);
+        }
+
+        .story p.lead {
+            font-size: var(--text-lead);
+            line-height: 1.55;
+            color: var(--text);
+        }
+
+        .story p.closing {
+            margin-top: 0.35rem;
+            color: var(--text);
+        }
+
+        .story a {
+            color: var(--text);
+            text-decoration: underline;
+            text-decoration-color: rgba(255, 255, 255, 0.38);
+            text-underline-position: from-font;
+            text-decoration-thickness: from-font;
+            text-underline-offset: 3px;
+            transition: text-decoration-color 0.2s ease;
+        }
+
+        .story a:hover,
+        .story a:focus-visible {
+            text-decoration-color: var(--text);
+        }
+
+        .pkg {
+            white-space: nowrap;
+        }
+
+        .social-links {
+            position: relative;
+            width: 100%;
+            max-width: 310px;
+            margin: clamp(56px, 9vh, 88px) auto 0;
+            padding-inline: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .social-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 4px;
+            color: var(--text-alt);
+            transition: color 0.2s ease;
+        }
+
+        .social-link:hover,
+        .social-link:focus-visible {
+            color: var(--text);
+        }
+
+        .social-tooltip {
+            position: absolute;
+            bottom: calc(100% + 10px);
+            left: 0;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 5px 10px;
+            border-radius: 9999px;
+            background: var(--tooltip-bg);
+            color: var(--tooltip-text);
+            font-size: var(--text-caption);
+            line-height: 1;
+            text-box: trim-both cap alphabetic;
+            white-space: nowrap;
+            pointer-events: none;
+            opacity: 0;
+            transform: translate3d(var(--tx, 0px), 4px, 0);
+            transition:
+                transform 0.26s cubic-bezier(0.22, 1, 0.36, 1),
+                width 0.26s cubic-bezier(0.22, 1, 0.36, 1),
+                opacity 0.18s ease;
+        }
+
+        .social-tooltip-text {
+            display: block;
+            overflow: hidden;
+            text-align: center;
+            white-space: nowrap;
+        }
+
+        .social-tooltip-arrow {
+            position: absolute;
+            top: calc(100% - 0.5px);
+            left: 50%;
+            transform: translateX(-50%);
+            display: block;
+            color: var(--tooltip-bg);
+            pointer-events: none;
+        }
+
+        .social-tooltip.is-open {
+            opacity: 1;
+            transform: translate3d(var(--tx, 0px), 0, 0);
+        }
+
+        .social-tooltip.no-morph {
+            transition: opacity 0.18s ease;
+        }
+
+        .social-tooltip-measure {
+            position: absolute;
+            visibility: hidden;
+            pointer-events: none;
+            padding: 5px 10px;
+            font-size: var(--text-caption);
+            line-height: 1;
+            text-box: trim-both cap alphabetic;
+            white-space: nowrap;
+        }
+
+        .dot {
+            width: 3px;
+            height: 3px;
+            border-radius: 50%;
+            background: var(--text-alt);
+            opacity: 0.45;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            *,
+            *::before,
+            *::after {
+                animation: none !important;
+                transition: none !important;
+            }
+
+            html {
+                scroll-behavior: auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header class="page-header">
+        <a class="back-link" href="../" aria-label="Back to home" title="Home">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                aria-hidden="true" focusable="false">
+                <path
+                    d="M9.70711 4.70711C10.0976 4.31658 10.0976 3.68342 9.70711 3.29289C9.31658 2.90237 8.68342 2.90237 8.29289 3.29289L3.29289 8.29289C2.90237 8.68342 2.90237 9.31658 3.29289 9.70711L8.29289 14.7071C8.68342 15.0976 9.31658 15.0976 9.70711 14.7071C10.0976 14.3166 10.0976 13.6834 9.70711 13.2929L6.41421 10H10.4C12.0967 10 13.309 10.0008 14.2594 10.0784C15.198 10.1551 15.7927 10.3018 16.27 10.545C17.2108 11.0243 17.9757 11.7892 18.455 12.73C18.6982 13.2073 18.8449 13.802 18.9216 14.7406C18.9992 15.691 19 16.9033 19 18.6V20C19 20.5523 19.4477 21 20 21C20.5523 21 21 20.5523 21 20V18.5556C21 16.913 21 15.6191 20.9149 14.5778C20.8281 13.5154 20.6478 12.6283 20.237 11.8221C19.5659 10.5049 18.4951 9.43407 17.1779 8.76295C16.3717 8.35217 15.4846 8.17186 14.4222 8.08507C13.3809 7.99999 12.087 7.99999 10.4444 8L6.41421 8L9.70711 4.70711Z"
+                    fill="currentColor" />
+            </svg>
+        </a>
+    </header>
+
+    <main>
+        <div class="center-copy">
+            <h1>Hey, I’m<br>Dev Chauhan.</h1>
+            <p class="desc">Designer &amp; developer.</p>
+        </div>
+
+        <article class="story" aria-label="About Dev Chauhan">
+            <p class="lead">I don’t think I ever decided to get into tech. I was just the kid who couldn’t leave things
+                closed.</p>
+
+            <p>I must have been 8 or 9 when a neighbour’s laptop screen got inverted by mistake, the resolution all
+                messed
+                up, and I fixed it. I don’t remember every detail, but I remember how good it felt to look at something
+                broken and figure it out.</p>
+
+            <p>After that, nothing at home was really safe. We had a projector, so obviously I opened it up. I pulled
+                motors out of anything that had one and built cars with them. If it had screws, I wanted to know what
+                was behind them.</p>
+
+            <p>I was born and raised in India, and today I’m doing my B.Tech at a tier 3 college, the kind of place
+                where most people around me have never really touched Figma, or even Canva. My first year went into C,
+                mostly because our teachers made us. It was in my second year that I started designing and building
+                things of my own, and that’s when it clicked. It was the same feeling I had as a kid, except now the
+                thing I was opening up was the web.</p>
+
+            <p>I love design. I love how a few pixels of spacing can change the way a whole page feels. But I love the
+                backend just as much, all the stuff nobody sees that quietly makes everything work. I never wanted to
+                pick one, so I didn’t.</p>
+
+            <p>Somewhere along the way, I built <a href="https://reicon.dev" target="_blank"
+                    rel="noopener noreferrer">Reicon</a>.</p>
+
+            <p>It’s a growing icon library, and if you know me, there’s a good chance that’s how. It’s probably the work
+                I’m proudest of. It’s closing in on 2,000 stars on GitHub, and one package alone, <span
+                    class="pkg">reicon-react</span>, has crossed 600,000 downloads. It brought me millions of eyes,
+                introduced me to people I’d never have met, and helped me financially at a time when that meant a lot.
+                For a student from a college most people have never heard of, that still feels a little unreal.</p>
+
+            <p class="closing">I’m still that kid, honestly. I still want to know how things work, I still open things
+                up, and I still build stuff just to see if I can. The only difference is that now, other people get to
+                use it.</p>
+        </article>
+
+        <nav class="social-links" aria-label="Social links">
+            <span class="social-tooltip" aria-hidden="true">
+                <span class="social-tooltip-text"></span>
+                <svg class="social-tooltip-arrow" width="14" height="6" viewBox="0 0 14 6" fill="none"
+                    aria-hidden="true">
+                    <path d="M0 0C3 0 4.5 5 7 5C9.5 5 11 0 14 0Z" fill="currentColor" />
+                </svg>
+            </span>
+            <span class="social-tooltip-measure" aria-hidden="true"></span>
+            <a href="https://github.com/dqev" target="_blank" rel="noopener noreferrer me" class="social-link"
+                aria-label="Github" data-tooltip="Github">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                    aria-hidden="true" focusable="false">
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M19 9.75c0 3-1.95 5.25-7 5.25s-7-2.25-7-5.25c-.02-1.04.21-2.07.68-3-.34-1.47-.21-3.28.52-3.64s2.27.3 3.54 1.15c.75-.13 1.5-.2 2.26-.2.76-.01 1.51.05 2.26.18 1.27-.85 2.88-1.48 3.54-1.15s.86 2.17.52 3.64c.47.93.71 1.97.68 3.02M10 15a3.73 3.73 0 0 0-1 2.58V21" />
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M14 15c.65.7 1.01 1.62 1 2.58V21m-6-1.95c-.89.36-1.86.48-2.82.36-1.52-.52-1.12-1.9-1.9-2.47-.37-.27-.82-.42-1.28-.44" />
+                </svg>
+            </a>
+            <span class="dot" aria-hidden="true"></span>
+            <a href="https://x.com/devchauhann3" target="_blank" rel="noopener noreferrer me" class="social-link"
+                aria-label="X (Twitter)" data-tooltip="X (Twitter)">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                    aria-hidden="true" focusable="false">
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M7.31 3H5.62c-.75 0-1.13 0-1.33.16-.17.13-.28.34-.29.56-.01.26.21.56.64 1.17l6.04 8.53 4.65 6.57c.26.37.4.55.57.69.15.12.32.2.5.26.21.06.44.06.89.06h1.69c.75 0 1.12 0 1.33-.16.17-.13.28-.34.29-.56.01-.26-.21-.56-.64-1.17l-6.38-9-4.31-6.1c-.27-.37-.4-.55-.57-.69-.15-.12-.32-.2-.5-.26C7.99 3 7.76 3 7.31 3M19.8 3l-6.22 7.11M4.05 21l6.63-7.58" />
+                </svg>
+            </a>
+            <span class="dot" aria-hidden="true"></span>
+            <a href="https://t.me/devchauhann3" target="_blank" rel="noopener noreferrer me" class="social-link"
+                aria-label="Telegram" data-tooltip="Telegram">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                    aria-hidden="true" focusable="false">
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M5.02 10.79 18.91 5.4c.77-.3 1.16-.45 1.45-.38.24.06.45.22.57.45.13.25.06.65-.07 1.45L19.3 16c-.24 1.38-.36 2.07-.73 2.45-.33.34-.78.54-1.26.55-.54.01-1.15-.36-2.37-1.11l-2.58-1.58c-.78-.48-1.17-.72-1.34-1.04a1.3 1.3 0 0 1-.1-.91c.09-.35.41-.66 1.06-1.29l4.37-4.24L9 13.11c-.59.34-.89.52-1.2.61-.29.08-.58.12-.87.11-.33-.01-.66-.1-1.32-.28l-.45-.13c-1.23-.34-1.85-.51-2.03-.8a.85.85 0 0 1-.04-.83c.15-.3.74-.54 1.93-1" />
+                </svg>
+            </a>
+        </nav>
+    </main>
+
+    <script>
+        (function () {
+            function initSocialTooltip() {
+                const nav = document.querySelector(".social-links");
+                const tooltip = nav ? nav.querySelector(".social-tooltip") : null;
+                const tooltipText = tooltip ? tooltip.querySelector(".social-tooltip-text") : null;
+                const measure = nav ? nav.querySelector(".social-tooltip-measure") : null;
+                if (!nav || !tooltip || !tooltipText || !measure) return;
+
+                let closeTimer = null;
+
+                const showFor = (link) => {
+                    const label = link.getAttribute("data-tooltip");
+                    if (!label) return;
+                    if (closeTimer) {
+                        clearTimeout(closeTimer);
+                        closeTimer = null;
+                    }
+
+                    measure.textContent = label;
+                    const targetWidth = Math.ceil(measure.getBoundingClientRect().width);
+                    const navRect = nav.getBoundingClientRect();
+                    const linkRect = link.getBoundingClientRect();
+                    const tx = linkRect.left - navRect.left + linkRect.width / 2 - targetWidth / 2;
+
+                    const wasOpen = tooltip.classList.contains("is-open");
+                    if (!wasOpen) {
+                        tooltip.classList.add("no-morph");
+                    }
+
+                    tooltipText.textContent = label;
+                    tooltip.style.width = targetWidth + "px";
+                    tooltip.style.setProperty("--tx", tx.toFixed(2) + "px");
+
+                    if (!wasOpen) {
+                        void tooltip.offsetWidth;
+                        tooltip.classList.remove("no-morph");
+                        tooltip.classList.add("is-open");
+                    }
+                };
+
+                const hide = () => {
+                    closeTimer = setTimeout(() => {
+                        tooltip.classList.remove("is-open");
+                    }, 50);
+                };
+
+                nav.querySelectorAll(".social-link").forEach((link) => {
+                    link.addEventListener("mouseenter", () => showFor(link));
+                    link.addEventListener("focus", () => showFor(link));
+                });
+
+                nav.addEventListener("mouseleave", hide);
+                nav.addEventListener("focusout", (e) => {
+                    if (!nav.contains(e.relatedTarget)) hide();
+                });
+            }
+
+            if (document.readyState === "loading") {
+                document.addEventListener("DOMContentLoaded", initSocialTooltip);
+            } else {
+                initSocialTooltip();
+            }
+        })();
+    </script>
+</body>
+
+</html>
