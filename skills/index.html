@@ -1,0 +1,947 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>UI Design Engineering Skill for AI Agents - Dev Chauhan</title>
+    <meta name="description"
+        content="UI Design Engineering is a skill by Dev Chauhan covering layout, typography, motion, borders, contrast, accessibility, states, SEO, and Lighthouse 100.">
+    <meta name="author" content="Dev Chauhan">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#000000">
+    <meta name="color-scheme" content="dark">
+
+    <link rel="preload" href="../NewSpiritLight.woff2" as="font" type="font/woff2" crossorigin>
+
+    <link rel="icon" type="image/png" sizes="32x32" href="../public/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../public/favicon-16x16.png">
+    <link rel="icon" href="../public/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="../public/apple-touch-icon.png">
+    <link rel="manifest" href="../site.webmanifest">
+
+    <link rel="canonical" href="https://devc.in/skills/">
+    <link rel="alternate" type="text/markdown" title="LLM context" href="../llms.txt">
+
+    <meta property="og:title" content="UI Design Engineering Skill for AI Agents - Dev Chauhan">
+    <meta property="og:description"
+        content="A UI design engineering skill covering layout, typography, motion, contrast, states, SEO, and Lighthouse 100.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://devc.in/skills/">
+    <meta property="og:image" content="https://devc.in/skills/skills-og.jpeg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="UI Design Engineering Skill for AI Agents - Dev Chauhan">
+    <meta name="twitter:description"
+        content="A UI design engineering skill covering layout, typography, motion, contrast, states, SEO, and Lighthouse 100.">
+    <meta name="twitter:image" content="https://devc.in/skills/skills-og.jpeg">
+    <meta name="twitter:creator" content="@devchauhann3">
+
+    <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "UI Design Engineering Skill for AI Agents - Dev Chauhan",
+    "url": "https://devc.in/skills/",
+    "description": "A UI design engineering skill for AI coding agents covering layout, typography, motion, states, contrast, SEO, and Lighthouse 100.",
+    "author": {
+      "@type": "Person",
+      "name": "Dev Chauhan",
+      "url": "https://devc.in/"
+    }
+  }
+  </script>
+
+    <style>
+        @font-face {
+            font-family: "New Spirit Fallback";
+            src: local("Georgia");
+            font-weight: 300;
+            font-style: normal;
+            size-adjust: 104.10%;
+            ascent-override: 93.76%;
+            descent-override: 26.61%;
+            line-gap-override: 0%;
+        }
+
+        @font-face {
+            font-family: "New Spirit";
+            src: url("../NewSpiritLight.woff2") format("woff2");
+            font-weight: 300;
+            font-style: normal;
+            font-display: swap;
+        }
+
+        :root {
+            /* Palette primitives */
+            --palette-rose: #e888af;
+            --palette-blue: #78aef2;
+            --palette-teal: #63bfa7;
+            --palette-amber: #d99d61;
+            --palette-violet: #bc98e5;
+            --palette-rose: oklch(0.74 0.125 355);
+            --palette-blue: oklch(0.74 0.115 255);
+            --palette-teal: oklch(0.74 0.095 175);
+            --palette-amber: oklch(0.74 0.105 65);
+            --palette-violet: oklch(0.74 0.115 305);
+
+            /* Semantic surface, ink, and accent tokens */
+            --bg: #000000;
+            --surface-1: #121212;
+            --surface-2: #181818;
+            --surface-3: #222222;
+            --text: #ffffff;
+            --text-alt: #c8c8ce;
+            --text-muted: #8e8e95;
+            --accent-1: var(--palette-rose);
+            --accent-2: var(--palette-blue);
+            --accent-3: var(--palette-teal);
+            --accent-4: var(--palette-amber);
+            --accent-5: var(--palette-violet);
+            --tooltip-bg: #222222;
+            --tooltip-text: #ffffff;
+            --font-serif: "New Spirit", "New Spirit Fallback", Georgia, "Times New Roman", serif;
+            --text-display: 2rem;
+            --text-section: 1.125rem;
+            --text-body: 1rem;
+            --text-ui: 0.875rem;
+            --text-caption: 0.75rem;
+            --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+            --z-sticky: 20;
+            --z-tooltip: 120;
+            color-scheme: dark;
+        }
+
+        @media (color-gamut: p3) {
+            :root {
+                --palette-rose: oklch(0.75 0.145 355);
+                --palette-blue: oklch(0.75 0.135 255);
+                --palette-teal: oklch(0.75 0.115 175);
+                --palette-amber: oklch(0.75 0.125 65);
+                --palette-violet: oklch(0.75 0.135 305);
+            }
+        }
+
+        @media (prefers-contrast: more) {
+            :root {
+                --text-alt: #f0f0f3;
+                --text-muted: #c2c2c8;
+                --palette-rose: #f3adc9;
+                --palette-blue: #a4c9f8;
+                --palette-teal: #8cd8c3;
+                --palette-amber: #eab986;
+                --palette-violet: #d3b9f1;
+            }
+        }
+
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+        }
+
+        html {
+            min-height: 100svh;
+            overflow-x: clip;
+            scrollbar-gutter: stable;
+            -webkit-tap-highlight-color: transparent;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            text-rendering: optimizeLegibility;
+        }
+
+        @media (prefers-reduced-motion: no-preference) {
+            html {
+                scroll-behavior: smooth;
+            }
+        }
+
+        body {
+            min-height: 100svh;
+            margin: 0;
+            background: var(--bg);
+            color: var(--text);
+            font-family: var(--font-serif);
+            font-weight: 300;
+            font-size: var(--text-body);
+            line-height: 1.65;
+            overscroll-behavior: none;
+            overflow-x: clip;
+        }
+
+        html,
+        body {
+            scrollbar-width: none;
+            -ms-overflow-style: none;
+        }
+
+        html::-webkit-scrollbar,
+        body::-webkit-scrollbar {
+            display: none;
+            width: 0;
+            height: 0;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        :focus-visible {
+            outline: 2px solid var(--text);
+            outline-offset: 2px;
+        }
+
+        .skip-link {
+            position: fixed;
+            inset-block-start: -100px;
+            inset-inline-start: 16px;
+            z-index: var(--z-tooltip);
+            padding: 10px 16px;
+            border-radius: 9999px;
+            background: var(--text);
+            color: var(--bg);
+            font-size: var(--text-ui);
+            line-height: 1;
+        }
+
+        .skip-link:focus {
+            inset-block-start: 16px;
+        }
+
+        .page-header {
+            position: fixed;
+            inset-block-start: max(16px, env(safe-area-inset-top));
+            inset-inline-start: max(16px, env(safe-area-inset-left));
+            z-index: var(--z-sticky);
+        }
+
+        @media (min-width: 640px) {
+            .page-header {
+                inset-block-start: clamp(18px, 3vw, 28px);
+                inset-inline-start: clamp(20px, 3.5vw, 32px);
+            }
+        }
+
+        .back-link {
+            position: relative;
+            z-index: 0;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            aspect-ratio: 1 / 1;
+            flex-shrink: 0;
+            padding: 0;
+            border: 1px solid transparent;
+            border-radius: 10px;
+            background: transparent;
+            color: var(--text-muted);
+            transition: color 150ms var(--ease-out);
+        }
+
+        .back-link svg {
+            display: block;
+            width: 18px;
+            height: 18px;
+            flex-shrink: 0;
+        }
+
+        [dir="rtl"] .back-link svg {
+            transform: scaleX(-1);
+        }
+
+        @media (hover: hover) and (pointer: fine) {
+            .back-link:hover {
+                color: var(--text);
+            }
+
+            .back-link:hover .btn-surface {
+                background: var(--surface-3);
+            }
+        }
+
+        .back-link:focus-visible {
+            color: var(--text);
+        }
+
+        .back-link:focus-visible .btn-surface {
+            background: var(--surface-3);
+        }
+
+        main {
+            width: 100%;
+            padding-block: clamp(76px, 12vh, 116px) clamp(64px, 10vh, 112px);
+            padding-inline: max(16px, env(safe-area-inset-left)) max(16px, env(safe-area-inset-right));
+        }
+
+        .center-copy {
+            width: 100%;
+            max-width: 58ch;
+            margin-inline: auto;
+            padding-inline: 8px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+            font-family: var(--font-serif);
+            font-weight: 300;
+            font-size: var(--text-display);
+            line-height: 1.1;
+            letter-spacing: -0.02em;
+            text-wrap: balance;
+            color: var(--text);
+        }
+
+        .desc {
+            margin: 14px auto 0;
+            max-width: 44ch;
+            font-size: 0.9375rem;
+            line-height: 1.45;
+            text-wrap: pretty;
+            color: var(--text-alt);
+        }
+
+        .hero-actions {
+            margin: 22px auto 0;
+            padding-inline: 16px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .action-btn {
+            position: relative;
+            z-index: 0;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            height: 40px;
+            min-height: 40px;
+            margin: 0;
+            padding-block: 0;
+            padding-inline: 14px 12px;
+            border: 0;
+            border-radius: 10px;
+            background: transparent;
+            -webkit-appearance: none;
+            appearance: none;
+            font-family: var(--font-serif);
+            font-weight: 300;
+            font-size: var(--text-ui);
+            line-height: 1;
+            white-space: nowrap;
+            cursor: pointer;
+            transition: color 150ms var(--ease-out);
+        }
+
+        .btn-surface {
+            position: absolute;
+            inset: 0;
+            z-index: -1;
+            border-radius: 10px;
+            background: var(--surface-2);
+            pointer-events: none;
+            transition: background-color 150ms var(--ease-out);
+        }
+
+        .action-btn--surface {
+            color: var(--text-alt);
+        }
+
+        .action-btn--icon {
+            width: 40px;
+            height: 40px;
+            aspect-ratio: 1 / 1;
+            flex-shrink: 0;
+            padding: 0;
+            padding-inline: 0;
+        }
+
+        .action-btn--icon svg {
+            display: block;
+            width: 16px;
+            height: 16px;
+            flex-shrink: 0;
+        }
+
+        .copy-btn {
+            font-size: 0.8125rem;
+        }
+
+        .cmd-text {
+            display: block;
+            max-width: clamp(175px, 48vw, 240px);
+            padding-block: 2px;
+            line-height: 1.2;
+            overflow: hidden;
+            white-space: nowrap;
+            -webkit-mask-image: linear-gradient(to right, #000 0%, #000 72%, transparent 100%);
+            mask-image: linear-gradient(to right, #000 0%, #000 72%, transparent 100%);
+        }
+
+        @media (pointer: coarse) {
+            .action-btn {
+                height: 44px;
+                min-height: 44px;
+            }
+
+            .action-btn--icon,
+            .back-link {
+                width: 44px;
+                height: 44px;
+            }
+
+            .social-links {
+                gap: 6px 8px;
+            }
+
+            .social-link {
+                min-height: 44px;
+                padding: 12px 6px;
+            }
+        }
+
+        @media (hover: hover) and (pointer: fine) {
+            .action-btn--surface:hover {
+                color: var(--text);
+            }
+
+            .action-btn--surface:hover .btn-surface {
+                background: var(--surface-3);
+            }
+        }
+
+        .action-btn--surface:focus-visible {
+            color: var(--text);
+        }
+
+        .action-btn--surface:focus-visible .btn-surface {
+            background: var(--surface-3);
+        }
+
+        @media (forced-colors: active) {
+            .btn-surface {
+                display: none;
+            }
+
+            .action-btn,
+            .back-link {
+                border: 1px solid ButtonBorder;
+            }
+
+            .cmd-text {
+                -webkit-mask-image: none;
+                mask-image: none;
+                text-overflow: ellipsis;
+            }
+        }
+
+        /* Fixed-size icon slot for copy -> check path morph */
+        .icon-slot {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 16px;
+            height: 16px;
+            flex-shrink: 0;
+        }
+
+        .icon-slot > svg {
+            display: block;
+            width: 16px;
+            height: 16px;
+        }
+
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
+
+        .points-section {
+            width: 100%;
+            max-width: 58ch;
+            margin: clamp(48px, 7vh, 72px) auto 0;
+            padding-inline: 8px;
+        }
+
+        .points-list {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 1.35rem;
+        }
+
+        .point-item {
+            display: grid;
+            grid-template-columns: 1.2em minmax(0, 1fr);
+            column-gap: 0.3em;
+            align-items: start;
+        }
+
+        .point-num {
+            padding-top: 0.25em;
+            font-size: var(--text-caption);
+            font-weight: 300;
+            line-height: 1;
+            text-align: end;
+            font-variant-numeric: tabular-nums;
+            color: var(--num-color, var(--accent-1));
+        }
+
+        .point-item:nth-child(5n + 1) .point-num { --num-color: var(--accent-1); }
+        .point-item:nth-child(5n + 2) .point-num { --num-color: var(--accent-2); }
+        .point-item:nth-child(5n + 3) .point-num { --num-color: var(--accent-3); }
+        .point-item:nth-child(5n + 4) .point-num { --num-color: var(--accent-4); }
+        .point-item:nth-child(5n + 5) .point-num { --num-color: var(--accent-5); }
+
+        .point-text {
+            margin: 0;
+            font-size: var(--text-body);
+            line-height: 1.62;
+            color: var(--text-alt);
+            text-wrap: pretty;
+        }
+
+        .hl {
+            color: var(--text);
+        }
+
+        .social-links {
+            width: 100%;
+            max-width: min(100%, 420px);
+            margin: clamp(56px, 9vh, 88px) auto 0;
+            padding-inline: 24px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 6px 8px;
+        }
+
+        .social-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 6px 4px;
+            font-size: var(--text-ui);
+            line-height: 1.2;
+            color: var(--text-muted);
+            transition: color 150ms var(--ease-out);
+        }
+
+        @media (hover: hover) and (pointer: fine) {
+            .social-link:hover {
+                color: var(--text);
+            }
+        }
+
+        .social-link:focus-visible,
+        .social-link[aria-current="page"] {
+            color: var(--text);
+        }
+
+        .sep {
+            font-size: var(--text-ui);
+            line-height: 1;
+            color: rgba(255, 255, 255, 0.25);
+            user-select: none;
+        }
+    </style>
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="page-header">
+        <a class="back-link" href="../" aria-label="Back to home" title="Home">
+            <span class="btn-surface" data-squircle-radius="9" data-squircle-smoothing="60"
+                aria-hidden="true"></span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                aria-hidden="true" focusable="false">
+                <path d="M9 4L4 9L9 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                    stroke-linejoin="round" vector-effect="non-scaling-stroke" />
+                <path d="M4 9H11A9 9 0 0 1 20 18V20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                    stroke-linejoin="round" vector-effect="non-scaling-stroke" />
+            </svg>
+        </a>
+    </header>
+
+    <main id="main-content">
+        <div class="center-copy">
+            <h1>UI Design<br>Engineering</h1>
+            <p class="desc">Practical UI rules for AI coding agents covering typography, layout, motion, contrast,
+                states, and performance.</p>
+        </div>
+
+        <div class="hero-actions">
+                <button class="action-btn action-btn--surface copy-btn" id="copyInstallBtn" type="button"
+                    data-copied="false"
+                    aria-label="Copy install command: npx skills add dqev/skills --skill ui-design-engineering">
+                    <span class="btn-surface" data-squircle-radius="9" data-squircle-smoothing="60"
+                        aria-hidden="true"></span>
+                    <span class="cmd-text">npx skills add dqev/skills --skill ui-design-engineering</span>
+                    <span class="icon-slot" aria-hidden="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none">
+                            <path id="copyBackPath" d="M5 15L5 6Q5 4 7 4L16 4" stroke="currentColor"
+                                stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+                                vector-effect="non-scaling-stroke" />
+                            <path id="copyFrontPath"
+                                d="M9 11L9 18Q9 20 11 20L18 20Q20 20 20 18L20 11Q20 9 18 9L11 9Q9 9 9 11"
+                                stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" vector-effect="non-scaling-stroke" />
+                        </svg>
+                    </span>
+                </button>
+                <a class="action-btn action-btn--surface action-btn--icon" href="https://github.com/dqev/skills"
+                    target="_blank" rel="noopener noreferrer" aria-label="GitHub repository" title="GitHub">
+                    <span class="btn-surface" data-squircle-radius="9" data-squircle-smoothing="60"
+                        aria-hidden="true"></span>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                        aria-hidden="true" focusable="false">
+                        <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                            vector-effect="non-scaling-stroke"
+                            d="M19 9.75c0 3-1.95 5.25-7 5.25s-7-2.25-7-5.25c-.02-1.04.21-2.07.68-3-.34-1.47-.21-3.28.52-3.64s2.27.3 3.54 1.15c.75-.13 1.5-.2 2.26-.2.76-.01 1.51.05 2.26.18 1.27-.85 2.88-1.48 3.54-1.15s.86 2.17.52 3.64c.47.93.71 1.97.68 3.02M10 15a3.73 3.73 0 0 0-1 2.58V21" />
+                        <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                            vector-effect="non-scaling-stroke"
+                            d="M14 15c.65.7 1.01 1.62 1 2.58V21m-6-1.95c-.89.36-1.86.48-2.82.36-1.52-.52-1.12-1.9-1.9-2.47-.37-.27-.82-.42-1.28-.44" />
+                    </svg>
+                </a>
+                <span class="sr-only" id="copyLive" aria-live="polite"></span>
+        </div>
+
+        <section class="points-section" aria-label="What UI Design Engineering covers">
+            <ol class="points-list">
+                <li class="point-item">
+                    <span class="point-num" aria-hidden="true">1</span>
+                    <p class="point-text"><span class="hl">Motion</span> starts with a frequency gate: high-frequency
+                        and keyboard actions never animate, while routine transitions stay at or under 300ms with
+                        ease-out curves and reduced-motion fallbacks.</p>
+                </li>
+                <li class="point-item">
+                    <span class="point-num" aria-hidden="true">2</span>
+                    <p class="point-text"><span class="hl">Typography</span> sets body text at 16px in rem, keeps mobile
+                        inputs at 16px or larger to prevent iOS zoom, caps line measure at 60-75 characters, and uses
+                        tabular-nums on changing figures.</p>
+                </li>
+                <li class="point-item">
+                    <span class="point-num" aria-hidden="true">3</span>
+                    <p class="point-text"><span class="hl">Borderless</span> surfaces replace depth-only card borders
+                        with layered transparent shadow rings plus a 1px transparent border for forced-colors mode,
+                        using concentric corners when nested.</p>
+                </li>
+                <li class="point-item">
+                    <span class="point-num" aria-hidden="true">4</span>
+                    <p class="point-text"><span class="hl">Color</span> palettes are built in OKLCH with three-tier
+                        semantic tokens, checked separately in light and dark modes for WCAG 2.2 AA and APCA
+                        contrast.</p>
+                </li>
+                <li class="point-item">
+                    <span class="point-num" aria-hidden="true">5</span>
+                    <p class="point-text"><span class="hl">Layout</span> prevents flex and grid blowouts with
+                        min-width: 0 and minmax(0, 1fr), uses logical CSS properties for RTL mirroring, respects safe
+                        areas, and orders z-index on a named scale.</p>
+                </li>
+                <li class="point-item">
+                    <span class="point-num" aria-hidden="true">6</span>
+                    <p class="point-text"><span class="hl">Icons</span> stay within one SVG family matched to native
+                        pixel grids, recolored with currentColor, paired by outline vs. fill states, and sized to match
+                        adjacent text stroke weight.</p>
+                </li>
+                <li class="point-item">
+                    <span class="point-num" aria-hidden="true">7</span>
+                    <p class="point-text"><span class="hl">Responsive</span> views reflow cleanly down to 320px with
+                        zero horizontal scroll, keep hit areas at 40-44px, and gate hover states behind fine-pointer
+                        media queries.</p>
+                </li>
+                <li class="point-item">
+                    <span class="point-num" aria-hidden="true">8</span>
+                    <p class="point-text"><span class="hl">Accessibility</span> relies on native HTML controls first,
+                        visible focus rings, inert backgrounds on open modals, roving tabindex for composite widgets,
+                        and full keyboard parity.</p>
+                </li>
+                <li class="point-item">
+                    <span class="point-num" aria-hidden="true">9</span>
+                    <p class="point-text"><span class="hl">Five UI states</span> (default, empty, loading, error, and
+                        success) are built into every interactive view, preserving user input on errors and guarding
+                        IME composition.</p>
+                </li>
+                <li class="point-item">
+                    <span class="point-num" aria-hidden="true">10</span>
+                    <p class="point-text"><span class="hl">UX writing</span> uses verb-first action labels, calm
+                        recovery errors without blame, room for 30-50% translation growth, and locale-aware Intl
+                        formatting.</p>
+                </li>
+                <li class="point-item">
+                    <span class="point-num" aria-hidden="true">11</span>
+                    <p class="point-text"><span class="hl">Performance</span> keeps CLS below 0.1 by reserving space for
+                        media and skeletons, stabilizing scrollbars with scrollbar-gutter, and matching fallback font
+                        metrics.</p>
+                </li>
+                <li class="point-item">
+                    <span class="point-num" aria-hidden="true">12</span>
+                    <p class="point-text"><span class="hl">Lighthouse 100</span> is reached one fix at a time against
+                        the median of three production runs, locked down by full-page Playwright screenshots so nothing
+                        visible shifts.</p>
+                </li>
+                <li class="point-item">
+                    <span class="point-num" aria-hidden="true">13</span>
+                    <p class="point-text"><span class="hl">Technical SEO</span> covers crawlability, consistent
+                        canonicals, query-first 50-60 character titles, rendered DOM schema checks, E-E-A-T signals,
+                        and hreflang.</p>
+                </li>
+                <li class="point-item">
+                    <span class="point-num" aria-hidden="true">14</span>
+                    <p class="point-text"><span class="hl">Natural copy</span> uses plain keyboard punctuation (hyphens,
+                        straight quotes, and three dots) and strips overused AI verbs, adjectives, and filler
+                        phrases.</p>
+                </li>
+                <li class="point-item">
+                    <span class="point-num" aria-hidden="true">15</span>
+                    <p class="point-text"><span class="hl">Anti-slop</span> rules cut purple gradient crutches, tracked
+                        uppercase eyebrows, fake pulsing status dots, repetitive card grids, and truncated bar
+                        charts.</p>
+                </li>
+                <li class="point-item">
+                    <span class="point-num" aria-hidden="true">16</span>
+                    <p class="point-text"><span class="hl">Pre-ship</span> reviews group findings by root cause with
+                        exact file locations, severity levels, and honest reporting of what was visually verified vs.
+                        code-checked.</p>
+                </li>
+            </ol>
+        </section>
+
+        <nav class="social-links" aria-label="Links">
+            <a href="../about/" class="social-link">About</a>
+            <span class="sep" aria-hidden="true">|</span>
+            <a href="./" class="social-link" aria-current="page">Skills</a>
+            <span class="sep" aria-hidden="true">|</span>
+            <a href="https://github.com/dqev" target="_blank" rel="noopener noreferrer me"
+                class="social-link">GitHub</a>
+            <span class="sep" aria-hidden="true">|</span>
+            <a href="https://x.com/devchauhann3" target="_blank" rel="noopener noreferrer me"
+                class="social-link">X</a>
+        </nav>
+    </main>
+
+    <script>
+        (function () {
+            const EPS = 1e-3;
+            const fmt = (n) => {
+                const r = +n.toFixed(4);
+                return Object.is(r, -0) ? 0 : r;
+            };
+
+            function cornerGeometry(radius, s, budget) {
+                const r = Math.min(radius, budget);
+                const sEff = Math.max(0, Math.min(s, budget / r - 1, 1));
+                if (sEff <= EPS) {
+                    return { p: r, b1x: r, b2x: r, arc: { x: r, y: 0 }, radius: r, plain: true };
+                }
+                const sweep = (Math.PI / 2) * (1 - sEff);
+                const phi = (-3 * Math.PI) / 4 + sweep / 2;
+                const arc = { x: r + r * Math.cos(phi), y: r + r * Math.sin(phi) };
+                const t = { x: Math.sin(phi), y: -Math.cos(phi) };
+                const l2 = arc.y / t.y;
+                const b2x = arc.x - l2 * t.x;
+                const b1x = b2x + (3 * l2 * l2) / (2 * r * t.y);
+                const p = (1 + sEff) * r;
+                return { p, b1x, b2x, arc, radius: r, plain: false };
+            }
+
+            function squirclePath({ width, height, radius, smoothing = 0.6 }) {
+                const w = Math.max(0, width);
+                const h = Math.max(0, height);
+                if (!w || !h) return "";
+                const budget = Math.min(w, h) / 2;
+                const r = Math.min(Math.max(0, radius), budget);
+                if (!r) return `M 0 0 L ${fmt(w)} 0 L ${fmt(w)} ${fmt(h)} L 0 ${fmt(h)} Z`;
+                const s = Math.min(Math.max(0, smoothing), 1);
+                const g = cornerGeometry(r, s, budget);
+                const corner = (K, e1, e2) => {
+                    const at = (u, v) => `${fmt(K.x + u * e1.x + v * e2.x)} ${fmt(K.y + u * e1.y + v * e2.y)}`;
+                    if (g.plain) return `A ${fmt(g.radius)} ${fmt(g.radius)} 0 0 1 ${at(0, g.p)}`;
+                    return [
+                        `C ${at(g.b1x, 0)} ${at(g.b2x, 0)} ${at(g.arc.x, g.arc.y)}`,
+                        `A ${fmt(g.radius)} ${fmt(g.radius)} 0 0 1 ${at(g.arc.y, g.arc.x)}`,
+                        `C ${at(0, g.b2x)} ${at(0, g.b1x)} ${at(0, g.p)}`,
+                    ].join(" ");
+                };
+                return [
+                    `M ${fmt(g.p)} 0`,
+                    `L ${fmt(w - g.p)} 0`,
+                    corner({ x: w, y: 0 }, { x: -1, y: 0 }, { x: 0, y: 1 }),
+                    `L ${fmt(w)} ${fmt(h - g.p)}`,
+                    corner({ x: w, y: h }, { x: 0, y: -1 }, { x: -1, y: 0 }),
+                    `L ${fmt(g.p)} ${fmt(h)}`,
+                    corner({ x: 0, y: h }, { x: 1, y: 0 }, { x: 0, y: -1 }),
+                    `L 0 ${fmt(g.p)}`,
+                    corner({ x: 0, y: 0 }, { x: 0, y: 1 }, { x: 1, y: 0 }),
+                    "Z",
+                ].join(" ");
+            }
+
+            function initSquircles() {
+                if (typeof CSS !== "undefined" && !CSS.supports("clip-path", 'path("M0 0H1V1H0Z")')) return;
+                document.querySelectorAll("[data-squircle-radius]").forEach((el) => {
+                    const radius = parseFloat(el.getAttribute("data-squircle-radius")) || 12;
+                    const smoothing = (parseFloat(el.getAttribute("data-squircle-smoothing")) || 60) / 100;
+                    const update = () => {
+                        const rect = el.getBoundingClientRect();
+                        if (!rect.width || !rect.height) return;
+                        const pathData = squirclePath({ width: rect.width, height: rect.height, radius, smoothing });
+                        el.style.clipPath = `path("${pathData}")`;
+                        el.style.webkitClipPath = `path("${pathData}")`;
+                        el.style.borderRadius = "0px";
+                    };
+                    if (window.ResizeObserver) new ResizeObserver(update).observe(el);
+                    else window.addEventListener("resize", update);
+                    window.addEventListener("load", update);
+                    update();
+                });
+            }
+
+            function initCopyCommand() {
+                const btn = document.getElementById("copyInstallBtn");
+                const backPath = document.getElementById("copyBackPath");
+                const frontPath = document.getElementById("copyFrontPath");
+                const live = document.getElementById("copyLive");
+                if (!btn || !backPath || !frontPath || !live) return;
+
+                const cmd = "npx skills add dqev/skills --skill ui-design-engineering";
+                const backFrom = [5, 15, 5, 6, 5, 4, 7, 4, 16, 4];
+                const backTo = [5, 12.5, 7.25, 14.75, 8.375, 15.875, 9.5, 17, 9.5, 17];
+                const frontFrom = [
+                    9, 11, 9, 18, 9, 20, 11, 20, 18, 20, 20, 20, 20, 18, 20, 11, 20, 9, 18, 9, 11, 9, 9, 9, 9, 11
+                ];
+                const frontTo = [
+                    9.5, 17, 9.5, 17, 9.5, 17, 9.5, 17, 19, 7.5, 19, 7.5, 19, 7.5, 19, 7.5, 19, 7.5, 19, 7.5,
+                    14.25, 12.25, 11.875, 14.625, 9.5, 17
+                ];
+
+                let progress = 0;
+                let target = 0;
+                let rafId = null;
+                let resetTimer = null;
+                let lastTime = 0;
+
+                const lerp = (a, b, t) => +(a + (b - a) * t).toFixed(2);
+                const easeOut = (t) => 1 - Math.pow(1 - t, 3);
+
+                const renderIcon = (p) => {
+                    const e = easeOut(Math.max(0, Math.min(1, p)));
+                    const b = backFrom.map((v, i) => lerp(v, backTo[i], e));
+                    const f = frontFrom.map((v, i) => lerp(v, frontTo[i], e));
+                    backPath.setAttribute("d", `M${b[0]} ${b[1]}L${b[2]} ${b[3]}Q${b[4]} ${b[5]} ${b[6]} ${b[7]}L${b[8]} ${b[9]}`);
+                    frontPath.setAttribute(
+                        "d",
+                        `M${f[0]} ${f[1]}L${f[2]} ${f[3]}Q${f[4]} ${f[5]} ${f[6]} ${f[7]}L${f[8]} ${f[9]}Q${f[10]} ${f[11]} ${f[12]} ${f[13]}L${f[14]} ${f[15]}Q${f[16]} ${f[17]} ${f[18]} ${f[19]}L${f[20]} ${f[21]}Q${f[22]} ${f[23]} ${f[24]} ${f[25]}`
+                    );
+                };
+
+                const tick = (now) => {
+                    const dt = lastTime ? Math.min(now - lastTime, 40) : 16;
+                    lastTime = now;
+                    const duration = target === 1 ? 220 : 180;
+                    const step = dt / duration;
+
+                    if (target > progress) {
+                        progress = Math.min(1, progress + step);
+                    } else {
+                        progress = Math.max(0, progress - step);
+                    }
+
+                    renderIcon(progress);
+
+                    if (progress !== target) {
+                        rafId = requestAnimationFrame(tick);
+                    } else {
+                        rafId = null;
+                        lastTime = 0;
+                    }
+                };
+
+                const animateTo = (nextTarget) => {
+                    target = nextTarget;
+                    const reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+                    if (reduced) {
+                        if (rafId !== null) {
+                            cancelAnimationFrame(rafId);
+                            rafId = null;
+                        }
+                        progress = target;
+                        renderIcon(progress);
+                        return;
+                    }
+                    if (rafId === null) {
+                        lastTime = 0;
+                        rafId = requestAnimationFrame(tick);
+                    }
+                };
+
+                btn.addEventListener("click", () => {
+                    const done = () => {
+                        if (resetTimer) clearTimeout(resetTimer);
+                        btn.setAttribute("data-copied", "true");
+                        animateTo(1);
+                        live.textContent = "Install command copied to clipboard.";
+                        resetTimer = setTimeout(() => {
+                            btn.setAttribute("data-copied", "false");
+                            animateTo(0);
+                            live.textContent = "";
+                        }, 1000);
+                    };
+
+                    if (navigator.clipboard && window.isSecureContext) {
+                        navigator.clipboard.writeText(cmd).then(done).catch(() => {
+                            live.textContent = "Unable to copy automatically. Command: " + cmd;
+                        });
+                    } else {
+                        const ta = document.createElement("textarea");
+                        ta.value = cmd;
+                        ta.setAttribute("readonly", "");
+                        ta.style.cssText = "position:fixed;top:-9999px;left:-9999px;opacity:0;";
+                        document.body.appendChild(ta);
+                        ta.select();
+                        try {
+                            document.execCommand("copy");
+                            done();
+                        } catch (_) {
+                            live.textContent = "Unable to copy automatically. Command: " + cmd;
+                        }
+                        ta.remove();
+                    }
+                });
+            }
+
+            if (document.readyState === "loading") {
+                document.addEventListener("DOMContentLoaded", () => {
+                    initSquircles();
+                    initCopyCommand();
+                });
+            } else {
+                initSquircles();
+                initCopyCommand();
+            }
+        })();
+    </script>
+</body>
+
+</html>

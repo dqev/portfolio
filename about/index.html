@@ -57,7 +57,6 @@
       "sameAs": [
         "https://github.com/dqev",
         "https://x.com/devchauhann3",
-        "https://t.me/devchauhann3",
         "https://portfolios.here/dev-chauhan",
         "https://reicon.dev/",
         "https://rustorizer.devc.in",
@@ -81,6 +80,7 @@
             --bg: #000000;
             --surface-1: #121212;
             --surface-2: #181818;
+            --surface-3: #222222;
             --text: #ffffff;
             --text-alt: #e4e4e4;
             --text-muted: #9a9a9a;
@@ -155,9 +155,16 @@
 
         .page-header {
             position: fixed;
-            top: clamp(16px, 3vw, 28px);
-            left: clamp(16px, 3.5vw, 32px);
-            z-index: 10;
+            inset-block-start: max(16px, env(safe-area-inset-top));
+            inset-inline-start: max(16px, env(safe-area-inset-left));
+            z-index: 20;
+        }
+
+        @media (min-width: 640px) {
+            .page-header {
+                inset-block-start: clamp(18px, 3vw, 28px);
+                inset-inline-start: clamp(20px, 3.5vw, 32px);
+            }
         }
 
         .center-copy {
@@ -169,15 +176,31 @@
         }
 
         .back-link {
+            position: relative;
+            z-index: 0;
             display: inline-flex;
             align-items: center;
             justify-content: center;
             width: 40px;
             height: 40px;
+            aspect-ratio: 1 / 1;
+            flex-shrink: 0;
             padding: 0;
-            border-radius: 9999px;
-            background: var(--surface-2);
+            border: 1px solid transparent;
+            border-radius: 10px;
+            background: transparent;
             color: var(--text-muted);
+            transition: color 150ms cubic-bezier(0.23, 1, 0.32, 1);
+        }
+
+        .btn-surface {
+            position: absolute;
+            inset: 0;
+            z-index: -1;
+            border-radius: 10px;
+            background: var(--surface-2);
+            pointer-events: none;
+            transition: background-color 150ms cubic-bezier(0.23, 1, 0.32, 1);
         }
 
         .back-link svg {
@@ -187,9 +210,36 @@
             flex-shrink: 0;
         }
 
+        [dir="rtl"] .back-link svg {
+            transform: scaleX(-1);
+        }
+
+        @media (hover: hover) and (pointer: fine) {
+            .back-link:hover {
+                color: var(--text);
+            }
+
+            .back-link:hover .btn-surface {
+                background: var(--surface-3);
+            }
+        }
+
         .back-link:focus-visible {
-            background: var(--tooltip-bg);
             color: var(--text);
+        }
+
+        .back-link:focus-visible .btn-surface {
+            background: var(--surface-3);
+        }
+
+        @media (forced-colors: active) {
+            .btn-surface {
+                display: none;
+            }
+
+            .back-link {
+                border: 1px solid ButtonBorder;
+            }
         }
 
         h1 {
@@ -261,98 +311,56 @@
         }
 
         .social-links {
-            position: relative;
             width: 100%;
-            max-width: 310px;
+            max-width: min(100%, 420px);
             margin: clamp(56px, 9vh, 88px) auto 0;
             padding-inline: 24px;
             display: flex;
+            flex-wrap: wrap;
             align-items: center;
             justify-content: center;
-            gap: 10px;
+            gap: 6px 8px;
         }
 
         .social-link {
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            padding: 4px;
-            color: var(--text-alt);
-            transition: color 0.2s ease;
+            padding: 6px 4px;
+            font-size: var(--text-ui);
+            line-height: 1.2;
+            color: var(--text-muted);
+            transition: color 150ms cubic-bezier(0.23, 1, 0.32, 1);
         }
 
-        .social-link:hover,
-        .social-link:focus-visible {
+        @media (hover: hover) and (pointer: fine) {
+            .social-link:hover {
+                color: var(--text);
+            }
+        }
+
+        .social-link:focus-visible,
+        .social-link[aria-current="page"] {
             color: var(--text);
         }
 
-        .social-tooltip {
-            position: absolute;
-            bottom: calc(100% + 10px);
-            left: 0;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            padding: 5px 10px;
-            border-radius: 9999px;
-            background: var(--tooltip-bg);
-            color: var(--tooltip-text);
-            font-size: var(--text-caption);
+        @media (pointer: coarse) {
+            .back-link {
+                width: 44px;
+                height: 44px;
+            }
+
+            .social-link {
+                min-height: 44px;
+                padding: 12px 6px;
+            }
+        }
+
+        .sep {
+            font-size: var(--text-ui);
             line-height: 1;
-            text-box: trim-both cap alphabetic;
-            white-space: nowrap;
-            pointer-events: none;
-            opacity: 0;
-            transform: translate3d(var(--tx, 0px), 4px, 0);
-            transition:
-                transform 0.26s cubic-bezier(0.22, 1, 0.36, 1),
-                width 0.26s cubic-bezier(0.22, 1, 0.36, 1),
-                opacity 0.18s ease;
-        }
-
-        .social-tooltip-text {
-            display: block;
-            overflow: hidden;
-            text-align: center;
-            white-space: nowrap;
-        }
-
-        .social-tooltip-arrow {
-            position: absolute;
-            top: calc(100% - 0.5px);
-            left: 50%;
-            transform: translateX(-50%);
-            display: block;
-            color: var(--tooltip-bg);
-            pointer-events: none;
-        }
-
-        .social-tooltip.is-open {
-            opacity: 1;
-            transform: translate3d(var(--tx, 0px), 0, 0);
-        }
-
-        .social-tooltip.no-morph {
-            transition: opacity 0.18s ease;
-        }
-
-        .social-tooltip-measure {
-            position: absolute;
-            visibility: hidden;
-            pointer-events: none;
-            padding: 5px 10px;
-            font-size: var(--text-caption);
-            line-height: 1;
-            text-box: trim-both cap alphabetic;
-            white-space: nowrap;
-        }
-
-        .dot {
-            width: 3px;
-            height: 3px;
-            border-radius: 50%;
-            background: var(--text-alt);
-            opacity: 0.45;
+            color: rgba(255, 255, 255, 0.25);
+            user-select: none;
         }
 
         @media (prefers-reduced-motion: reduce) {
@@ -374,11 +382,14 @@
 <body>
     <header class="page-header">
         <a class="back-link" href="../" aria-label="Back to home" title="Home">
+            <span class="btn-surface" data-squircle-radius="9" data-squircle-smoothing="60"
+                aria-hidden="true"></span>
             <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
                 aria-hidden="true" focusable="false">
-                <path
-                    d="M9.70711 4.70711C10.0976 4.31658 10.0976 3.68342 9.70711 3.29289C9.31658 2.90237 8.68342 2.90237 8.29289 3.29289L3.29289 8.29289C2.90237 8.68342 2.90237 9.31658 3.29289 9.70711L8.29289 14.7071C8.68342 15.0976 9.31658 15.0976 9.70711 14.7071C10.0976 14.3166 10.0976 13.6834 9.70711 13.2929L6.41421 10H10.4C12.0967 10 13.309 10.0008 14.2594 10.0784C15.198 10.1551 15.7927 10.3018 16.27 10.545C17.2108 11.0243 17.9757 11.7892 18.455 12.73C18.6982 13.2073 18.8449 13.802 18.9216 14.7406C18.9992 15.691 19 16.9033 19 18.6V20C19 20.5523 19.4477 21 20 21C20.5523 21 21 20.5523 21 20V18.5556C21 16.913 21 15.6191 20.9149 14.5778C20.8281 13.5154 20.6478 12.6283 20.237 11.8221C19.5659 10.5049 18.4951 9.43407 17.1779 8.76295C16.3717 8.35217 15.4846 8.17186 14.4222 8.08507C13.3809 7.99999 12.087 7.99999 10.4444 8L6.41421 8L9.70711 4.70711Z"
-                    fill="currentColor" />
+                <path d="M9 4L4 9L9 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                    stroke-linejoin="round" vector-effect="non-scaling-stroke" />
+                <path d="M4 9H11A9 9 0 0 1 20 18V20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                    stroke-linejoin="round" vector-effect="non-scaling-stroke" />
             </svg>
         </a>
     </header>
@@ -426,108 +437,100 @@
                 use it.</p>
         </article>
 
-        <nav class="social-links" aria-label="Social links">
-            <span class="social-tooltip" aria-hidden="true">
-                <span class="social-tooltip-text"></span>
-                <svg class="social-tooltip-arrow" width="14" height="6" viewBox="0 0 14 6" fill="none"
-                    aria-hidden="true">
-                    <path d="M0 0C3 0 4.5 5 7 5C9.5 5 11 0 14 0Z" fill="currentColor" />
-                </svg>
-            </span>
-            <span class="social-tooltip-measure" aria-hidden="true"></span>
-            <a href="https://github.com/dqev" target="_blank" rel="noopener noreferrer me" class="social-link"
-                aria-label="Github" data-tooltip="Github">
-                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
-                    aria-hidden="true" focusable="false">
-                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                        d="M19 9.75c0 3-1.95 5.25-7 5.25s-7-2.25-7-5.25c-.02-1.04.21-2.07.68-3-.34-1.47-.21-3.28.52-3.64s2.27.3 3.54 1.15c.75-.13 1.5-.2 2.26-.2.76-.01 1.51.05 2.26.18 1.27-.85 2.88-1.48 3.54-1.15s.86 2.17.52 3.64c.47.93.71 1.97.68 3.02M10 15a3.73 3.73 0 0 0-1 2.58V21" />
-                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                        d="M14 15c.65.7 1.01 1.62 1 2.58V21m-6-1.95c-.89.36-1.86.48-2.82.36-1.52-.52-1.12-1.9-1.9-2.47-.37-.27-.82-.42-1.28-.44" />
-                </svg>
-            </a>
-            <span class="dot" aria-hidden="true"></span>
-            <a href="https://x.com/devchauhann3" target="_blank" rel="noopener noreferrer me" class="social-link"
-                aria-label="X (Twitter)" data-tooltip="X (Twitter)">
-                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
-                    aria-hidden="true" focusable="false">
-                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                        d="M7.31 3H5.62c-.75 0-1.13 0-1.33.16-.17.13-.28.34-.29.56-.01.26.21.56.64 1.17l6.04 8.53 4.65 6.57c.26.37.4.55.57.69.15.12.32.2.5.26.21.06.44.06.89.06h1.69c.75 0 1.12 0 1.33-.16.17-.13.28-.34.29-.56.01-.26-.21-.56-.64-1.17l-6.38-9-4.31-6.1c-.27-.37-.4-.55-.57-.69-.15-.12-.32-.2-.5-.26C7.99 3 7.76 3 7.31 3M19.8 3l-6.22 7.11M4.05 21l6.63-7.58" />
-                </svg>
-            </a>
-            <span class="dot" aria-hidden="true"></span>
-            <a href="https://t.me/devchauhann3" target="_blank" rel="noopener noreferrer me" class="social-link"
-                aria-label="Telegram" data-tooltip="Telegram">
-                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
-                    aria-hidden="true" focusable="false">
-                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                        d="M5.02 10.79 18.91 5.4c.77-.3 1.16-.45 1.45-.38.24.06.45.22.57.45.13.25.06.65-.07 1.45L19.3 16c-.24 1.38-.36 2.07-.73 2.45-.33.34-.78.54-1.26.55-.54.01-1.15-.36-2.37-1.11l-2.58-1.58c-.78-.48-1.17-.72-1.34-1.04a1.3 1.3 0 0 1-.1-.91c.09-.35.41-.66 1.06-1.29l4.37-4.24L9 13.11c-.59.34-.89.52-1.2.61-.29.08-.58.12-.87.11-.33-.01-.66-.1-1.32-.28l-.45-.13c-1.23-.34-1.85-.51-2.03-.8a.85.85 0 0 1-.04-.83c.15-.3.74-.54 1.93-1" />
-                </svg>
-            </a>
+        <nav class="social-links" aria-label="Links">
+            <a href="./" class="social-link" aria-current="page">About</a>
+            <span class="sep" aria-hidden="true">|</span>
+            <a href="../skills/" class="social-link">Skills</a>
+            <span class="sep" aria-hidden="true">|</span>
+            <a href="https://github.com/dqev" target="_blank" rel="noopener noreferrer me"
+                class="social-link">GitHub</a>
+            <span class="sep" aria-hidden="true">|</span>
+            <a href="https://x.com/devchauhann3" target="_blank" rel="noopener noreferrer me"
+                class="social-link">X</a>
         </nav>
     </main>
 
     <script>
         (function () {
-            function initSocialTooltip() {
-                const nav = document.querySelector(".social-links");
-                const tooltip = nav ? nav.querySelector(".social-tooltip") : null;
-                const tooltipText = tooltip ? tooltip.querySelector(".social-tooltip-text") : null;
-                const measure = nav ? nav.querySelector(".social-tooltip-measure") : null;
-                if (!nav || !tooltip || !tooltipText || !measure) return;
+            const EPS = 1e-3;
+            const fmt = (n) => {
+                const r = +n.toFixed(4);
+                return Object.is(r, -0) ? 0 : r;
+            };
 
-                let closeTimer = null;
+            function cornerGeometry(radius, s, budget) {
+                const r = Math.min(radius, budget);
+                const sEff = Math.max(0, Math.min(s, budget / r - 1, 1));
+                if (sEff <= EPS) {
+                    return { p: r, b1x: r, b2x: r, arc: { x: r, y: 0 }, radius: r, plain: true };
+                }
+                const sweep = (Math.PI / 2) * (1 - sEff);
+                const phi = (-3 * Math.PI) / 4 + sweep / 2;
+                const arc = { x: r + r * Math.cos(phi), y: r + r * Math.sin(phi) };
+                const t = { x: Math.sin(phi), y: -Math.cos(phi) };
+                const l2 = arc.y / t.y;
+                const b2x = arc.x - l2 * t.x;
+                const b1x = b2x + (3 * l2 * l2) / (2 * r * t.y);
+                const p = (1 + sEff) * r;
+                return { p, b1x, b2x, arc, radius: r, plain: false };
+            }
 
-                const showFor = (link) => {
-                    const label = link.getAttribute("data-tooltip");
-                    if (!label) return;
-                    if (closeTimer) {
-                        clearTimeout(closeTimer);
-                        closeTimer = null;
-                    }
-
-                    measure.textContent = label;
-                    const targetWidth = Math.ceil(measure.getBoundingClientRect().width);
-                    const navRect = nav.getBoundingClientRect();
-                    const linkRect = link.getBoundingClientRect();
-                    const tx = linkRect.left - navRect.left + linkRect.width / 2 - targetWidth / 2;
-
-                    const wasOpen = tooltip.classList.contains("is-open");
-                    if (!wasOpen) {
-                        tooltip.classList.add("no-morph");
-                    }
-
-                    tooltipText.textContent = label;
-                    tooltip.style.width = targetWidth + "px";
-                    tooltip.style.setProperty("--tx", tx.toFixed(2) + "px");
-
-                    if (!wasOpen) {
-                        void tooltip.offsetWidth;
-                        tooltip.classList.remove("no-morph");
-                        tooltip.classList.add("is-open");
-                    }
+            function squirclePath({ width, height, radius, smoothing = 0.6 }) {
+                const w = Math.max(0, width);
+                const h = Math.max(0, height);
+                if (!w || !h) return "";
+                const budget = Math.min(w, h) / 2;
+                const r = Math.min(Math.max(0, radius), budget);
+                if (!r) return `M 0 0 L ${fmt(w)} 0 L ${fmt(w)} ${fmt(h)} L 0 ${fmt(h)} Z`;
+                const s = Math.min(Math.max(0, smoothing), 1);
+                const g = cornerGeometry(r, s, budget);
+                const corner = (K, e1, e2) => {
+                    const at = (u, v) => `${fmt(K.x + u * e1.x + v * e2.x)} ${fmt(K.y + u * e1.y + v * e2.y)}`;
+                    if (g.plain) return `A ${fmt(g.radius)} ${fmt(g.radius)} 0 0 1 ${at(0, g.p)}`;
+                    return [
+                        `C ${at(g.b1x, 0)} ${at(g.b2x, 0)} ${at(g.arc.x, g.arc.y)}`,
+                        `A ${fmt(g.radius)} ${fmt(g.radius)} 0 0 1 ${at(g.arc.y, g.arc.x)}`,
+                        `C ${at(0, g.b2x)} ${at(0, g.b1x)} ${at(0, g.p)}`,
+                    ].join(" ");
                 };
+                return [
+                    `M ${fmt(g.p)} 0`,
+                    `L ${fmt(w - g.p)} 0`,
+                    corner({ x: w, y: 0 }, { x: -1, y: 0 }, { x: 0, y: 1 }),
+                    `L ${fmt(w)} ${fmt(h - g.p)}`,
+                    corner({ x: w, y: h }, { x: 0, y: -1 }, { x: -1, y: 0 }),
+                    `L ${fmt(g.p)} ${fmt(h)}`,
+                    corner({ x: 0, y: h }, { x: 1, y: 0 }, { x: 0, y: -1 }),
+                    `L 0 ${fmt(g.p)}`,
+                    corner({ x: 0, y: 0 }, { x: 0, y: 1 }, { x: 1, y: 0 }),
+                    "Z",
+                ].join(" ");
+            }
 
-                const hide = () => {
-                    closeTimer = setTimeout(() => {
-                        tooltip.classList.remove("is-open");
-                    }, 50);
-                };
-
-                nav.querySelectorAll(".social-link").forEach((link) => {
-                    link.addEventListener("mouseenter", () => showFor(link));
-                    link.addEventListener("focus", () => showFor(link));
-                });
-
-                nav.addEventListener("mouseleave", hide);
-                nav.addEventListener("focusout", (e) => {
-                    if (!nav.contains(e.relatedTarget)) hide();
+            function initSquircles() {
+                if (typeof CSS !== "undefined" && !CSS.supports("clip-path", 'path("M0 0H1V1H0Z")')) return;
+                document.querySelectorAll("[data-squircle-radius]").forEach((el) => {
+                    const radius = parseFloat(el.getAttribute("data-squircle-radius")) || 12;
+                    const smoothing = (parseFloat(el.getAttribute("data-squircle-smoothing")) || 60) / 100;
+                    const update = () => {
+                        const rect = el.getBoundingClientRect();
+                        if (!rect.width || !rect.height) return;
+                        const pathData = squirclePath({ width: rect.width, height: rect.height, radius, smoothing });
+                        el.style.clipPath = `path("${pathData}")`;
+                        el.style.webkitClipPath = `path("${pathData}")`;
+                        el.style.borderRadius = "0px";
+                    };
+                    if (window.ResizeObserver) new ResizeObserver(update).observe(el);
+                    else window.addEventListener("resize", update);
+                    window.addEventListener("load", update);
+                    update();
                 });
             }
 
             if (document.readyState === "loading") {
-                document.addEventListener("DOMContentLoaded", initSocialTooltip);
+                document.addEventListener("DOMContentLoaded", initSquircles);
             } else {
-                initSocialTooltip();
+                initSquircles();
             }
         })();
     </script>

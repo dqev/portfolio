@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "ui-design-engineering": {
+      "commit": "e4e991ee7b35f1ed200901e098271c314f2a7409",
+      "computedHash": "4d9408ccba9ee84069fed1a0054f3cc34de050cb2572b88cf2a2548c1ec2f47a",
+      "skillPath": "skills/ui-design-engineering/SKILL.md",
+      "source": "dqev/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
