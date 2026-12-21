@@ -229,6 +229,8 @@
             }
 
             .cards {
+                --card-width: clamp(620px, 56vw, 860px);
+                --cards-pad: max(24px, calc((100% - var(--card-width)) / 2));
                 max-width: none;
                 margin: clamp(16px, 2.5vh, 32px) 0 0;
                 flex-direction: row;
@@ -236,15 +238,14 @@
                 overflow-x: auto;
                 overflow-y: visible;
                 scroll-snap-type: x proximity;
-                padding-left: clamp(48px, 18vw, 260px);
-                padding-right: clamp(24px, 6vw, 80px);
-                scroll-padding-inline-start: clamp(48px, 18vw, 260px);
+                padding-inline: var(--cards-pad);
+                scroll-padding-inline: var(--cards-pad);
             }
 
             .project {
                 width: auto;
-                flex: 0 0 clamp(620px, 56vw, 860px);
-                scroll-snap-align: start;
+                flex: 0 0 var(--card-width);
+                scroll-snap-align: center;
             }
         }
 
