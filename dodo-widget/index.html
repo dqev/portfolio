@@ -1,0 +1,1413 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Dodo Payments Desktop Widget for Mac - Dev Chauhan</title>
+    <meta name="description"
+        content="Install the unofficial Dodo Payments Liquid Glass desktop widget for macOS 26+. View live sales, payouts, revenue, and recent buyers right on your desktop.">
+    <meta name="author" content="Dev Chauhan">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#000000">
+    <meta name="color-scheme" content="dark">
+
+    <link rel="preload" href="../NewSpiritLight.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" as="image" href="./mini.webp">
+    <link rel="preload" as="image" href="./max.webp">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="../public/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../public/favicon-16x16.png">
+    <link rel="icon" href="../public/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="../public/apple-touch-icon.png">
+    <link rel="manifest" href="../site.webmanifest">
+
+    <link rel="canonical" href="https://devc.in/dodo-widget/">
+    <link rel="alternate" type="text/markdown" title="LLM context" href="../llms.txt">
+
+    <meta property="og:title" content="Dodo Payments Desktop Widget for Mac - Dev Chauhan">
+    <meta property="og:description"
+        content="Unofficial Dodo Payments Liquid Glass desktop widget for macOS 26+. Track sales, payouts, revenue, and buyers on your desktop.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://devc.in/dodo-widget/">
+    <meta property="og:image" content="https://devc.in/dodo-widget/dodo-og.jpeg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Dodo Payments Widget for Mac showing minimised and maximised views">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Dodo Payments Desktop Widget for Mac - Dev Chauhan">
+    <meta name="twitter:description"
+        content="Unofficial Dodo Payments Liquid Glass desktop widget for macOS 26+. Track sales, payouts, revenue, and buyers on your desktop.">
+    <meta name="twitter:image" content="https://devc.in/dodo-widget/dodo-og.jpeg">
+    <meta name="twitter:image:alt" content="Dodo Payments Widget for Mac showing minimised and maximised views">
+    <meta name="twitter:creator" content="@devchauhann3">
+
+    <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://devc.in/dodo-widget/#webpage",
+        "url": "https://devc.in/dodo-widget/",
+        "name": "Dodo Payments Desktop Widget for Mac - Dev Chauhan",
+        "description": "Install the unofficial Dodo Payments Liquid Glass desktop widget for macOS 26+. View live sales, payouts, revenue, and recent buyers right on your desktop.",
+        "inLanguage": "en",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Dev Chauhan",
+          "url": "https://devc.in/"
+        },
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://devc.in/dodo-widget/dodo-og.jpeg",
+          "width": 1200,
+          "height": 630
+        },
+        "breadcrumb": {
+          "@id": "https://devc.in/dodo-widget/#breadcrumb"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://devc.in/dodo-widget/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://devc.in/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Dodo Payments Widget for Mac",
+            "item": "https://devc.in/dodo-widget/"
+          }
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Dodo Payments Desktop Widget for Mac",
+        "operatingSystem": "macOS 26+",
+        "applicationCategory": "FinanceApplication",
+        "url": "https://devc.in/dodo-widget/",
+        "downloadUrl": "https://devc.in/dodo-widget/dodo-widget.sh",
+        "image": "https://devc.in/dodo-widget/dodo-og.jpeg",
+        "description": "Unofficial Liquid Glass desktop widget for macOS 26+ showing live Dodo Payments sales, payouts, revenue, and recent buyers.",
+        "author": {
+          "@type": "Person",
+          "name": "Dev Chauhan",
+          "url": "https://devc.in/"
+        }
+      }
+    ]
+  }
+  </script>
+
+    <style>
+        @font-face {
+            font-family: "New Spirit Fallback";
+            src: local("Georgia");
+            font-weight: 300;
+            font-style: normal;
+            size-adjust: 104.10%;
+            ascent-override: 93.76%;
+            descent-override: 26.61%;
+            line-gap-override: 0%;
+        }
+
+        @font-face {
+            font-family: "New Spirit";
+            src: url("../NewSpiritLight.woff2") format("woff2");
+            font-weight: 300;
+            font-style: normal;
+            font-display: swap;
+        }
+
+        :root {
+            /* Palette primitives */
+            --palette-rose: #e888af;
+            --palette-blue: #78aef2;
+            --palette-teal: #63bfa7;
+            --palette-amber: #d99d61;
+            --palette-violet: #bc98e5;
+            --palette-rose: oklch(0.74 0.125 355);
+            --palette-blue: oklch(0.74 0.115 255);
+            --palette-teal: oklch(0.74 0.095 175);
+            --palette-amber: oklch(0.74 0.105 65);
+            --palette-violet: oklch(0.74 0.115 305);
+
+            /* Semantic surface, ink, and border tokens */
+            --bg: #000000;
+            --surface-1: #121212;
+            --surface-2: #181818;
+            --surface-3: #222222;
+            --border-subtle: rgba(255, 255, 255, 0.08);
+            --border-divider: rgba(255, 255, 255, 0.1);
+            --text: #ffffff;
+            --text-alt: #c8c8ce;
+            --text-muted: #8e8e95;
+            --accent-1: var(--palette-rose);
+            --accent-2: var(--palette-blue);
+            --accent-3: var(--palette-teal);
+            --accent-4: var(--palette-amber);
+            --accent-5: var(--palette-violet);
+            --font-serif: "New Spirit", "New Spirit Fallback", Georgia, "Times New Roman", serif;
+            --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+            --text-display: 2rem;
+            --text-section: 1.25rem;
+            --text-body: 1rem;
+            --text-ui: 0.875rem;
+            --text-caption: 0.75rem;
+            --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+            --z-sticky: 20;
+            --z-tooltip: 120;
+            color-scheme: dark;
+        }
+
+        @media (color-gamut: p3) {
+            :root {
+                --palette-rose: oklch(0.75 0.145 355);
+                --palette-blue: oklch(0.75 0.135 255);
+                --palette-teal: oklch(0.75 0.115 175);
+                --palette-amber: oklch(0.75 0.125 65);
+                --palette-violet: oklch(0.75 0.135 305);
+            }
+        }
+
+        @media (prefers-contrast: more) {
+            :root {
+                --text-alt: #f0f0f3;
+                --text-muted: #c2c2c8;
+                --border-subtle: rgba(255, 255, 255, 0.3);
+                --border-divider: rgba(255, 255, 255, 0.32);
+                --palette-rose: #f3adc9;
+                --palette-blue: #a4c9f8;
+                --palette-teal: #8cd8c3;
+                --palette-amber: #eab986;
+                --palette-violet: #d3b9f1;
+            }
+        }
+
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+        }
+
+        html {
+            min-height: 100svh;
+            overflow-x: clip;
+            scrollbar-gutter: stable;
+            -webkit-tap-highlight-color: transparent;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            text-rendering: optimizeLegibility;
+        }
+
+        @media (prefers-reduced-motion: no-preference) {
+            html {
+                scroll-behavior: smooth;
+            }
+        }
+
+        body {
+            min-height: 100svh;
+            margin: 0;
+            background: var(--bg);
+            color: var(--text);
+            font-family: var(--font-serif);
+            font-weight: 300;
+            font-size: var(--text-body);
+            line-height: 1.65;
+            overscroll-behavior: none;
+            overflow-x: clip;
+        }
+
+        html,
+        body {
+            scrollbar-width: none;
+            -ms-overflow-style: none;
+        }
+
+        html::-webkit-scrollbar,
+        body::-webkit-scrollbar {
+            display: none;
+            width: 0;
+            height: 0;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        :focus-visible {
+            outline: 2px solid var(--text);
+            outline-offset: 2px;
+        }
+
+        .skip-link {
+            position: fixed;
+            inset-block-start: -100px;
+            inset-inline-start: 16px;
+            z-index: var(--z-tooltip);
+            padding: 10px 16px;
+            border-radius: 9999px;
+            background: var(--text);
+            color: var(--bg);
+            font-size: var(--text-ui);
+            line-height: 1;
+        }
+
+        .skip-link:focus {
+            inset-block-start: 16px;
+        }
+
+        .page-header {
+            position: fixed;
+            inset-block-start: max(16px, env(safe-area-inset-top));
+            inset-inline-start: max(16px, env(safe-area-inset-left));
+            z-index: var(--z-sticky);
+        }
+
+        @media (min-width: 640px) {
+            .page-header {
+                inset-block-start: clamp(18px, 3vw, 28px);
+                inset-inline-start: clamp(20px, 3.5vw, 32px);
+            }
+        }
+
+        .back-link {
+            position: relative;
+            z-index: 0;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            aspect-ratio: 1 / 1;
+            flex-shrink: 0;
+            padding: 0;
+            border: 1px solid transparent;
+            border-radius: 10px;
+            background: transparent;
+            color: var(--text-muted);
+            transition: color 150ms var(--ease-out);
+        }
+
+        .back-link svg {
+            display: block;
+            width: 18px;
+            height: 18px;
+            flex-shrink: 0;
+        }
+
+        [dir="rtl"] .back-link svg {
+            transform: scaleX(-1);
+        }
+
+        @media (hover: hover) and (pointer: fine) {
+            .back-link:hover {
+                color: var(--text);
+            }
+
+            .back-link:hover .btn-surface {
+                background: var(--surface-3);
+            }
+        }
+
+        .back-link:focus-visible {
+            color: var(--text);
+        }
+
+        .back-link:focus-visible .btn-surface {
+            background: var(--surface-3);
+        }
+
+        main {
+            width: 100%;
+            padding-block: clamp(76px, 12vh, 116px) clamp(64px, 10vh, 112px);
+            padding-inline: max(16px, env(safe-area-inset-left)) max(16px, env(safe-area-inset-right));
+        }
+
+        .center-copy {
+            width: 100%;
+            max-width: 58ch;
+            margin-inline: auto;
+            padding-inline: 8px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+            font-weight: 300;
+            font-size: var(--text-display);
+            line-height: 1.1;
+            letter-spacing: -0.02em;
+            text-wrap: balance;
+            color: var(--text);
+        }
+
+        .desc {
+            margin: 14px auto 0;
+            max-width: 44ch;
+            font-size: 0.9375rem;
+            line-height: 1.48;
+            text-wrap: pretty;
+            color: var(--text-alt);
+        }
+
+        .meta-note {
+            margin: 10px auto 0;
+            font-size: var(--text-caption);
+            line-height: 1.4;
+            color: var(--text-muted);
+        }
+
+        .hero-actions {
+            margin: 24px auto 0;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .action-btn {
+            position: relative;
+            z-index: 0;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 9px;
+            height: 40px;
+            min-height: 40px;
+            margin: 0;
+            padding-block: 0;
+            padding-inline: 14px 12px;
+            border: 0;
+            border-radius: 10px;
+            background: transparent;
+            -webkit-appearance: none;
+            appearance: none;
+            font-family: var(--font-serif);
+            font-weight: 300;
+            font-size: var(--text-ui);
+            line-height: 1;
+            white-space: nowrap;
+            cursor: pointer;
+            transition: color 150ms var(--ease-out);
+        }
+
+        .btn-surface {
+            position: absolute;
+            inset: 0;
+            z-index: -1;
+            border-radius: 10px;
+            background: var(--surface-2);
+            pointer-events: none;
+            transition: background-color 150ms var(--ease-out);
+        }
+
+        .action-btn--surface {
+            color: var(--text-alt);
+        }
+
+        .action-btn--compact {
+            width: 36px;
+            height: 36px;
+            min-height: 36px;
+            aspect-ratio: 1 / 1;
+            flex-shrink: 0;
+            padding: 0;
+            padding-inline: 0;
+            gap: 0;
+        }
+
+        @media (pointer: coarse) {
+            .action-btn {
+                height: 44px;
+                min-height: 44px;
+            }
+
+            .action-btn--compact {
+                width: 44px;
+                height: 44px;
+                min-height: 44px;
+            }
+
+            .back-link {
+                width: 44px;
+                height: 44px;
+            }
+
+            .social-link {
+                min-height: 44px;
+                padding: 12px 6px;
+            }
+        }
+
+        @media (hover: hover) and (pointer: fine) {
+            .action-btn--surface:hover {
+                color: var(--text);
+            }
+
+            .action-btn--surface:hover .btn-surface {
+                background: var(--surface-3);
+            }
+        }
+
+        .action-btn--surface:focus-visible {
+            color: var(--text);
+        }
+
+        .action-btn--surface:focus-visible .btn-surface {
+            background: var(--surface-3);
+        }
+
+        .icon-slot {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 16px;
+            height: 16px;
+            flex-shrink: 0;
+        }
+
+        .icon-slot > svg,
+        .btn-icon {
+            display: block;
+            width: 16px;
+            height: 16px;
+            flex-shrink: 0;
+        }
+
+        .action-btn--compact .icon-slot,
+        .action-btn--compact .icon-slot > svg {
+            width: 15px;
+            height: 15px;
+        }
+
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
+
+        /* Two-card Bento preview */
+        .bento-section {
+            width: 100%;
+            max-width: 1040px;
+            margin: clamp(40px, 6vh, 64px) auto 0;
+        }
+
+        .bento-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr);
+            gap: 16px;
+        }
+
+        @media (min-width: 640px) {
+            .bento-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 20px;
+            }
+        }
+
+        .bento-item {
+            margin: 0;
+            border-radius: 22px;
+            background: transparent;
+        }
+
+        .bento-item img {
+            display: block;
+            width: 100%;
+            height: auto;
+            aspect-ratio: 1 / 1;
+            object-fit: cover;
+            border-radius: 22px;
+            -webkit-user-drag: none;
+            user-select: none;
+            -webkit-user-select: none;
+        }
+
+        /* Guide Sections */
+        .guide-wrap {
+            width: 100%;
+            max-width: 58ch;
+            margin: clamp(48px, 7vh, 72px) auto 0;
+            padding-inline: 8px;
+            display: flex;
+            flex-direction: column;
+            gap: clamp(36px, 5vh, 52px);
+        }
+
+        .guide-block {
+            scroll-margin-top: 72px;
+        }
+
+        .section-heading {
+            margin: 0 0 14px;
+            font-weight: 300;
+            font-size: var(--text-section);
+            line-height: 1.25;
+            letter-spacing: -0.01em;
+            text-wrap: balance;
+            color: var(--text);
+        }
+
+        .section-intro {
+            margin: 0 0 16px;
+            font-size: var(--text-body);
+            line-height: 1.62;
+            color: var(--text-alt);
+            text-wrap: pretty;
+        }
+
+        .req-list {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.45rem;
+            color: var(--text-alt);
+        }
+
+        .req-list li {
+            position: relative;
+            padding-inline-start: 1em;
+            line-height: 1.55;
+        }
+
+        .req-list li::before {
+            content: "-";
+            position: absolute;
+            inset-inline-start: 0;
+            color: var(--text-muted);
+        }
+
+        .points-list {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 1.15rem;
+        }
+
+        .point-item {
+            display: grid;
+            grid-template-columns: 1.2em minmax(0, 1fr);
+            column-gap: 0.35em;
+            align-items: start;
+        }
+
+        .point-num {
+            padding-top: 0.25em;
+            font-size: var(--text-caption);
+            font-weight: 300;
+            line-height: 1;
+            text-align: end;
+            font-variant-numeric: tabular-nums;
+            color: var(--num-color, var(--accent-1));
+        }
+
+        .point-item:nth-child(5n + 1) .point-num { --num-color: var(--accent-1); }
+        .point-item:nth-child(5n + 2) .point-num { --num-color: var(--accent-2); }
+        .point-item:nth-child(5n + 3) .point-num { --num-color: var(--accent-3); }
+        .point-item:nth-child(5n + 4) .point-num { --num-color: var(--accent-4); }
+        .point-item:nth-child(5n + 5) .point-num { --num-color: var(--accent-5); }
+
+        .point-body {
+            min-width: 0;
+        }
+
+        .point-text {
+            margin: 0;
+            font-size: var(--text-body);
+            line-height: 1.62;
+            color: var(--text-alt);
+            text-wrap: pretty;
+        }
+
+        .hl {
+            color: var(--text);
+        }
+
+        .inline-link {
+            color: var(--text);
+            text-decoration: underline;
+            text-decoration-color: rgba(255, 255, 255, 0.38);
+            text-underline-offset: 3px;
+            transition: text-decoration-color 150ms var(--ease-out);
+        }
+
+        @media (hover: hover) and (pointer: fine) {
+            .inline-link:hover {
+                text-decoration-color: var(--text);
+            }
+        }
+
+        .inline-link:focus-visible {
+            text-decoration-color: var(--text);
+        }
+
+        .inline-code {
+            font-family: var(--font-mono);
+            font-size: 0.875em;
+            color: var(--text);
+            padding: 1px 6px;
+            border-radius: 6px;
+            background: var(--surface-2);
+        }
+
+        .cmd-card {
+            margin-top: 16px;
+            padding: 12px 14px;
+            border: 1px solid transparent;
+            border-radius: 16px;
+            background: var(--surface-1);
+            box-shadow: 0 0 0 1px var(--border-subtle);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+        }
+
+        .guide-step {
+            margin: 18px 0 0;
+            font-size: var(--text-body);
+            line-height: 1.62;
+            color: var(--text-alt);
+            text-wrap: pretty;
+        }
+
+        .guide-step + .cmd-card {
+            margin-top: 10px;
+        }
+
+        .cmd-card--block {
+            flex-direction: column;
+            align-items: stretch;
+        }
+
+        .cmd-card-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+        }
+
+        .cmd-label {
+            font-size: var(--text-caption);
+            line-height: 1.2;
+            color: var(--text-muted);
+        }
+
+        .cmd-pre {
+            margin: 0;
+            min-width: 0;
+            font-family: var(--font-mono);
+            font-size: 0.8125rem;
+            line-height: 1.5;
+            color: var(--text);
+            overflow-x: auto;
+            white-space: nowrap;
+        }
+
+        .cmd-pre--wrap {
+            white-space: pre-wrap;
+            word-break: break-word;
+        }
+
+        .kv-list {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            border-top: 1px solid var(--border-divider);
+        }
+
+        .kv-row {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr);
+            gap: 4px;
+            padding-block: 11px;
+            border-bottom: 1px solid var(--border-divider);
+        }
+
+        @media (min-width: 520px) {
+            .kv-row {
+                grid-template-columns: 16ch minmax(0, 1fr);
+                gap: 16px;
+                align-items: baseline;
+            }
+        }
+
+        .kv-key {
+            font-size: var(--text-body);
+            color: var(--text);
+        }
+
+        .kv-val {
+            font-size: var(--text-body);
+            line-height: 1.55;
+            color: var(--text-alt);
+        }
+
+        .social-links {
+            width: 100%;
+            max-width: min(100%, 420px);
+            margin: clamp(56px, 9vh, 88px) auto 0;
+            padding-inline: 24px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 6px 8px;
+        }
+
+        .social-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 6px 4px;
+            font-size: var(--text-ui);
+            line-height: 1.2;
+            color: var(--text-muted);
+            transition: color 150ms var(--ease-out);
+        }
+
+        @media (hover: hover) and (pointer: fine) {
+            .social-link:hover {
+                color: var(--text);
+            }
+        }
+
+        .social-link:focus-visible {
+            color: var(--text);
+        }
+
+        .sep {
+            font-size: var(--text-ui);
+            line-height: 1;
+            color: rgba(255, 255, 255, 0.25);
+            user-select: none;
+        }
+
+        @media (forced-colors: active) {
+            .btn-surface {
+                display: none;
+            }
+
+            .action-btn,
+            .back-link,
+            .cmd-card {
+                border: 1px solid ButtonBorder;
+                box-shadow: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="page-header">
+        <a class="back-link" href="../" aria-label="Back to home" title="Home">
+            <span class="btn-surface" data-squircle-radius="9" data-squircle-smoothing="60"
+                aria-hidden="true"></span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                aria-hidden="true" focusable="false">
+                <path d="M9 4L4 9L9 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                    stroke-linejoin="round" vector-effect="non-scaling-stroke" />
+                <path d="M4 9H11A9 9 0 0 1 20 18V20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                    stroke-linejoin="round" vector-effect="non-scaling-stroke" />
+            </svg>
+        </a>
+    </header>
+
+    <main id="main-content">
+        <div class="center-copy">
+            <h1>Dodo Payments<br>Widget for Mac</h1>
+            <p class="desc">See your Dodo Payments sales right on your Mac desktop, in a Liquid Glass card.</p>
+            <p class="meta-note">macOS 26 (Tahoe) or later - Unofficial community project</p>
+        </div>
+
+        <div class="hero-actions">
+            <a class="action-btn action-btn--surface" href="./dodo-widget.sh" download="dodo-widget.sh">
+                <span class="btn-surface" data-squircle-radius="9" data-squircle-smoothing="60"
+                    aria-hidden="true"></span>
+                <svg class="btn-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                    fill="none" aria-hidden="true" focusable="false">
+                    <path d="M12 4v11m0 0-4-4m4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                        stroke-linejoin="round" vector-effect="non-scaling-stroke" />
+                    <path d="M5 17v1a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-1" stroke="currentColor" stroke-width="1.5"
+                        stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke" />
+                </svg>
+                <span>Download dodo-widget.sh</span>
+            </a>
+
+            <button class="action-btn action-btn--surface js-copy-btn" type="button" data-copied="false"
+                data-copy-target="installCmdText" data-live-message="Install command copied to clipboard."
+                aria-label="Copy install command: bash ~/Downloads/dodo-widget.sh">
+                <span class="btn-surface" data-squircle-radius="9" data-squircle-smoothing="60"
+                    aria-hidden="true"></span>
+                <span>bash ~/Downloads/dodo-widget.sh</span>
+                <span class="icon-slot" aria-hidden="true">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none">
+                        <path class="copy-back-path" d="M5 15L5 6Q5 4 7 4L16 4" stroke="currentColor" stroke-width="1.5"
+                            stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke" />
+                        <path class="copy-front-path"
+                            d="M9 11L9 18Q9 20 11 20L18 20Q20 20 20 18L20 11Q20 9 18 9L11 9Q9 9 9 11"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+                            vector-effect="non-scaling-stroke" />
+                    </svg>
+                </span>
+            </button>
+
+            <span class="sr-only" id="copyLive" aria-live="polite"></span>
+        </div>
+
+        <section class="bento-section" aria-label="Minimised and maximised widget views">
+            <div class="bento-grid">
+                <figure class="bento-item">
+                    <img src="./mini.webp" data-squircle-radius="22" data-squircle-smoothing="60" width="1024"
+                        height="1024" loading="eager" decoding="async"
+                        alt="Minimised Dodo Payments Liquid Glass widget showing today's sales and payment count on a Mac desktop">
+                </figure>
+
+                <figure class="bento-item">
+                    <img src="./max.webp" data-squircle-radius="22" data-squircle-smoothing="60" width="1024"
+                        height="1024" loading="eager" decoding="async"
+                        alt="Maximised Dodo Payments Liquid Glass widget showing latest payout, next payout, revenue volume, profit percentage, and recent buyers">
+                </figure>
+            </div>
+        </section>
+
+        <div class="guide-wrap">
+            <section class="guide-block" id="requirements" aria-labelledby="heading-req">
+                <h2 class="section-heading" id="heading-req">What you need</h2>
+                <ul class="req-list">
+                    <li>A Mac with macOS 26 (Tahoe) or later</li>
+                    <li>A Dodo Payments account</li>
+                    <li>A Dodo API key (choose read-only if offered)</li>
+                    <li>The <a class="inline-link" href="./dodo-widget.sh" download="dodo-widget.sh">dodo-widget.sh</a>
+                        script</li>
+                </ul>
+            </section>
+
+            <section class="guide-block" id="api-key" aria-labelledby="heading-key">
+                <h2 class="section-heading" id="heading-key">Get your Dodo API key</h2>
+                <ol class="points-list">
+                    <li class="point-item">
+                        <span class="point-num" aria-hidden="true">1</span>
+                        <div class="point-body">
+                            <p class="point-text"><span class="hl">Open your dashboard.</span> Log in at <a
+                                    class="inline-link" href="https://app.dodopayments.com" target="_blank"
+                                    rel="noopener noreferrer">app.dodopayments.com</a>.</p>
+                        </div>
+                    </li>
+                    <li class="point-item">
+                        <span class="point-num" aria-hidden="true">2</span>
+                        <div class="point-body">
+                            <p class="point-text"><span class="hl">Go to API Keys.</span> Open Developer -&gt; API
+                                Keys and select Create API key.</p>
+                        </div>
+                    </li>
+                    <li class="point-item">
+                        <span class="point-num" aria-hidden="true">3</span>
+                        <div class="point-body">
+                            <p class="point-text"><span class="hl">Choose mode and scope.</span> Pick Live Mode for
+                                real sales or Test Mode (<code class="inline-code">dodo_test_...</code>) for sample
+                                data, name the key, and choose read-only access if offered.</p>
+                        </div>
+                    </li>
+                    <li class="point-item">
+                        <span class="point-num" aria-hidden="true">4</span>
+                        <div class="point-body">
+                            <p class="point-text"><span class="hl">Copy the key once.</span> Save it before closing the
+                                modal so you can paste it during setup or store it in Keychain.</p>
+                        </div>
+                    </li>
+                </ol>
+            </section>
+
+            <section class="guide-block" id="install" aria-labelledby="heading-install">
+                <h2 class="section-heading" id="heading-install">Install</h2>
+                <ol class="points-list">
+                    <li class="point-item">
+                        <span class="point-num" aria-hidden="true">1</span>
+                        <div class="point-body">
+                            <p class="point-text"><span class="hl">Download the script.</span> Save <a
+                                    class="inline-link" href="./dodo-widget.sh"
+                                    download="dodo-widget.sh">dodo-widget.sh</a> to your Downloads folder.</p>
+                        </div>
+                    </li>
+                    <li class="point-item">
+                        <span class="point-num" aria-hidden="true">2</span>
+                        <div class="point-body">
+                            <p class="point-text"><span class="hl">Open Terminal</span> and run <code
+                                    class="inline-code">bash ~/Downloads/dodo-widget.sh</code>.</p>
+                        </div>
+                    </li>
+                    <li class="point-item">
+                        <span class="point-num" aria-hidden="true">3</span>
+                        <div class="point-body">
+                            <p class="point-text"><span class="hl">Developer tools.</span> If macOS asks to install
+                                Command Line Tools, click Install, wait for it to finish, then run the command again.
+                            </p>
+                        </div>
+                    </li>
+                    <li class="point-item">
+                        <span class="point-num" aria-hidden="true">4</span>
+                        <div class="point-body">
+                            <p class="point-text"><span class="hl">Paste your API key</span> and press Return. Nothing
+                                appears while you paste; that is normal.</p>
+                        </div>
+                    </li>
+                    <li class="point-item">
+                        <span class="point-num" aria-hidden="true">5</span>
+                        <div class="point-body">
+                            <p class="point-text"><span class="hl">Pick your payout cycle.</span> Press Return if you
+                                are not sure. Once Terminal prints Done, the card appears on your desktop and starts
+                                automatically when you log in.</p>
+                        </div>
+                    </li>
+                </ol>
+                <div class="cmd-card" data-squircle-radius="14" data-squircle-smoothing="60">
+                    <pre class="cmd-pre" id="installCmdText">bash ~/Downloads/dodo-widget.sh</pre>
+                    <button class="action-btn action-btn--surface action-btn--compact js-copy-btn" type="button"
+                        data-copied="false" data-copy-target="installCmdText"
+                        data-live-message="Install command copied to clipboard." aria-label="Copy bash install command"
+                        title="Copy command">
+                        <span class="btn-surface" data-squircle-radius="8" data-squircle-smoothing="60"
+                            aria-hidden="true"></span>
+                        <span class="icon-slot" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24"
+                                fill="none">
+                                <path class="copy-back-path" d="M5 15L5 6Q5 4 7 4L16 4" stroke="currentColor"
+                                    stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+                                    vector-effect="non-scaling-stroke" />
+                                <path class="copy-front-path"
+                                    d="M9 11L9 18Q9 20 11 20L18 20Q20 20 20 18L20 11Q20 9 18 9L11 9Q9 9 9 11"
+                                    stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" vector-effect="non-scaling-stroke" />
+                            </svg>
+                        </span>
+                    </button>
+                </div>
+            </section>
+
+            <section class="guide-block" id="agent-setup" aria-labelledby="heading-agent">
+                <h2 class="section-heading" id="heading-agent">Set up with an AI agent</h2>
+                <p class="section-intro">Works with coding agents that can run Terminal commands on your Mac. Save your
+                    key yourself first so the agent never sees it in chat.</p>
+
+                <p class="guide-step"><span class="hl">First, save your API key in Keychain.</span> Run this in
+                    Terminal and paste your key when asked:</p>
+                <div class="cmd-card" data-squircle-radius="14" data-squircle-smoothing="60">
+                    <pre class="cmd-pre"
+                        id="keychainCmdText">security add-generic-password -U -a "$USER" -s dodo-api-key -w</pre>
+                    <button class="action-btn action-btn--surface action-btn--compact js-copy-btn" type="button"
+                        data-copied="false" data-copy-target="keychainCmdText"
+                        data-live-message="Keychain command copied to clipboard." aria-label="Copy Keychain command"
+                        title="Copy command">
+                        <span class="btn-surface" data-squircle-radius="8" data-squircle-smoothing="60"
+                            aria-hidden="true"></span>
+                        <span class="icon-slot" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24"
+                                fill="none">
+                                <path class="copy-back-path" d="M5 15L5 6Q5 4 7 4L16 4" stroke="currentColor"
+                                    stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+                                    vector-effect="non-scaling-stroke" />
+                                <path class="copy-front-path"
+                                    d="M9 11L9 18Q9 20 11 20L18 20Q20 20 20 18L20 11Q20 9 18 9L11 9Q9 9 9 11"
+                                    stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" vector-effect="non-scaling-stroke" />
+                            </svg>
+                        </span>
+                    </button>
+                </div>
+
+                <p class="guide-step"><span class="hl">Then paste this prompt into your agent:</span></p>
+                <div class="cmd-card cmd-card--block" data-squircle-radius="14" data-squircle-smoothing="60">
+                    <div class="cmd-card-head">
+                        <span class="cmd-label">Agent install prompt</span>
+                        <button class="action-btn action-btn--surface action-btn--compact js-copy-btn" type="button"
+                            data-copied="false" data-copy-target="agentPromptText"
+                            data-live-message="Agent install prompt copied to clipboard."
+                            aria-label="Copy agent install prompt" title="Copy prompt">
+                            <span class="btn-surface" data-squircle-radius="8" data-squircle-smoothing="60"
+                                aria-hidden="true"></span>
+                            <span class="icon-slot" aria-hidden="true">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24"
+                                    fill="none">
+                                    <path class="copy-back-path" d="M5 15L5 6Q5 4 7 4L16 4" stroke="currentColor"
+                                        stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+                                        vector-effect="non-scaling-stroke" />
+                                    <path class="copy-front-path"
+                                        d="M9 11L9 18Q9 20 11 20L18 20Q20 20 20 18L20 11Q20 9 18 9L11 9Q9 9 9 11"
+                                        stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                        stroke-linejoin="round" vector-effect="non-scaling-stroke" />
+                                </svg>
+                            </span>
+                        </button>
+                    </div>
+                    <pre class="cmd-pre cmd-pre--wrap" id="agentPromptText">Install the Dodo Payments desktop widget on my Mac.
+
+1. Check that macOS is version 26 or later. If not, stop and tell me.
+2. Download https://devc.in/dodo-widget/dodo-widget.sh to ~/Downloads/dodo-widget.sh
+3. Read the whole script. Tell me in a few lines what it does. Stop if it
+   sends my data anywhere other than dodopayments.com.
+4. I have already saved my API key in Keychain under "dodo-api-key".
+   Do not read, print or ask for the key.
+5. Ask me whether my payouts are twice a month (1), weekly (2) or
+   monthly (3).
+6. Run this, replacing CHOICE with my number:
+   printf '\nCHOICE\n' | bash ~/Downloads/dodo-widget.sh
+7. If developer tools are missing, ask me to finish installing them,
+   then run step 6 again.
+8. Confirm the output ends with "Done". If it fails, show me the error.
+   Do not use sudo.</pre>
+                </div>
+            </section>
+
+            <section class="guide-block" id="use-it" aria-labelledby="heading-use">
+                <h2 class="section-heading" id="heading-use">Use it</h2>
+                <p class="section-intro">The widget refreshes every 5 minutes in the background.</p>
+                <ul class="kv-list">
+                    <li class="kv-row">
+                        <span class="kv-key">Click the card</span>
+                        <span class="kv-val">Opens or closes the expanded view</span>
+                    </li>
+                    <li class="kv-row">
+                        <span class="kv-key">Drag the card</span>
+                        <span class="kv-val">Moves it anywhere on your desktop</span>
+                    </li>
+                    <li class="kv-row">
+                        <span class="kv-key">Click Dodo logo</span>
+                        <span class="kv-val">Opens your Dodo Payments dashboard</span>
+                    </li>
+                    <li class="kv-row">
+                        <span class="kv-key">Click the arrow</span>
+                        <span class="kv-val">Refreshes your numbers manually</span>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="guide-block" id="numbers" aria-labelledby="heading-numbers">
+                <h2 class="section-heading" id="heading-numbers">What the numbers mean</h2>
+                <ul class="kv-list">
+                    <li class="kv-row">
+                        <span class="kv-key">Gross volume</span>
+                        <span class="kv-val">All your payments, in USD.</span>
+                    </li>
+                    <li class="kv-row">
+                        <span class="kv-key">Net volume</span>
+                        <span class="kv-val">What is left after refunds, disputes, taxes, and Dodo fees.</span>
+                    </li>
+                    <li class="kv-row">
+                        <span class="kv-key">Profit</span>
+                        <span class="kv-val">Net volume as a percentage of gross volume. Your own costs are not
+                            included.</span>
+                    </li>
+                    <li class="kv-row">
+                        <span class="kv-key">Next payout</span>
+                        <span class="kv-val">Estimated date from your payout cycle. Check it against your
+                            dashboard.</span>
+                    </li>
+                    <li class="kv-row">
+                        <span class="kv-key">Balance so far</span>
+                        <span class="kv-val">Your wallet balance. The actual payout amount can differ.</span>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="guide-block" id="problems" aria-labelledby="heading-problems">
+                <h2 class="section-heading" id="heading-problems">Troubleshooting</h2>
+                <ul class="kv-list">
+                    <li class="kv-row">
+                        <span class="kv-key">No card</span>
+                        <span class="kv-val">Minimise your windows. It sits on the wallpaper near the top left at
+                            first.</span>
+                    </li>
+                    <li class="kv-row">
+                        <span class="kv-key">Missing file</span>
+                        <span class="kv-val">"No such file or directory" means <code
+                                class="inline-code">dodo-widget.sh</code> is not in Downloads yet. Move it there.</span>
+                    </li>
+                    <li class="kv-row">
+                        <span class="kv-key">No data</span>
+                        <span class="kv-val">"Couldn't refresh" or "No data" means your API key may be wrong. Run the
+                            install command again and paste a new key.</span>
+                    </li>
+                    <li class="kv-row">
+                        <span class="kv-key">Build failed</span>
+                        <span class="kv-val">Update macOS and Command Line Tools in System Settings -&gt; Software
+                            Update.</span>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="guide-block" id="remove-privacy" aria-labelledby="heading-remove">
+                <h2 class="section-heading" id="heading-remove">Privacy and removal</h2>
+                <p class="section-intro">Your API key stays in your Mac's Keychain, and the widget talks only to Dodo
+                    Payments servers. Close the expanded card before sharing your screen or taking screenshots because it
+                    shows customer emails.</p>
+
+                <div class="cmd-card" data-squircle-radius="14" data-squircle-smoothing="60">
+                    <pre class="cmd-pre" id="uninstallCmdText">bash ~/Downloads/dodo-widget.sh --uninstall</pre>
+                    <button class="action-btn action-btn--surface action-btn--compact js-copy-btn" type="button"
+                        data-copied="false" data-copy-target="uninstallCmdText"
+                        data-live-message="Uninstall command copied to clipboard." aria-label="Copy uninstall command"
+                        title="Copy command">
+                        <span class="btn-surface" data-squircle-radius="8" data-squircle-smoothing="60"
+                            aria-hidden="true"></span>
+                        <span class="icon-slot" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24"
+                                fill="none">
+                                <path class="copy-back-path" d="M5 15L5 6Q5 4 7 4L16 4" stroke="currentColor"
+                                    stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+                                    vector-effect="non-scaling-stroke" />
+                                <path class="copy-front-path"
+                                    d="M9 11L9 18Q9 20 11 20L18 20Q20 20 20 18L20 11Q20 9 18 9L11 9Q9 9 9 11"
+                                    stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" vector-effect="non-scaling-stroke" />
+                            </svg>
+                        </span>
+                    </button>
+                </div>
+            </section>
+        </div>
+
+        <nav class="social-links" aria-label="Links">
+            <a href="../about/" class="social-link">About</a>
+            <span class="sep" aria-hidden="true">|</span>
+            <a href="../skills/" class="social-link">Skills</a>
+            <span class="sep" aria-hidden="true">|</span>
+            <a href="https://github.com/dqev" target="_blank" rel="noopener noreferrer me"
+                class="social-link">GitHub</a>
+            <span class="sep" aria-hidden="true">|</span>
+            <a href="https://x.com/devchauhann3" target="_blank" rel="noopener noreferrer me"
+                class="social-link">X</a>
+        </nav>
+    </main>
+
+    <script>
+        (function () {
+            const EPS = 1e-3;
+            const fmt = (n) => {
+                const r = +n.toFixed(4);
+                return Object.is(r, -0) ? 0 : r;
+            };
+
+            function cornerGeometry(radius, s, budget) {
+                const r = Math.min(radius, budget);
+                const sEff = Math.max(0, Math.min(s, budget / r - 1, 1));
+                if (sEff <= EPS) {
+                    return { p: r, b1x: r, b2x: r, arc: { x: r, y: 0 }, radius: r, plain: true };
+                }
+                const sweep = (Math.PI / 2) * (1 - sEff);
+                const phi = (-3 * Math.PI) / 4 + sweep / 2;
+                const arc = { x: r + r * Math.cos(phi), y: r + r * Math.sin(phi) };
+                const t = { x: Math.sin(phi), y: -Math.cos(phi) };
+                const l2 = arc.y / t.y;
+                const b2x = arc.x - l2 * t.x;
+                const b1x = b2x + (3 * l2 * l2) / (2 * r * t.y);
+                const p = (1 + sEff) * r;
+                return { p, b1x, b2x, arc, radius: r, plain: false };
+            }
+
+            function squirclePath({ width, height, radius, smoothing = 0.6 }) {
+                const w = Math.max(0, width);
+                const h = Math.max(0, height);
+                if (!w || !h) return "";
+                const budget = Math.min(w, h) / 2;
+                const r = Math.min(Math.max(0, radius), budget);
+                if (!r) return `M 0 0 L ${fmt(w)} 0 L ${fmt(w)} ${fmt(h)} L 0 ${fmt(h)} Z`;
+                const s = Math.min(Math.max(0, smoothing), 1);
+                const g = cornerGeometry(r, s, budget);
+                const corner = (K, e1, e2) => {
+                    const at = (u, v) => `${fmt(K.x + u * e1.x + v * e2.x)} ${fmt(K.y + u * e1.y + v * e2.y)}`;
+                    if (g.plain) return `A ${fmt(g.radius)} ${fmt(g.radius)} 0 0 1 ${at(0, g.p)}`;
+                    return [
+                        `C ${at(g.b1x, 0)} ${at(g.b2x, 0)} ${at(g.arc.x, g.arc.y)}`,
+                        `A ${fmt(g.radius)} ${fmt(g.radius)} 0 0 1 ${at(g.arc.y, g.arc.x)}`,
+                        `C ${at(0, g.b2x)} ${at(0, g.b1x)} ${at(0, g.p)}`,
+                    ].join(" ");
+                };
+                return [
+                    `M ${fmt(g.p)} 0`,
+                    `L ${fmt(w - g.p)} 0`,
+                    corner({ x: w, y: 0 }, { x: -1, y: 0 }, { x: 0, y: 1 }),
+                    `L ${fmt(w)} ${fmt(h - g.p)}`,
+                    corner({ x: w, y: h }, { x: 0, y: -1 }, { x: -1, y: 0 }),
+                    `L ${fmt(g.p)} ${fmt(h)}`,
+                    corner({ x: 0, y: h }, { x: 1, y: 0 }, { x: 0, y: -1 }),
+                    `L 0 ${fmt(g.p)}`,
+                    corner({ x: 0, y: 0 }, { x: 0, y: 1 }, { x: 1, y: 0 }),
+                    "Z",
+                ].join(" ");
+            }
+
+            function initSquircles() {
+                if (typeof CSS !== "undefined" && !CSS.supports("clip-path", 'path("M0 0H1V1H0Z")')) return;
+                document.querySelectorAll("[data-squircle-radius]").forEach((el) => {
+                    const radius = parseFloat(el.getAttribute("data-squircle-radius")) || 12;
+                    const smoothing = (parseFloat(el.getAttribute("data-squircle-smoothing")) || 60) / 100;
+                    const update = () => {
+                        const rect = el.getBoundingClientRect();
+                        if (!rect.width || !rect.height) return;
+                        const pathData = squirclePath({ width: rect.width, height: rect.height, radius, smoothing });
+                        el.style.clipPath = `path("${pathData}")`;
+                        el.style.webkitClipPath = `path("${pathData}")`;
+                        el.style.borderRadius = "0px";
+                    };
+                    if (window.ResizeObserver) new ResizeObserver(update).observe(el);
+                    else window.addEventListener("resize", update);
+                    window.addEventListener("load", update);
+                    update();
+                });
+            }
+
+            function initCopyButtons() {
+                const live = document.getElementById("copyLive");
+                const buttons = document.querySelectorAll(".js-copy-btn");
+                if (!live || !buttons.length) return;
+
+                const backFrom = [5, 15, 5, 6, 5, 4, 7, 4, 16, 4];
+                const backTo = [5, 12.5, 7.25, 14.75, 8.375, 15.875, 9.5, 17, 9.5, 17];
+                const frontFrom = [
+                    9, 11, 9, 18, 9, 20, 11, 20, 18, 20, 20, 20, 20, 18, 20, 11, 20, 9, 18, 9, 11, 9, 9, 9, 9, 11
+                ];
+                const frontTo = [
+                    9.5, 17, 9.5, 17, 9.5, 17, 9.5, 17, 19, 7.5, 19, 7.5, 19, 7.5, 19, 7.5, 19, 7.5, 19, 7.5,
+                    14.25, 12.25, 11.875, 14.625, 9.5, 17
+                ];
+                const lerp = (a, b, t) => +(a + (b - a) * t).toFixed(2);
+                const easeOut = (t) => 1 - Math.pow(1 - t, 3);
+
+                buttons.forEach((btn) => {
+                    const backPath = btn.querySelector(".copy-back-path");
+                    const frontPath = btn.querySelector(".copy-front-path");
+                    const targetEl = document.getElementById(btn.getAttribute("data-copy-target"));
+                    const liveMsg = btn.getAttribute("data-live-message") || "Copied to clipboard.";
+                    if (!backPath || !frontPath || !targetEl) return;
+
+                    let progress = 0;
+                    let target = 0;
+                    let rafId = null;
+                    let resetTimer = null;
+                    let lastTime = 0;
+
+                    const renderIcon = (p) => {
+                        const e = easeOut(Math.max(0, Math.min(1, p)));
+                        const b = backFrom.map((v, i) => lerp(v, backTo[i], e));
+                        const f = frontFrom.map((v, i) => lerp(v, frontTo[i], e));
+                        backPath.setAttribute("d", `M${b[0]} ${b[1]}L${b[2]} ${b[3]}Q${b[4]} ${b[5]} ${b[6]} ${b[7]}L${b[8]} ${b[9]}`);
+                        frontPath.setAttribute(
+                            "d",
+                            `M${f[0]} ${f[1]}L${f[2]} ${f[3]}Q${f[4]} ${f[5]} ${f[6]} ${f[7]}L${f[8]} ${f[9]}Q${f[10]} ${f[11]} ${f[12]} ${f[13]}L${f[14]} ${f[15]}Q${f[16]} ${f[17]} ${f[18]} ${f[19]}L${f[20]} ${f[21]}Q${f[22]} ${f[23]} ${f[24]} ${f[25]}`
+                        );
+                    };
+
+                    const tick = (now) => {
+                        const dt = lastTime ? Math.min(now - lastTime, 40) : 16;
+                        lastTime = now;
+                        const duration = target === 1 ? 220 : 180;
+                        const step = dt / duration;
+
+                        if (target > progress) progress = Math.min(1, progress + step);
+                        else progress = Math.max(0, progress - step);
+
+                        renderIcon(progress);
+
+                        if (progress !== target) {
+                            rafId = requestAnimationFrame(tick);
+                        } else {
+                            rafId = null;
+                            lastTime = 0;
+                        }
+                    };
+
+                    const animateTo = (nextTarget) => {
+                        target = nextTarget;
+                        const reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+                        if (reduced) {
+                            if (rafId !== null) {
+                                cancelAnimationFrame(rafId);
+                                rafId = null;
+                            }
+                            progress = target;
+                            renderIcon(progress);
+                            return;
+                        }
+                        if (rafId === null) {
+                            lastTime = 0;
+                            rafId = requestAnimationFrame(tick);
+                        }
+                    };
+
+                    btn.addEventListener("click", () => {
+                        const text = targetEl.textContent || "";
+                        const done = () => {
+                            if (resetTimer) clearTimeout(resetTimer);
+                            btn.setAttribute("data-copied", "true");
+                            animateTo(1);
+                            live.textContent = liveMsg;
+                            resetTimer = setTimeout(() => {
+                                btn.setAttribute("data-copied", "false");
+                                animateTo(0);
+                                live.textContent = "";
+                            }, 1000);
+                        };
+
+                        if (navigator.clipboard && window.isSecureContext) {
+                            navigator.clipboard.writeText(text).then(done).catch(() => {
+                                live.textContent = "Unable to copy automatically.";
+                            });
+                        } else {
+                            const ta = document.createElement("textarea");
+                            ta.value = text;
+                            ta.setAttribute("readonly", "");
+                            ta.style.cssText = "position:fixed;top:-9999px;left:-9999px;opacity:0;";
+                            document.body.appendChild(ta);
+                            ta.select();
+                            try {
+                                document.execCommand("copy");
+                                done();
+                            } catch (_) {
+                                live.textContent = "Unable to copy automatically.";
+                            }
+                            ta.remove();
+                        }
+                    });
+                });
+            }
+
+            if (document.readyState === "loading") {
+                document.addEventListener("DOMContentLoaded", () => {
+                    initSquircles();
+                    initCopyButtons();
+                });
+            } else {
+                initSquircles();
+                initCopyButtons();
+            }
+        })();
+    </script>
+</body>
+
+</html>

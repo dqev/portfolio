@@ -3,6 +3,7 @@
 > I'm Dev Chauhan. I design and code for the web, and maintain Reicon and shaape.co, an open-source icon and abstract shape library helping designers and developers.
 
 ## Projects
+- [Dodo Payments Widget for Mac](https://devc.in/dodo-widget/): Unofficial Liquid Glass desktop widget for macOS 26+ showing live Dodo Payments sales, payouts, revenue, and recent buyers.
 - [Curto Serif](https://devc.in/curto/): Free, open-source display serif font for editorial design (WOFF2: https://devc.in/curto/fonts/CurtoSerif-Variable.woff2, Italic WOFF2: https://devc.in/curto/fonts/CurtoSerif-Italic-Variable.woff2, ZIP: https://devc.in/curto/CurtoSerif-1.001.zip).
 - [Reicon](https://reicon.dev/): Open-source icon library.
 - [Rustorizer](https://rustorizer.devc.in)
