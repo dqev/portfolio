@@ -158,6 +158,8 @@ struct Card: View {
     @StateObject var store = Store()
     @State var open = false
     @State var grab: CGSize?
+    @State var anchor = Alignment.topLeading
+    @State var home: CGPoint?
     let timer = Timer.publish(every: 300, on: .main, in: .common).autoconnect()
     let logo = NSImage(data: Data(logoSVG.utf8))
 
@@ -202,7 +204,7 @@ struct Card: View {
             colors: [.white.opacity(0.75), .white.opacity(0.1), .white.opacity(0.5)],
             startPoint: .topLeading, endPoint: .bottomTrailing), lineWidth: 1.2))
         .contentShape(shape)
-        .onTapGesture { withAnimation(.spring(response: 0.45, dampingFraction: 0.75)) { open.toggle() } }
+        .onTapGesture { toggle() }
         .gesture(DragGesture(minimumDistance: 4)
             .onChanged { _ in
                 let mouse = NSEvent.mouseLocation
@@ -211,12 +213,54 @@ struct Card: View {
             }
             .onEnded { _ in
                 grab = nil
-                UserDefaults.standard.set(NSStringFromPoint(NSPoint(x: window.frame.minX, y: window.frame.maxY)), forKey: "spot")
+                home = nil
+                save()
             })
         .padding(10)
-        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
+        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: anchor)
         .task { await store.refresh() }
         .onReceive(timer) { _ in Task { await store.refresh() } }
+    }
+
+    // Where the small card sits on screen, for the current anchor
+    func smallCard() -> CGRect {
+        let f = window.frame
+        let right = anchor == .topTrailing || anchor == .bottomTrailing
+        let bottom = anchor == .bottomLeading || anchor == .bottomTrailing
+        return CGRect(x: right ? f.maxX - 190 : f.minX + 10, y: bottom ? f.minY + 10 : f.maxY - 190, width: 180, height: 180)
+    }
+    func save() {
+        let c = smallCard()
+        UserDefaults.standard.set(NSStringFromPoint(NSPoint(x: c.minX - 10, y: c.maxY + 10)), forKey: "spot")
+    }
+    // Move the invisible window so the small card lands at this spot
+    func place(_ origin: CGPoint) {
+        let size = window.frame.size
+        let right = anchor == .topTrailing || anchor == .bottomTrailing
+        let bottom = anchor == .bottomLeading || anchor == .bottomTrailing
+        window.setFrameOrigin(NSPoint(x: right ? origin.x + 190 - size.width : origin.x - 10,
+                                      y: bottom ? origin.y - 10 : origin.y + 190 - size.height))
+    }
+    func toggle() {
+        let spring = Animation.spring(response: 0.45, dampingFraction: 0.75)
+        if open {
+            withAnimation(spring) { open = false } completion: {
+                if !open, let spot = home { place(spot); home = nil }
+            }
+            return
+        }
+        let card = smallCard()
+        let area = (window.screen ?? NSScreen.main!).visibleFrame
+        let right = card.midX > area.midX, bottom = card.midY < area.midY
+        anchor = right ? (bottom ? .bottomTrailing : .topTrailing) : (bottom ? .bottomLeading : .topLeading)
+        home = card.origin
+        place(card.origin)
+        // Nudge inwards if the big card would still cross a screen edge
+        var f = window.frame
+        f.origin.x = min(max(f.minX, area.minX - 10), area.maxX + 10 - f.width)
+        f.origin.y = min(max(f.minY, area.minY - 10), area.maxY + 10 - f.height)
+        window.setFrame(f, display: true)
+        DispatchQueue.main.async { withAnimation(spring) { open = true } }
     }
 
     func heading(_ text: String) -> some View {
